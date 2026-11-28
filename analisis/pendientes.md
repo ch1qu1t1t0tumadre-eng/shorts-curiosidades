@@ -13,3 +13,6 @@ Los vídeos sin carpeta work/ (lote, ciencia) se analizan igual con su escenas d
 | work/v26 | YScXMoBdEZI | 28/11 01:00 |
 | work/v33 | b-YFFZyhGIU | 28/11 20:00 |
 | work/v32 | BnrbuRRQn9I | 28/11 23:00 |
+| work/v34 | ollZ8ns7Rxs | 28/11 23:45 (egghead) |
+| work/v35 | V9ICpbWKtR8 | 29/11 20:00 (egghead) |
+| work/v36 | sPdiveVMHV8 | 29/11 23:00 (egghead) |

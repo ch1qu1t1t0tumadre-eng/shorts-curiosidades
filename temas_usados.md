@@ -39,3 +39,5 @@ Formato: fecha | id | categoría | tema
 - 2026-11-28 | v33 | INGENIERÍA / FÍSICA (EN) | Formato HISTORIA: la bola gigante dentro de los rascacielos (amortiguador de masa) — 28/11 20:00 b-YFFZyhGIU
 - 2026-11-28 | v32 | INGENIERÍA / GEOMETRÍA (EN) | Formato HISTORIA: por qué las tapas de alcantarilla son redondas — 28/11 23:00 BnrbuRRQn9I
 - 2026-11-28 | v34 | INGENIERÍA NAVAL / FÍSICA (EN) | ESTILO EGGHEAD: bulbo de proa (bulbous bow) cancela la ola de proa — 28/11 23:45 ollZ8ns7Rxs
+- 2026-11-29 | v35 | FÍSICA / AERODINÁMICA (EN) | ESTILO EGGHEAD: hoyuelos de la pelota de golf (estela más pequeña, menos resistencia) — 29/11 20:00 V9ICpbWKtR8
+- 2026-11-29 | v36 | FÍSICA / AVIACIÓN (EN) | ESTILO EGGHEAD: rotor de cola del helicóptero (par de reacción, 3.ª ley de Newton) — 29/11 23:00 sPdiveVMHV8

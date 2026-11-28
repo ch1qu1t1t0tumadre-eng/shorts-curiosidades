@@ -138,6 +138,16 @@ Regla de oro: **si quitas el sonido, la historia se sigue igual solo con las im�
 - **Los subtítulos NUNCA tapan lo esencial (orden del dueño, 25/11/2026).** La palabra gigante ocupa una franja de unos ±90 px alrededor de su altura: en esa franja no puede haber el protagonista, una cara, un dato, una etiqueta ni la acción del plano. Por defecto va **ABAJO (`Y_SUBTITULO = 1430`, `TAM_SUBTITULO = 135`; orden del dueño del 26/11/2026)** y lo esencial se encuadra encima (y 250–1300). Si en un plano el hueco libre está arriba, se cambia solo para esa escena con `eN.cap_y = 300`. Las etiquetas (`pill`, `badge`, calendarios) se colocan fuera de la franja del subtítulo. En la hoja de previews se comprueba plano a plano: si el subtítulo pisa algo importante, se mueve el subtítulo o el objeto antes de renderizar.
 - **Revisión obligatoria antes de renderizar ("prueba del mudo")**: mira la hoja de previews en orden y escribe para ti la historia que cuentan las imágenes. Si algún plano no se entiende sin la voz, rehazlo.
 
+### ESTILO «EGGHEAD» (pedido por el dueño el 28/11; v34, v35, v36)
+Copiado del formato de Timeless Momentz («Why They Put Tires on a Train», 227 K likes), que es el formato del Short más visto del canal. Personajes PROPIOS.
+- Fondos: 8 imágenes **Seedream 4.5** 9:16 2K con el conector «Personajes» (≈242 créditos c/u). Prompt: «Stylized 3D cartoon render, bright Pixar-like look, vertical 9:16. … No people, no text, no logos.» Deja vacío el tercio inferior (ahí van personajes y subtítulo). Flujo: `creative_generate_image` con `estimate_only` (crea el nodo) → `creative_update_node` con `{"aspect_ratio":"9:16","resolution":"2K"}` → `creative_run_flow_nodes` con TODOS los nodos a la vez, `generations_count` 1. Descargar `content_url` → `bg/bN.jpg` y redimensionar a 1440×2560 `bN_hd.jpg`.
+- Personajes: `pipeline/egghead.py` → `bg()` y `egg()` (chico azul, jefe marrón con bigote, rival rojo con gorro blanco). `ESTILO_SUBTITULO = "limpio"`, `Y_SUBTITULO = 1450`, `TAM_SUBTITULO = 120`.
+- Guion (≈40 s tras acelerar): «This guy [hizo algo raro] on purpose.» → «See, two [companies/teams] are racing to…» → el jefe se burla («Kid, …») → el rival hace la versión «perfecta» («Clean. Simple. Everybody loves it.») → la prueba/carrera → el del rival falla, el del chico gana → «You see, …» (física) → «Like …» (analogía) → «In other words, the X wasn't Y. It was Z.» → «That's why …» → «Because, just like» (bucle).
+- Fotograma 0: el chico HACIENDO la cosa rara (martillazos, señalando) + gancho de texto; corte a primer plano en la palabra clave (~1,1–1,3 s).
+- Para colocar dibujos sobre un objeto del fondo: haz una rejilla del fondo (líneas cada 100 px lógicos) para leer sus coordenadas; con zoom, posición en pantalla = `c + zoom·(p − c)`.
+- ¡Cuidado! `icon(..., size=0)` o cualquier escala 0 en cairo rompe el render con «out of memory»: tamaños siempre > 0.
+- Coste: voz ≈820 + fondos ≈1.940 = ≈2.760 créditos por vídeo.
+
 ## 4. Publicar los vídeos en GitHub (rama `media`)
 ```
 cd /home/claude/shorts-curiosidades
