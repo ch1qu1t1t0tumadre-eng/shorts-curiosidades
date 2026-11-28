@@ -615,8 +615,33 @@ def caption_y(mod, T):
     return y(T) if callable(y) else y
 
 
+def draw_caption_limpio(ctx, chunk, T, y=1430, size=130):
+    """Estilo «limpio» (canales tipo Timeless Momentz): UNA palabra con mayúscula inicial, blanca,
+    contorno negro grueso, sin sombra de color ni inclinación, entrada rápida."""
+    w = " ".join(x["text"] for x in chunk["words"]).strip().strip(".,!?;:\"")
+    if not w:
+        return
+    w = w[:1].upper() + w[1:]
+    ctx.select_font_face(FONT, cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD)
+    ctx.set_font_size(size)
+    ext = ctx.text_extents(w)
+    if ext[4] > 900:
+        size = size * 900 / ext[4]; ctx.set_font_size(size); ext = ctx.text_extents(w)
+    k = ease_out(clamp((T - chunk["start"]) / 0.10))
+    s = 0.85 + 0.15 * k
+    ctx.save(); ctx.translate(W / 2, y); ctx.scale(s, s)
+    x0, y0 = -ext[4] / 2 - ext[0], size * 0.35
+    ctx.set_line_join(cairo.LINE_JOIN_ROUND)
+    ctx.new_path(); ctx.move_to(x0, y0); ctx.text_path(w)
+    ctx.set_source_rgb(0, 0, 0); ctx.set_line_width(size * 0.16); ctx.stroke_preserve()
+    ctx.set_source_rgb(1, 1, 1); ctx.fill()
+    ctx.restore()
+
+
 def _captions(ctx, mod, ch, T):
-    if getattr(mod, "ESTILO_SUBTITULO", "grande") == "grande":
+    if getattr(mod, "ESTILO_SUBTITULO", "grande") == "limpio":
+        draw_caption_limpio(ctx, ch, T, y=caption_y(mod, T), size=getattr(mod, "TAM_SUBTITULO", 130))
+    elif getattr(mod, "ESTILO_SUBTITULO", "grande") == "grande":
         draw_caption_big(ctx, ch, T, y=caption_y(mod, T), size=getattr(mod, "TAM_SUBTITULO", 150))
     else:
         draw_captions(ctx, ch, T)
@@ -766,7 +791,7 @@ def render(workdir):
     # COLA: silencio tras la última palabra. Casi 0 para que el final enlace con el principio (bucle).
     nframes = int(dur * FPS)
     escenas = sorted(mod.ESCENAS, key=lambda e: e[0])
-    chunks = build_chunks(words, getattr(mod, "PALABRAS_POR_SUBTITULO", 1 if getattr(mod, "ESTILO_SUBTITULO", "grande") == "grande" else 2))
+    chunks = build_chunks(words, getattr(mod, "PALABRAS_POR_SUBTITULO", 1 if getattr(mod, "ESTILO_SUBTITULO", "grande") in ("grande", "limpio") else 2))
     # sonido: whoosh en cada cambio de escena + efectos que pida escenas.py (SFX = [(t, "pop"|"ding"|"tick"|"rise"|"whoosh"), ...])
     sys.path.insert(0, HERE)
     import sonido
@@ -834,7 +859,7 @@ def preview(workdir, times):
     spec_mod.loader.exec_module(mod)
     words = json.load(open(os.path.join(workdir, "words.json")))["words"]
     escenas = sorted(mod.ESCENAS, key=lambda e: e[0])
-    chunks = build_chunks(words, getattr(mod, "PALABRAS_POR_SUBTITULO", 1 if getattr(mod, "ESTILO_SUBTITULO", "grande") == "grande" else 2))
+    chunks = build_chunks(words, getattr(mod, "PALABRAS_POR_SUBTITULO", 1 if getattr(mod, "ESTILO_SUBTITULO", "grande") in ("grande", "limpio") else 2))
     paths = []
     for Tn in times:
         T = _old_t(mod, Tn)

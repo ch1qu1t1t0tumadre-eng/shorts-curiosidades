@@ -12,7 +12,7 @@ if [ ! -f Anton.ttf ]; then
   npm pack @fontsource/anton --silent >/dev/null 2>&1
   tar xzf fontsource-anton-*.tgz package/files/anton-latin-400-normal.woff --transform 's|package/files/||'
 fi
-pip install --break-system-packages -q cairosvg fonttools brotli pillow numpy 2>/dev/null
+pip install --break-system-packages -q cairosvg fonttools brotli pillow numpy pycairo 2>/dev/null
 python3 -c "
 import os
 from fontTools.ttLib import TTFont
