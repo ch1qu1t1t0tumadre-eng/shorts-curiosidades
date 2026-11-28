@@ -38,3 +38,4 @@ Formato: fecha | id | categoría | tema
 - 2026-11-27 | v31 | INGENIERÍA / FÍSICA (EN) | Formato HISTORIA: por qué los cables eléctricos cuelgan flojos (el metal encoge con el frío) — 27/11 23:00 3zbpHI190KQ
 - 2026-11-28 | v33 | INGENIERÍA / FÍSICA (EN) | Formato HISTORIA: la bola gigante dentro de los rascacielos (amortiguador de masa) — 28/11 20:00 b-YFFZyhGIU
 - 2026-11-28 | v32 | INGENIERÍA / GEOMETRÍA (EN) | Formato HISTORIA: por qué las tapas de alcantarilla son redondas — 28/11 23:00 BnrbuRRQn9I
+- 2026-11-28 | v34 | INGENIERÍA NAVAL / FÍSICA (EN) | ESTILO EGGHEAD: bulbo de proa (bulbous bow) cancela la ola de proa — 28/11 23:45 ollZ8ns7Rxs
