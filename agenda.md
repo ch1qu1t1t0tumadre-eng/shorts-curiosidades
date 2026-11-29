@@ -46,12 +46,18 @@ Los vídeos preparados por adelantado se suben ya programados y se apuntan aquí
 | 2026-11-29 (dom) | 23:00 | Why He Put A Tiny Fan On His Helicopter's Tail 🚁 #shorts | youtube.com/shorts/sPdiveVMHV8 (v36, ESTILO EGGHEAD, con miniatura; hecho el 28/11) |
 | 2026-11-29 (dom) | 20:00 | Why He Put His Wing On Upside Down 🏎️ #shorts | youtube.com/shorts/vgOl4aWljrg (v37, FORMATO HISTORIA 2D como v27 aceras; extra pedido por el dueño, con miniatura) |
 | 2026-11-29 (dom) | 23:00 | Why He Glued Chicken Feathers On His Arrows 🏹 #shorts | youtube.com/shorts/tBl9Q7MSkbg (v38, FORMATO HISTORIA 2D; extra pedido por el dueño, con miniatura) |
-| 2026-11-30 (lun) | 20:00 | (en preparación — FORMATO HISTORIA, nuevo) | EN PREPARACIÓN por la sesión del 28/11 (orden del dueño: «hazme lo de la semana que viene hasta el martes»). La tarea diaria NO debe hacer otro para este hueco |
-| 2026-11-30 (lun) | 23:00 | (en preparación — FORMATO HISTORIA, nuevo) | EN PREPARACIÓN por la sesión del 28/11 (orden del dueño: «hazme lo de la semana que viene hasta el martes»). La tarea diaria NO debe hacer otro para este hueco |
-| 2026-11-30 (lun, hueco 01:00 → 01/12 01:00) | 01:00 | (en preparación — FORMATO HISTORIA, v39 raquetas) | EN PREPARACIÓN por la sesión del 28/11 (orden del dueño: «hazme lo de la semana que viene hasta el martes»). La tarea diaria NO debe hacer otro para este hueco |
-| 2026-12-01 (mar) | 20:00 | (en preparación — FORMATO HISTORIA, v40 termo) | EN PREPARACIÓN por la sesión del 28/11 (orden del dueño: «hazme lo de la semana que viene hasta el martes»). La tarea diaria NO debe hacer otro para este hueco |
-| 2026-12-01 (mar) | 23:00 | (en preparación — FORMATO HISTORIA, v41 ruedas de tren) | EN PREPARACIÓN por la sesión del 28/11 (orden del dueño: «hazme lo de la semana que viene hasta el martes»). La tarea diaria NO debe hacer otro para este hueco |
-| 2026-12-01 (mar, hueco 01:00 → 02/12 01:00) | 01:00 | (en preparación — FORMATO HISTORIA, v42 olla exprés) | EN PREPARACIÓN por la sesión del 28/11 (orden del dueño: «hazme lo de la semana que viene hasta el martes»). La tarea diaria NO debe hacer otro para este hueco |
+| 2026-11-30 (lun) | 20:00 | Why He Strapped Tennis Rackets To His Boots 🎾 #shorts | youtube.com/shorts/cWYpOZmLILw (v39, FORMATO HISTORIA, con miniatura; hecho el 29/11) |
+| 2026-11-30 (lun) | 23:00 | Why He Sucked The Air Out Of His Bottle ☕ #shorts | youtube.com/shorts/FW6F8jFFAEk (v40, FORMATO HISTORIA, con miniatura) |
+| 2026-11-30 (lun, hueco 01:00 → 01/12 01:00) | 01:00 | Why He Shaved His Train Wheels Into Cones 🚂 #shorts | youtube.com/shorts/I19Uml28Hlo (v41, FORMATO HISTORIA, con miniatura) |
+| 2026-12-01 (mar) | 20:00 | Why He Locked The Lid On His Soup Pot 🍲 #shorts | youtube.com/shorts/0FDloj9zPck (v42, FORMATO HISTORIA, con miniatura) |
+| 2026-12-01 (mar) | 23:00 | Why He Built His Road With A Hump 🛣️ #shorts | youtube.com/shorts/T7RJ2mJ7rnc (v43, FORMATO HISTORIA, con miniatura) |
+| 2026-12-01 (mar, hueco 01:00 → 02/12 01:00) | 01:00 | Why He Made His Dam Thicker At The Bottom 🌊 #shorts | youtube.com/shorts/ll-W2oTZb9g (v44, FORMATO HISTORIA, con miniatura) |
+| 2026-12-02 (mié) | 20:00 | (en preparación — FORMATO HISTORIA, v45) | EN PREPARACIÓN por la sesión del 29/11 (orden del dueño: «hasta el jueves»). La tarea diaria NO debe hacer otro para este hueco |
+| 2026-12-02 (mié) | 23:00 | (en preparación — FORMATO HISTORIA, v46) | EN PREPARACIÓN por la sesión del 29/11. La tarea diaria NO debe hacer otro para este hueco |
+| 2026-12-02 (mié, hueco 01:00 → 03/12 01:00) | 01:00 | (en preparación — FORMATO HISTORIA, v47) | EN PREPARACIÓN por la sesión del 29/11. La tarea diaria NO debe hacer otro para este hueco |
+| 2026-12-03 (jue) | 20:00 | (en preparación — FORMATO HISTORIA, v48) | EN PREPARACIÓN por la sesión del 29/11. La tarea diaria NO debe hacer otro para este hueco |
+| 2026-12-03 (jue) | 23:00 | (en preparación — FORMATO HISTORIA, v49) | EN PREPARACIÓN por la sesión del 29/11. La tarea diaria NO debe hacer otro para este hueco |
+| 2026-12-03 (jue, hueco 01:00 → 04/12 01:00) | 01:00 | (en preparación — FORMATO HISTORIA, v50) | EN PREPARACIÓN por la sesión del 29/11. La tarea diaria NO debe hacer otro para este hueco |
 
 **Resultado 28/11 (13:30):** los 2 huecos del sábado ya estaban ocupados (v33 20:00, v32 23:00), ambos siguen «Programado» en Studio. Sin vídeo nuevo ni créditos gastados (ElevenLabs: 101.255 restantes). Ningún Short de pendientes.md tiene aún ≥3 días (v28 los cumple el 29/11 a las 17:00): análisis aplazado. **Huecos libres próximos: domingo 29/11 20:00 y 23:00.** → ACTUALIZADO 28/11 23:20: el domingo 29/11 ya está lleno (v35, v36). Próximos libres: lunes 30/11 20:00, 23:00 y 01/12 01:00.
 
