@@ -210,8 +210,8 @@ Si `agenda.md` marca un hueco de hoy como **PREPARADO**, el vídeo ya está hech
 
 ## Ritmo: 3 al día mientras se pueda, luego bajar (orden del dueño, 19/11)
 - Objetivo: L–V 3 vídeos (20:00, 23:00, 01:00 del día siguiente); S–D 2 vídeos (20:00, 23:00).
-- Antes de generar voz, mira los créditos de ElevenLabs (`account_get_usage`). Cada vídeo gasta ~800. **Plan Creator (121.125/mes, renovación el día 24) compartido con Behind the HUD**, que hace 2 vídeos al día (decisión del dueño, 25/11/2026: Wait, What. 3/día + Behind the HUD 2/día).
-- Cada día haz tantos vídeos como quepan, hasta el máximo del día (3 entre semana, 2 en fin de semana): `min(MAX_DIA, (créditos_libres − 3.000) // 850)`, menos los huecos ya PREPARADOS (los 3.000 de reserva protegen los 2 vídeos diarios de Behind the HUD).
+- Antes de generar voz, mira los créditos de ElevenLabs (`account_get_usage`). Cada vídeo gasta ~850. **Plan Creator (121.125/mes, renovación el día 24). Desde el 03/12/2026 TODOS los créditos son para Wait, What.: el dueño solo quiere subir en este canal (Behind the HUD ya no gasta créditos).**
+- Cada día haz tantos vídeos como quepan, hasta el máximo del día (3 entre semana, 2 en fin de semana): `min(MAX_DIA, (créditos_libres − 1.000) // 850)`, menos los huecos ya PREPARADOS (1.000 de reserva para una corrección de voz).
   - Si caben 3 → 3. Si solo caben 2 → 2 (20:00 y 23:00). Si cabe 1 → 1 (20:00). Si no cabe ninguno → no generes; sube solo lo PREPARADO y avisa al dueño de que los créditos se renuevan el día X.
 - Los vídeos PREPARADOS de `agenda.md` no gastan créditos: súbelos siempre.
 - Cuando bajes el ritmo, apúntalo en `agenda.md` (línea "Ritmo actual: N/día desde FECHA, motivo") para que el dueño lo vea.
