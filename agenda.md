@@ -57,8 +57,8 @@ Los vídeos preparados por adelantado se suben ya programados y se apuntan aquí
 | 2026-12-02 (mié) | — | (v45–v47 «en preparación» NUNCA se hicieron: ese día no se publicó nada) | — |
 | 2026-12-03 (jue) | 20:00 | Why He Built His Water Tank On A Giant Tower 🗼 #shorts | youtube.com/shorts/yokKleVHvn0 (v45, FORMATO HISTORIA, con miniatura; hecho el 03/12 a las 19:30 por orden del dueño: «4 hoy, a cada hora») |
 | 2026-12-03 (jue) | 21:00 | Why He Put A Metal Net On His Microwave Window 🍿 #shorts | youtube.com/shorts/yUFUVxkDJyc (v46, FORMATO HISTORIA, con miniatura) |
-| 2026-12-03 (jue) | 22:00 | (v48 tapa de café — en curso) | — |
-| 2026-12-03 (jue) | 23:00 | (v47 lata de refresco — en curso) | — |
+| 2026-12-03 (jue) | 22:00 | Why He Poked A Tiny Second Hole In His Coffee Lid ☕ #shorts | youtube.com/shorts/ezQxRpzRr6c (v48, FORMATO HISTORIA, con miniatura) |
+| 2026-12-03 (jue) | 23:00 | Why He Hammered A Dent Into Every Soda Can 🥤 #shorts | youtube.com/shorts/9tkOUny-U14 (v47, FORMATO HISTORIA, con miniatura) |
 
 **Resultado 28/11 (13:30):** los 2 huecos del sábado ya estaban ocupados (v33 20:00, v32 23:00), ambos siguen «Programado» en Studio. Sin vídeo nuevo ni créditos gastados (ElevenLabs: 101.255 restantes). Ningún Short de pendientes.md tiene aún ≥3 días (v28 los cumple el 29/11 a las 17:00): análisis aplazado. **Huecos libres próximos: domingo 29/11 20:00 y 23:00.** → ACTUALIZADO 28/11 23:20: el domingo 29/11 ya está lleno (v35, v36). Próximos libres: lunes 30/11 20:00, 23:00 y 01/12 01:00.
 
@@ -109,3 +109,5 @@ Se suben igual que los del lote (privado + programado, con miniatura). No genera
 **28/11 — privados revisados (orden del dueño: "publícalos todos hoy"):** se publican los 3 del lote (v14, v20, v13). NO se publican W0lMAxRJNC4 (neumáticos, versión antigua) ni s8z1W3rHfis (ventanillas, versión antigua): son copias de SknGOsyv4Hw y EusHMH_q1Cs, ya públicos (contenido duplicado). La versión antigua de Pisa (972RBMjUwZw) ya no existe en Studio (da error al abrirla).
 
 **29/11 (13:45) — ESTILO EGGHEAD DESCARTADO:** v34 (barco, egghead) solo 8 vistas en 14 h frente a 3.465 (v32 alcantarillas) y 28.741 (v27 aceras), ambos FORMATO HISTORIA 2D. Orden del dueño: hacer todo como el más visto (v27). v35/v36 (egghead) se quedan como estaban; v37/v38 se rehicieron en formato historia y se añadieron el 29/11 a las 20:00 y 23:00. Los fondos/voces egghead de v39–v42 se reutilizan (solo la voz).
+
+**03/12 (19:20–19:55):** orden del dueño «hoy súbeme los que quedan para ser 4, a cada hora» → 4 vídeos nuevos (v45–v48) a las 20:00, 21:00, 22:00 y 23:00 (solo hoy; desde el 04/12 el horario es 14:00, 17:00, 20:00 y 23:00, nunca 01:00). Créditos de ElevenLabs tras hacerlos: 67.641. Revisión diaria (parte A) no hecha hoy: se priorizaron los 4 vídeos.

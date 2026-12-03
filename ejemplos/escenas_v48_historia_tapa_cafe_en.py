@@ -77,7 +77,7 @@ def hero(ctx, lt, T, dur, z0, z1, tt=None):
     ph = 1 - abs((T * 1.6) % 2 - 1)    # onda triangular (continua en el bucle)
     pin(ctx, 385, 655 - 110 * ph, 1.0, rot=0.0)
     worker(ctx, 860, 800, 0.9, T, col=KID, k=1, mood="feliz", hat=YELLOW, arm=0.6)
-    ctx.move_to(910, 830); ctx.line_to(420, 470 - 110 * ph); stroke(ctx, INKC, 10)
+    ctx.move_to(775, 935); ctx.line_to(420, 470 - 110 * ph); stroke(ctx, INKC, 10)
     ctx.restore()
 
 

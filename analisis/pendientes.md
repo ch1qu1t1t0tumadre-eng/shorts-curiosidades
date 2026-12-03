@@ -18,3 +18,7 @@ Los vídeos sin carpeta work/ (lote, ciencia) se analizan igual con su escenas d
 | work/v36 | sPdiveVMHV8 | 29/11 23:00 (egghead) |
 | work/v37 | vgOl4aWljrg | 29/11 20:00 (historia) |
 | work/v38 | tBl9Q7MSkbg | 29/11 23:00 (historia) |
+- work/v45 → yokKleVHvn0 → 2026-12-03 20:00 (depósito de agua en torre)
+- work/v46 → yUFUVxkDJyc → 2026-12-03 21:00 (rejilla del microondas)
+- work/v48 → ezQxRpzRr6c → 2026-12-03 22:00 (agujerito de la tapa del café)
+- work/v47 → 9tkOUny-U14 → 2026-12-03 23:00 (fondo curvo de la lata)
