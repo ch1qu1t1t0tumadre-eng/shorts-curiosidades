@@ -43,3 +43,7 @@ Formato: fecha | id | categoría | tema
 - 2026-11-29 | v36 | FÍSICA / AVIACIÓN (EN) | ESTILO EGGHEAD: rotor de cola del helicóptero (par de reacción, 3.ª ley de Newton) — 29/11 23:00 sPdiveVMHV8
 - 2026-11-29 | v37 | FÍSICA / COCHES (EN) | Formato HISTORIA: alerón del revés = carga aerodinámica — 29/11 20:00 vgOl4aWljrg
 - 2026-11-29 | v38 | FÍSICA (EN) | Formato HISTORIA: plumas de las flechas (estabilidad) — 29/11 23:00 tBl9Q7MSkbg
+- 2026-12-03 | v45 | FÍSICA / INGENIERÍA (EN) | Formato HISTORIA: depósitos de agua en torres (presión = altura, 0,43 psi/pie) — 03/12 20:00 yokKleVHvn0
+- 2026-12-03 | v46 | FÍSICA (EN) | Formato HISTORIA: rejilla de puntos del microondas (agujeros < longitud de onda de 12 cm) — 03/12 21:00 yUFUVxkDJyc
+- 2026-12-03 | v47 | FÍSICA / INGENIERÍA (EN) | Formato HISTORIA: fondo curvo de las latas de refresco (cúpula = arco contra ~90 psi) — 03/12 23:00
+- 2026-12-03 | v48 | FÍSICA (EN) | Formato HISTORIA: agujerito de la tapa del café (respiradero: entra aire, sale suave) — 03/12 22:00

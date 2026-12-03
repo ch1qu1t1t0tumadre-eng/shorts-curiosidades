@@ -54,12 +54,11 @@ Los vídeos preparados por adelantado se suben ya programados y se apuntan aquí
 | 2026-12-01 (mar) | 20:00 | Why He Locked The Lid On His Soup Pot 🍲 #shorts | youtube.com/shorts/0FDloj9zPck (v42, FORMATO HISTORIA, con miniatura) |
 | 2026-12-01 (mar) | 23:00 | Why He Built His Road With A Hump 🛣️ #shorts | youtube.com/shorts/T7RJ2mJ7rnc (v43, FORMATO HISTORIA, con miniatura) |
 | 2026-12-01 (mar, hueco 01:00 → 02/12 01:00) | 01:00 | Why He Made His Dam Thicker At The Bottom 🌊 #shorts | youtube.com/shorts/ll-W2oTZb9g (v44, FORMATO HISTORIA, con miniatura) |
-| 2026-12-02 (mié) | 20:00 | (en preparación — FORMATO HISTORIA, v45) | EN PREPARACIÓN por la sesión del 29/11 (orden del dueño: «hasta el jueves»). La tarea diaria NO debe hacer otro para este hueco |
-| 2026-12-02 (mié) | 23:00 | (en preparación — FORMATO HISTORIA, v46) | EN PREPARACIÓN por la sesión del 29/11. La tarea diaria NO debe hacer otro para este hueco |
-| 2026-12-02 (mié, hueco 01:00 → 03/12 01:00) | 01:00 | (en preparación — FORMATO HISTORIA, v47) | EN PREPARACIÓN por la sesión del 29/11. La tarea diaria NO debe hacer otro para este hueco |
-| 2026-12-03 (jue) | 20:00 | (en preparación — FORMATO HISTORIA, v48) | EN PREPARACIÓN por la sesión del 29/11. La tarea diaria NO debe hacer otro para este hueco |
-| 2026-12-03 (jue) | 23:00 | (en preparación — FORMATO HISTORIA, v49) | EN PREPARACIÓN por la sesión del 29/11. La tarea diaria NO debe hacer otro para este hueco |
-| 2026-12-03 (jue, hueco 01:00 → 04/12 01:00) | 01:00 | (en preparación — FORMATO HISTORIA, v50) | EN PREPARACIÓN por la sesión del 29/11. La tarea diaria NO debe hacer otro para este hueco |
+| 2026-12-02 (mié) | — | (v45–v47 «en preparación» NUNCA se hicieron: ese día no se publicó nada) | — |
+| 2026-12-03 (jue) | 20:00 | Why He Built His Water Tank On A Giant Tower 🗼 #shorts | youtube.com/shorts/yokKleVHvn0 (v45, FORMATO HISTORIA, con miniatura; hecho el 03/12 a las 19:30 por orden del dueño: «4 hoy, a cada hora») |
+| 2026-12-03 (jue) | 21:00 | Why He Put A Metal Net On His Microwave Window 🍿 #shorts | youtube.com/shorts/yUFUVxkDJyc (v46, FORMATO HISTORIA, con miniatura) |
+| 2026-12-03 (jue) | 22:00 | (v48 tapa de café — en curso) | — |
+| 2026-12-03 (jue) | 23:00 | (v47 lata de refresco — en curso) | — |
 
 **Resultado 28/11 (13:30):** los 2 huecos del sábado ya estaban ocupados (v33 20:00, v32 23:00), ambos siguen «Programado» en Studio. Sin vídeo nuevo ni créditos gastados (ElevenLabs: 101.255 restantes). Ningún Short de pendientes.md tiene aún ≥3 días (v28 los cumple el 29/11 a las 17:00): análisis aplazado. **Huecos libres próximos: domingo 29/11 20:00 y 23:00.** → ACTUALIZADO 28/11 23:20: el domingo 29/11 ya está lleno (v35, v36). Próximos libres: lunes 30/11 20:00, 23:00 y 01/12 01:00.
 
