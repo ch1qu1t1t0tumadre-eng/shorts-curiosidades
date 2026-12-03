@@ -1,11 +1,11 @@
 # Agenda de Shorts programados (canal "Wait, What.")
 
-Horario (desde el 04/12/2026): L–V 17:00, 20:00, 23:00 y 01:00 (del día siguiente); S–D 17:00, 20:00 y 23:00 (Madrid). La tarea diaria (11:41) solo hace los huecos de HOY que sigan libres aquí.
+Horario (desde el 04/12/2026): TODOS los días 17:00, 20:00, 23:00 y 01:00 (del día siguiente) (Madrid). La tarea diaria (11:41) solo hace los huecos de HOY que sigan libres aquí.
 Los vídeos preparados por adelantado se suben ya programados y se apuntan aquí en cuanto están en Studio.
 
 **Ritmo y horario (orden del dueño, 25/11/2026; desde el 27/11/2026): de lunes a viernes 3 Shorts a las 20:00, 23:00 y 01:00 (el de la 01:00 se programa con la fecha del día siguiente); sábado y domingo 2 Shorts a las 20:00 y 23:00 (hora de Madrid). El 26/11 se queda con el horario antiguo (17:00, 20:00, 23:00), ya programado. Plan Creator de ElevenLabs (121.125 créditos/mes, renovación el 24).**
 
-**Ritmo actual (orden del dueño, 03/12/2026): el MÁXIMO, solo Wait, What. → desde el viernes 04/12, 4 al día L–V (17:00, 20:00, 23:00, 01:00) y 3 al día S–D (17:00, 20:00, 23:00). Créditos el 03/12: 70.954 → 78 vídeos hasta el 23/12.**
+**Ritmo actual (orden del dueño, 03/12/2026): el MÁXIMO, solo Wait, What. → desde el viernes 04/12, 4 al día TODOS los días (17:00, 20:00, 23:00, 01:00). Créditos el 03/12: 70.954 → ~82 vídeos hasta el 23/12 (el último día, los que quepan).**
 
 | Fecha | Hora | Vídeo | Enlace |
 |---|---|---|---|

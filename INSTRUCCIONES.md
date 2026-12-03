@@ -1,14 +1,14 @@
 # Rutina diaria: 2 Shorts de curiosidades
 
 Canal: curiosidades de todo tipo. **TODO EN INGLÉS AMERICANO** (guion, voz, textos en pantalla, subtítulos, título, descripción y hashtags), pensado para público de EE. UU. Categorías (ir rotando, que no se repita la misma dos días seguidos): animales, historia, cuerpo humano, ingeniería, **aviación**, **astronomía y espacio**, ciencia, geografía, tecnología, comida, océanos, mente y psicología…
-**Ritmo y horario (orden del dueño, 03/12/2026: «el máximo por día que puedas», solo Wait, What.; desde el 04/12/2026): de lunes a viernes 4 Shorts a las 17:00, 20:00, 23:00 y 01:00, y sábado y domingo 3 Shorts a las 17:00, 20:00 y 23:00, hora Europe/Madrid** (= 11:00, 14:00, 17:00 y 19:00 en Nueva York; el público principal es de EE. UU. y su pico de Shorts es de 18:00 a 23:00, hora local). **El hueco de la 01:00 del día D se programa con la fecha D+1 a la 01:00** (p. ej. el 3.º Short del jueves 27/11 → viernes 28/11 01:00). El domingo no hay hueco de 01:00. El Short con el tema más fuerte del día va al hueco de más audiencia: 01:00 entre semana, 23:00 en fin de semana. Ver «Horario» más abajo. Se suben a YouTube Studio en **privado y programados**. Muchos días ya habrá vídeos preparados por adelantado: mira `agenda.md` y haz solo los huecos libres de HOY. El dueño los revisa antes y borra o edita los que no le gusten.
+**Ritmo y horario (orden del dueño, 03/12/2026: «el máximo por día que puedas», solo Wait, What.; desde el 04/12/2026): TODOS los días (también sábado y domingo) 4 Shorts a las 17:00, 20:00, 23:00 y 01:00, hora Europe/Madrid** (confirmado por el dueño el 03/12: «4 vídeos al día») (= 11:00, 14:00, 17:00 y 19:00 en Nueva York; el público principal es de EE. UU. y su pico de Shorts es de 18:00 a 23:00, hora local). **El hueco de la 01:00 del día D se programa con la fecha D+1 a la 01:00** (p. ej. el 3.º Short del jueves 27/11 → viernes 28/11 01:00). Desde el 04/12 también hay hueco de 01:00 el sábado y el domingo. El Short con el tema más fuerte del día va al hueco de más audiencia: 01:00 (todos los días). Ver «Horario» más abajo. Se suben a YouTube Studio en **privado y programados**. Muchos días ya habrá vídeos preparados por adelantado: mira `agenda.md` y haz solo los huecos libres de HOY. El dueño los revisa antes y borra o edita los que no le gusten.
 (Plan ElevenLabs Starter: 30.000 créditos/mes. Modelo `eleven_v4`, la voz buena: ~1 crédito por carácter. Guiones de 600–750 caracteres → ~680 créditos/vídeo. Con 2 vídeos/día el plan Starter NO llega a todo el mes: el freno de créditos para la tarea cuando se acaban.)
 
 ## Horario (análisis del 25/11/2026)
 - Studio aún no muestra «horas de actividad» del canal (pocos datos). Audiencia: EE. UU. 28 %, Reino Unido 10 %, Filipinas 7 %, India 4 %, España 3,5 %; 99,6 % espectadores nuevos (llegan por el feed).
 - Datos propios (13 Shorts): media de vistas por hora de subida (Madrid): 17:00 ≈ 760 · 20:00 ≈ 840 · 23:00 ≈ 1.080.
 - Estudios (Buffer, 1,8 M vídeos; SocialPilot, 301 K): los Shorts rinden más de 18:00 a 23:00 hora local; mejor día el viernes (16:00–19:00), luego sábado y jueves; peor lunes/martes; el domingo por la noche baja. Los Shorts siguen recibiendo vistas días después: la constancia importa más que la hora exacta.
-- Por eso: L–V 17:00 / 20:00 / 23:00 / 01:00 y S–D 17:00 / 20:00 / 23:00 (Madrid). Cuando Studio muestre las horas reales del canal, revisar este horario.
+- Por eso: todos los días 17:00 / 20:00 / 23:00 / 01:00 (Madrid). Cuando Studio muestre las horas reales del canal, revisar este horario.
 
 ## 0. Preparar
 1. `add_repo` ch1qu1t1t0tumadre-eng/shorts-curiosidades con access "push", clonarlo en /home/claude/shorts-curiosidades.
@@ -85,7 +85,7 @@ Actúa como un creador de vídeos cortos de primer nivel, experto en todos los t
 **Guarda `work/vNN/guion.md`** con: nicho/ángulo, el texto exacto para la voz y una tabla por bloque: tiempo · voz · escena/plano de cámara (zoom, paneo, primer plano…) · elementos visuales (equivalente a b-roll en animación) · texto en pantalla (≤ 4 palabras) · caption. Ese guion manda en el diseño de las escenas (paso 3). En la tabla, una fila cada 2–3 s (13–18 filas), no por bloques.
 
 ## 2. Voz (ElevenLabs, conector MCP)
-- Antes de nada, mira `agenda.md`: los huecos de hoy (L–V: 17:00, 20:00, 23:00 y 01:00 de la madrugada siguiente · S–D: 17:00, 20:00, 23:00) que ya tengan vídeo programado NO se hacen. Si todos están ocupados, no generes nada: solo comprueba en Studio que siguen programados y avisa al dueño.
+- Antes de nada, mira `agenda.md`: los huecos de hoy (todos los días: 17:00, 20:00, 23:00 y 01:00 de la madrugada siguiente) que ya tengan vídeo programado NO se hacen. Si todos están ocupados, no generes nada: solo comprueba en Studio que siguen programados y avisa al dueño.
 - Luego `account_get_usage`: `quedan = character_limit - character_count`. Aplica la regla de créditos de abajo ("Créditos y ritmo"): hasta 3 vídeos al día de lunes a viernes y 2 el fin de semana. Prioridad de huecos: 01:00, 23:00, 20:00 (fin de semana: 23:00, 20:00). Si no cabe ninguno, no generes nada y avisa al dueño (en español) de cuándo se renuevan los créditos.
 - Cada vídeo que hagas, apúntalo en `agenda.md` (fecha, hora, título, enlace) y haz commit + push.
   - Indica en el resumen final cuántos vídeos se hicieron y por qué.
@@ -209,9 +209,9 @@ Si `agenda.md` marca un hueco de hoy como **PREPARADO**, el vídeo ya está hech
 - Si el panel del navegador está oculto (`document.visibilityState === 'hidden'`), la fecha y la hora de programación no se pueden elegir: avisa al dueño para que deje visible la app de Claude.
 
 ## Ritmo: el MÁXIMO que permitan los créditos (orden del dueño, 03/12/2026)
-- Objetivo: L–V 4 vídeos (17:00, 20:00, 23:00, 01:00 del día siguiente); S–D 3 vídeos (17:00, 20:00, 23:00). Con 70.954 créditos el 03/12 y renovación el 24/12 da para 78 vídeos (66.300 créditos). Si un día faltan créditos, se quita primero el hueco de las 17:00.
+- Objetivo: 4 vídeos TODOS los días (17:00, 20:00, 23:00, 01:00 del día siguiente). Con 70.954 créditos el 03/12 y renovación el 24/12 da para ~82 vídeos: 4/día hasta el 22/12 y el 23/12 los que quepan. Si un día faltan créditos, se quita primero el hueco de las 17:00.
 - Antes de generar voz, mira los créditos de ElevenLabs (`account_get_usage`). Cada vídeo gasta ~850. **Plan Creator (121.125/mes, renovación el día 24). Desde el 03/12/2026 TODOS los créditos son para Wait, What.: el dueño solo quiere subir en este canal (Behind the HUD ya no gasta créditos).**
-- Cada día haz tantos vídeos como quepan, hasta el máximo del día (4 entre semana, 3 en fin de semana): `min(MAX_DIA, (créditos_libres − 1.000) // 850)`, menos los huecos ya PREPARADOS (1.000 de reserva para una corrección de voz).
-  - Si caben 4 → 4. Si caben 3 → 20:00, 23:00 y 01:00 (entre semana) o 17:00, 20:00, 23:00 (fin de semana). Si solo caben 2 → 20:00 y 23:00. Si cabe 1 → 1 (23:00). Si no cabe ninguno → no generes; sube solo lo PREPARADO y avisa al dueño de que los créditos se renuevan el día X.
+- Cada día haz tantos vídeos como quepan, hasta el máximo del día (4 todos los días): `min(MAX_DIA, (créditos_libres − 1.000) // 850)`, menos los huecos ya PREPARADOS (1.000 de reserva para una corrección de voz).
+  - Si caben 4 → 4. Si caben 3 → 20:00, 23:00 y 01:00. Si solo caben 2 → 20:00 y 23:00. Si cabe 1 → 1 (23:00). Si no cabe ninguno → no generes; sube solo lo PREPARADO y avisa al dueño de que los créditos se renuevan el día X.
 - Los vídeos PREPARADOS de `agenda.md` no gastan créditos: súbelos siempre.
 - Cuando bajes el ritmo, apúntalo en `agenda.md` (línea "Ritmo actual: N/día desde FECHA, motivo") para que el dueño lo vea.
