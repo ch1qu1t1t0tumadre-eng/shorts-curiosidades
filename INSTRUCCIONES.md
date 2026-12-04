@@ -35,6 +35,10 @@ Actúa como un creador de vídeos cortos de primer nivel, experto en todos los t
 6. Cada Short nuevo que subas se añade a `analisis/pendientes.md` con su carpeta, ID y fecha.
 
 **LECCIONES DE LOS VÍDEOS (se añaden aquí, la más reciente arriba):**
+- 04/12/2026 — v45–v48 (03/12, 20:00/21:00/22:00/23:00, todos formato historia), datos de Studio a las 23:05 del 04/12:
+  - Depósito de agua 68,6 % · microondas 72,4 % · tapa de café 68,4 % · lata 70,8 %. **Los cuatro, 1,1 K vistas exactas.**
+  - La retención ya está resuelta (68–72 %, cerca del récord de las aceras, 74 %). Pero ninguno pasó de 1,1 K, cuando las aceras (27/11, un único vídeo esa franja) sacaron 3,3 K en 16 h y 28 K después. Con 4 vídeos casi idénticos en 4 horas, YouTube les dio a todos la misma tanda de prueba y ninguno despegó.
+  - REGLAS: (a) mantener ≥3 h entre Shorts siempre que se pueda (el 04/12 se rompió por orden del dueño para recuperar el día: comprobar si 23:00/23:30/23:45 se canibalizan); (b) variar el primer plano y la paleta entre vídeos del mismo día (no siempre chico + objeto sobre fondo cálido); (c) priorizar objetos que casi todo el mundo tiene en la mano a diario (galletas, lápiz, teclado, café) frente a infraestructuras (depósitos, presas).
 - 28/11/2026 — Pisa (01:00) vs aceras (20:00) y cables (23:00), datos de Studio a las 12:20 del 28/11:
   - Aceras: **74,1 % se quedaron, 3,3 K vistas** (récord del canal, aún sumando ~580/h). Cables: 59,7 %, 1,3 K. **Pisa: 35,5 % se quedaron, 299 vistas** (64,5 % deslizó).
   - El fallo de Pisa NO es la hora: con dos de cada tres deslizando, YouTube deja de enseñarlo a cualquier hora (seguía saliendo en el feed: 37 vistas en la última hora). Es el arranque y el tema:

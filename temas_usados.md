@@ -47,3 +47,7 @@ Formato: fecha | id | categoría | tema
 - 2026-12-03 | v46 | FÍSICA (EN) | Formato HISTORIA: rejilla de puntos del microondas (agujeros < longitud de onda de 12 cm) — 03/12 21:00 yUFUVxkDJyc
 - 2026-12-03 | v47 | FÍSICA / INGENIERÍA (EN) | Formato HISTORIA: fondo curvo de las latas de refresco (cúpula = arco contra ~90 psi) — 03/12 23:00 9tkOUny-U14
 - 2026-12-03 | v48 | FÍSICA (EN) | Formato HISTORIA: agujerito de la tapa del café (respiradero: entra aire, sale suave) — 03/12 22:00 ezQxRpzRr6c
+- 2026-12-04 | v49 | COMIDA / FÍSICA (EN) | Formato HISTORIA: agujeros de las galletas saladas (docking: el vapor escapa, no se hinchan) — 04/12 23:00 hjLqX5ovlIE
+- 2026-12-04 | v50 | DISEÑO / FÍSICA (EN) | Formato HISTORIA: lápices hexagonales (no ruedan de la mesa) — 04/12 23:30 mLlo--xJmCE
+- 2026-12-04 | v51 | CIENCIA (EN) | Formato HISTORIA: sal en carreteras heladas (agua salada se congela a menos temperatura) — 04/12 23:45 qOKnPUENqxU
+- 2026-12-04 | v52 | DISEÑO (EN) | Formato HISTORIA: bultitos de la F y la J del teclado (fila guía) — PREPARADO 05/12 14:00 (rama media-v52)
