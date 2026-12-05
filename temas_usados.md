@@ -51,3 +51,10 @@ Formato: fecha | id | categoría | tema
 - 2026-12-04 | v50 | DISEÑO / FÍSICA (EN) | Formato HISTORIA: lápices hexagonales (no ruedan de la mesa) — 04/12 23:30 mLlo--xJmCE
 - 2026-12-04 | v51 | CIENCIA (EN) | Formato HISTORIA: sal en carreteras heladas (agua salada se congela a menos temperatura) — 04/12 23:45 qOKnPUENqxU
 - 2026-12-04 | v52 | DISEÑO (EN) | Formato HISTORIA: bultitos de la F y la J del teclado (fila guía) — PREPARADO 05/12 14:00 (rama media-v52)
+- 2026-12-05 | v53 | AVIACIÓN / FÍSICA (EN) | Formato HISTORIA: agujerito de la ventanilla del avión (respiradero: la presión la aguanta el panel exterior; evita vaho) — 2026-12-05 22:15 pKfIe17pjD4
+- 2026-12-05 | v54 | DISEÑO (EN) | Formato HISTORIA: señal de STOP octogonal (única forma: se reconoce con nieve o por detrás) — 2026-12-05 23:00 KquKsZ0xIzU
+- 2026-12-05 | v55 | DISEÑO (EN) | Formato HISTORIA: agujerito de abajo del candado (drenaje: el agua sale y no se oxida ni se congela) — 2026-12-05 23:45 WEVMRHXtLwM
+- 2026-12-05 | v59 | FÍSICA (EN) | Formato HISTORIA: estrías del tapón (agarre/fricción con manos mojadas) — 2026-12-06 14:00 sImljHXbQ7M
+- 2026-12-05 | v57 | FÍSICA / SONIDO (EN) | Formato HISTORIA: silbato de la tetera (vapor por dos agujeros → vibración = sonido) — 2026-12-06 17:00 88ggWt9zGD0
+- 2026-12-05 | v56 | FÍSICA / CASA (EN) | Formato HISTORIA: hueco bajo la puerta del baño (entra aire para que el extractor funcione) — 2026-12-06 20:00 FzzeFJF32DY
+- 2026-12-05 | v58 | INGENIERÍA (EN) | Formato HISTORIA: bandas sonoras del arcén (vibración + ruido despiertan al conductor) — 2026-12-06 23:00 QVINej0Nj4U

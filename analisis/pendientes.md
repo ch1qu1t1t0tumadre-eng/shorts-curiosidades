@@ -25,3 +25,11 @@ Los vídeos sin carpeta work/ (lote, ciencia) se analizan igual con su escenas d
 | work/v49 | hjLqX5ovlIE | 04/12 23:00 (historia, galletas) |
 | work/v50 | mLlo--xJmCE | 04/12 23:30 (historia, lápices) |
 | work/v51 | qOKnPUENqxU | 04/12 23:45 (historia, sal) |
+| work/v52 | 5mh0en6QB_k | 05/12 21:30 (historia, teclado) |
+| work/v53 | pKfIe17pjD4 | 05/12 22:15 (historia, avion) |
+| work/v54 | KquKsZ0xIzU | 05/12 23:00 (historia, stop) |
+| work/v55 | WEVMRHXtLwM | 05/12 23:45 (historia, candado) |
+| work/v59 | sImljHXbQ7M | 06/12 14:00 (historia, tapon) |
+| work/v57 | 88ggWt9zGD0 | 06/12 17:00 (historia, tetera) |
+| work/v56 | FzzeFJF32DY | 06/12 20:00 (historia, puerta) |
+| work/v58 | QVINej0Nj4U | 06/12 23:00 (historia, autopista) |
