@@ -63,7 +63,9 @@ Los vídeos preparados por adelantado se suben ya programados y se apuntan aquí
 | 2026-12-04 (vie) | 23:00 | Why He Stabbed Holes In His Crackers 🍪 #shorts | youtube.com/shorts/hjLqX5ovlIE (v49, FORMATO HISTORIA, con miniatura) |
 | 2026-12-04 (vie) | 23:30 | Why He Shaved His Round Pencils Into Six Sides ✏️ #shorts | youtube.com/shorts/mLlo--xJmCE (v50, con miniatura; recuperando huecos del día a petición del dueño) |
 | 2026-12-04 (vie) | 23:45 | Why He Threw Salt All Over A Frozen Road 🧂 #shorts | youtube.com/shorts/qOKnPUENqxU (v51, con miniatura) |
-| 2026-12-05 (sáb) | 14:00 / 17:00 / 20:00 | (no se hicieron: la tarea diaria no se ejecutó; el dueño pidió por la noche «publícame los de hoy») | — |
+| 2026-12-05 (sáb) | 21:30 | Why He Glued Tiny Bumps On His Keyboard ⌨️ #shorts | youtube.com/shorts/5mh0en6QB_k (v52, PUBLICADO hoy a las ~21:30 desde otra sesión) |
+| 2026-12-05 (sáb) | (tarde-noche) | Padlocks 🔒 (WEVMRHXtLwM) · Stop Signs 🛑 (KquKsZ0xIzU) · Airplane Window ✈️ (pKfIe17pjD4) | «Programado» para el 05/12 (subidos desde otra sesión; rama `media` 20261205-06) |
+| 2026-12-06 (dom) | 4 huecos | Highway grooves 🛣️ (QVINej0Nj4U) · Bathroom doors 🚪 (FzzeFJF32DY) · Kettle 🫖 (88ggWt9zGD0) · Bottle caps 🥤 (sImljHXbQ7M) | «Programado» para el 06/12 (otra sesión). **La tarea diaria del 06/12 NO debe hacer vídeos nuevos si siguen ahí.** |
 | 2026-12-05 (sáb) | 21:30 | Why He Glued Tiny Bumps On His Keyboard ⌨️ #shorts | youtube.com/shorts/5mh0en6QB_k (v52, con miniatura; el borrador «keyboard» de la subida fallida del 04/12 sigue en Studio sin terminar) |
 | 2026-12-05 (sáb) | 22:15 | Why He Drilled A Hole In His Airplane Window ✈️ #shorts | youtube.com/shorts/pKfIe17pjD4 (v53, FORMATO HISTORIA, con miniatura) |
 | 2026-12-05 (sáb) | 23:00 | Why He Cut The Corners Off His Stop Signs 🛑 #shorts | youtube.com/shorts/KquKsZ0xIzU (v54, FORMATO HISTORIA, con miniatura) |
@@ -72,6 +74,9 @@ Los vídeos preparados por adelantado se suben ya programados y se apuntan aquí
 | 2026-12-06 (dom) | 17:00 | Why He Drilled Two Tiny Holes In His Kettle 🫖 #shorts | youtube.com/shorts/88ggWt9zGD0 (v57, FORMATO HISTORIA, con miniatura) |
 | 2026-12-06 (dom) | 20:00 | Why He Sawed The Bottom Off His Bathroom Doors 🚪 #shorts | youtube.com/shorts/FzzeFJF32DY (v56, FORMATO HISTORIA, con miniatura) |
 | 2026-12-06 (dom) | 23:00 | Why He Cut Grooves Into The Edge Of His Highway 🛣️ #shorts | youtube.com/shorts/QVINej0Nj4U (v58, FORMATO HISTORIA, con miniatura) |
+
+
+**05/12 (21:47–22:10, tarea diaria tarde):** el PC estaba apagado hasta la noche. Al llegar, el día ya estaba lleno desde otra sesión (teclado publicado + 3 programados hoy + 4 para el 06/12). Por error se volvió a subir v52 → quedó como **BORRADOR duplicado** (5DRPc0VsukQ, no se publica; también sigue el borrador «keyboard» del 04/12). No se borraron. Sin créditos gastados (ElevenLabs: 58.120 restantes).
 
 **Resultado 28/11 (13:30):** los 2 huecos del sábado ya estaban ocupados (v33 20:00, v32 23:00), ambos siguen «Programado» en Studio. Sin vídeo nuevo ni créditos gastados (ElevenLabs: 101.255 restantes). Ningún Short de pendientes.md tiene aún ≥3 días (v28 los cumple el 29/11 a las 17:00): análisis aplazado. **Huecos libres próximos: domingo 29/11 20:00 y 23:00.** → ACTUALIZADO 28/11 23:20: el domingo 29/11 ya está lleno (v35, v36). Próximos libres: lunes 30/11 20:00, 23:00 y 01/12 01:00.
 

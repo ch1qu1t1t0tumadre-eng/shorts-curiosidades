@@ -11,3 +11,7 @@ Lo rellena `pipeline/analizar_retencion.py` (ver INSTRUCCIONES.md, «ANÁLISIS D
 | v46 microondas (03/12 21:00) | yUFUVxkDJyc | 72,4 | 1,1 K (1 día) | — | — | — | — |
 | v48 tapa café (03/12 22:00) | ezQxRpzRr6c | 68,4 | 1,1 K (1 día) | — | — | — | — |
 | v47 lata (03/12 23:00) | 9tkOUny-U14 | 70,8 | 1,1 K (1 día) | — | — | — | — |
+| v49 galletas (04/12 23:00) | hjLqX5ovlIE | 77,1 | 3,7 K (1 día) | — | — | — | fotograma 0: tenedor gigante clavándose en la masa |
+| v50 lápices (04/12 23:30) | mLlo--xJmCE | 59,2 | 1,1 K (1 día) | — | — | fotograma 0: chico diminuto sobre un lápiz fino, acción poco visible | — |
+| v51 sal (04/12 23:45) | qOKnPUENqxU | 63,5 | 1,1 K (1 día) | — | — | tema con respuesta ya conocida | — |
+| v32 alcantarillas (28/11 23:00) | BnrbuRRQn9I | 80,7 | 26,8 K (7 días) | — | — | — | récord de vistas del canal |
