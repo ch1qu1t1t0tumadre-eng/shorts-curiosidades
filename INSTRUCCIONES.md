@@ -35,6 +35,11 @@ Actúa como un creador de vídeos cortos de primer nivel, experto en todos los t
 6. Cada Short nuevo que subas se añade a `analisis/pendientes.md` con su carpeta, ID y fecha.
 
 **LECCIONES DE LOS VÍDEOS (se añaden aquí, la más reciente arriba):**
+- 07/12/2026 (tarde) — primeras CURVAS de retención de 19 Shorts (26/11–04/12), sacadas con studio_curva.js:
+  - Los 3 que despegaron (aceras 81 % / 29,1 K, alcantarillas 81 % / 26,8 K, galletas 78 % / 5,9 K) pierden solo **18–26 puntos entre el segundo 3 y el 10** y siguen por encima del **80 % de la curva en el segundo 30**. Los 15 que se quedaron en ~1 K pierden **30–48 puntos** en ese mismo tramo (depósito de agua 48, golf 44, sal 41, patatas 41) y llegan al segundo 30 con 48–71.
+  - El guion de 3–10 s es casi palabra por palabra igual en todos («See, two crews…» → «His boss sees… Kid, …»), así que la diferencia NO es el montaje de ese tramo: es si la pregunta del gancho engancha. En el segundo 3–10 el espectador decide si de verdad no sabe la respuesta; si la adivina (sal = derrite, depósito = presión, tapón = agarre) se va.
+  - Rascacielos y lápices caen 20–40 puntos en el ÚLTIMO 2,5 % del vídeo (otros no): revisar que el render acabe justo en «Because, just like» sin cola muda ni fundido.
+  - REGLAS: (a) prueba del amigo: antes de escribir, si un amigo respondería la pregunta del título en 3 s con una palabra, descartar el tema; (b) objetivo medible para cada vídeo nuevo: ≤26 puntos de caída entre 3 y 10 s; (c) en la previa final comprobar que el último fotograma coincide con la última palabra (sin cola).
 - 07/12/2026 — v52–v59 (05–06/12), datos de Studio a las 12:50 del 07/12:
   - STOP 82,8 % / **27,5 K** · teclado 83,3 % / 12,7 K · puerta del baño **87,1 %** / 11,4 K · tetera 74,6 % / 5,9 K · arcén 72,0 % / 4,3 K · candado 63,7 % / 1,1 K · tapón 61,7 % / 1,1 K · ventanilla del avión 35,2 % / 1,2 K. Galletas ya va por 5,9 K (78 %).
   - El corte está muy claro: **con ≥72 % «se quedaron» el vídeo despega (4–27 K); con ≤64 % se queda en la tanda mínima de 1,1 K**, a cualquier hora (el 14:00 del tapón no es la causa: el candado a las 23:45 sacó lo mismo).

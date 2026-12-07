@@ -23,3 +23,29 @@ Lo rellena `pipeline/analizar_retencion.py` (ver INSTRUCCIONES.md, «ANÁLISIS D
 | v57 tetera (06/12 17:00) | 88ggWt9zGD0 | 74,6 | 5,9 K (1 día) | — | — | — | — |
 | v56 puerta baño (06/12 20:00) | FzzeFJF32DY | 87,1 | 11,4 K (1 día) | — | — | — | récord de «se quedaron» |
 | v58 arcén (06/12 23:00) | QVINej0Nj4U | 72,0 | 4,3 K (1 día) | — | — | — | — |
+
+## Curvas de retención (sacadas el 07/12/2026 tarde; % de la curva de Studio, puede pasar de 100 por los bucles)
+
+| vídeo | ID | se quedaron | vistas (07/12) | curva s3 | caída s3→s10 | curva s30 | curva final |
+|---|---|---|---|---|---|---|---|
+| v27 aceras | rwYaNaUTb0E | 81,0 | 29,1 K | 109 | 19 | 83 | 73 |
+| v32 alcantarillas | BnrbuRRQn9I | 80,7 | 26,8 K | 114 | 18 | 80 | 50 |
+| v49 galletas | hjLqX5ovlIE | 78,4 | 5,9 K | 124 | 26 | 85 | 65 |
+| v33 rascacielos | b-YFFZyhGIU | 60,6 | 2,3 K | 118 | 31 | 70 | 28 (cae en el último 2,5 %) |
+| v31 cables | 3zbpHI190KQ | 59,8 | 1,5 K | 119 | 30 | 71 | 49 |
+| v29 neumáticos | SknGOsyv4Hw | 59,3 | 1,3 K | 111 | 34 | 61 | 41 |
+| v50 lápices | mLlo--xJmCE | 60,7 | 1,2 K | 119 | 30 | 69 | 31 (cae en el último 2,5 %) |
+| v47 lata | 9tkOUny-U14 | 72,0 | 1,2 K | 109 | 36 | 57 | 43 |
+| v37 alerón | vgOl4aWljrg | 58,7 | 1,2 K | 113 | 40 | 57 | 39 |
+| v45 depósito | yokKleVHvn0 | 69,4 | 1,2 K | 115 | 48 | 55 | 45 |
+| v51 sal | qOKnPUENqxU | 63,2 | 1,2 K | 109 | 41 | 55 | 41 |
+| v38 flechas | tBl9Q7MSkbg | 67,7 | 1,2 K | 111 | 38 | 53 | 35 |
+| v48 tapa café | ezQxRpzRr6c | 69,2 | 1,1 K | 111 | 36 | 61 | 47 |
+| v46 microondas | yUFUVxkDJyc | 72,8 | 1,1 K | 113 | 36 | 57 | 45 |
+| v28 patatas | OG0L6GLIfX8 | 62,6 | 1,1 K | 109 | 41 | 48 | 37 |
+| v30 ventanillas | EusHMH_q1Cs | 64,5 | 1,0 K | 109 | 30 | 53 | 39 |
+| v35 golf (egghead) | V9ICpbWKtR8 | 64,1 | 1,0 K | 113 | 44 | 49 | 37 |
+| v26 Pisa | YScXMoBdEZI | 44,9 | 933 | 172 | 36 | 114 | 111 (curva rara: pocos espectadores en bucle) |
+| v34 barco (egghead) | ollZ8ns7Rxs | 84,2 | 23 | — | — | — | muestra demasiado pequeña |
+
+No se generaron analisis/vNN.md: las carpetas work/ (words.json) de esas sesiones ya no existen. v36 helicóptero (sPdiveVMHV8, 68,4 %, 24 vistas): sin curva.
