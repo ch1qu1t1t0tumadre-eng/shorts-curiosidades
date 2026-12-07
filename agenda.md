@@ -74,7 +74,14 @@ Los vídeos preparados por adelantado se suben ya programados y se apuntan aquí
 | 2026-12-06 (dom) | 17:00 | Why He Drilled Two Tiny Holes In His Kettle 🫖 #shorts | youtube.com/shorts/88ggWt9zGD0 (v57, FORMATO HISTORIA, con miniatura) |
 | 2026-12-06 (dom) | 20:00 | Why He Sawed The Bottom Off His Bathroom Doors 🚪 #shorts | youtube.com/shorts/FzzeFJF32DY (v56, FORMATO HISTORIA, con miniatura) |
 | 2026-12-06 (dom) | 23:00 | Why He Cut Grooves Into The Edge Of His Highway 🛣️ #shorts | youtube.com/shorts/QVINej0Nj4U (v58, FORMATO HISTORIA, con miniatura) |
+| 2026-12-07 (lun) | 14:00 | Why He Hammered Metal Buttons Into His Jeans 👖 #shorts | youtube.com/shorts/SbrhDThLk1M (v60, FORMATO HISTORIA, con miniatura) |
+| 2026-12-07 (lun) | 17:00 | Why He Dumped Sharp Rocks Under His Train Tracks 🚂 #shorts | youtube.com/shorts/uk5s6SzuV4I (v61, FORMATO HISTORIA, con miniatura) |
+| 2026-12-07 (lun) | 20:00 | Why He Poked Tiny Holes In His Tire Mold 🛞 #shorts | youtube.com/shorts/8DEFaD52GZs (v62, FORMATO HISTORIA, con miniatura) |
+| 2026-12-07 (lun) | 23:00 | Why He Made His Tape Measure Hook Loose 📏 #shorts | youtube.com/shorts/M0Fm86IgnQ4 (v63, FORMATO HISTORIA, con miniatura) |
 
+
+
+**07/12 (12:20–13:15, a petición del dueño «prepara los de hoy»):** v60–v63 hechos y programados 14/17/20/23 h, todos con miniatura. Vídeos en la rama `media` (commit 903393b, media/20261207_1..4). ElevenLabs: 54.840 créditos restantes.
 
 **05/12 (21:47–22:10, tarea diaria tarde):** el PC estaba apagado hasta la noche. Al llegar, el día ya estaba lleno desde otra sesión (teclado publicado + 3 programados hoy + 4 para el 06/12). Por error se volvió a subir v52 → quedó como **BORRADOR duplicado** (5DRPc0VsukQ, no se publica; también sigue el borrador «keyboard» del 04/12). No se borraron. Sin créditos gastados (ElevenLabs: 58.120 restantes).
 

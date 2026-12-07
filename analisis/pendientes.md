@@ -34,3 +34,7 @@ Los vídeos sin carpeta work/ (lote, ciencia) se analizan igual con su escenas d
 | work/v56 | FzzeFJF32DY | 06/12 20:00 (historia, puerta) |
 | work/v58 | QVINej0Nj4U | 06/12 23:00 (historia, autopista) |
 | (sin carpeta; ejemplos/escenas_v52) | 5mh0en6QB_k | 05/12 21:30 (historia, teclado; publicado desde otra sesión) |
+| work/v60 | SbrhDThLk1M | 07/12 14:00 (historia, vaqueros) |
+| work/v61 | uk5s6SzuV4I | 07/12 17:00 (historia, vías del tren) |
+| work/v62 | 8DEFaD52GZs | 07/12 20:00 (historia, neumáticos) |
+| work/v63 | M0Fm86IgnQ4 | 07/12 23:00 (historia, metro) |

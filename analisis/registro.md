@@ -15,3 +15,11 @@ Lo rellena `pipeline/analizar_retencion.py` (ver INSTRUCCIONES.md, «ANÁLISIS D
 | v50 lápices (04/12 23:30) | mLlo--xJmCE | 59,2 | 1,1 K (1 día) | — | — | fotograma 0: chico diminuto sobre un lápiz fino, acción poco visible | — |
 | v51 sal (04/12 23:45) | qOKnPUENqxU | 63,5 | 1,1 K (1 día) | — | — | tema con respuesta ya conocida | — |
 | v32 alcantarillas (28/11 23:00) | BnrbuRRQn9I | 80,7 | 26,8 K (7 días) | — | — | — | récord de vistas del canal |
+| v52 teclado (05/12 ~21:30) | 5mh0en6QB_k | 83,3 | 12,7 K (2 días) | — | — | — | — |
+| v53 ventanilla avión (05/12 22:15) | pKfIe17pjD4 | 35,2 | 1,2 K (2 días) | — | — | — | — |
+| v54 señal STOP (05/12 23:00) | KquKsZ0xIzU | 82,8 | 27,5 K (2 días) | — | — | — | récord de vistas |
+| v55 candado (05/12 23:45) | WEVMRHXtLwM | 63,7 | 1,1 K (2 días) | — | — | — | — |
+| v59 tapón (06/12 14:00) | sImljHXbQ7M | 61,7 | 1,1 K (1 día) | — | — | respuesta obvia (agarre) | — |
+| v57 tetera (06/12 17:00) | 88ggWt9zGD0 | 74,6 | 5,9 K (1 día) | — | — | — | — |
+| v56 puerta baño (06/12 20:00) | FzzeFJF32DY | 87,1 | 11,4 K (1 día) | — | — | — | récord de «se quedaron» |
+| v58 arcén (06/12 23:00) | QVINej0Nj4U | 72,0 | 4,3 K (1 día) | — | — | — | — |

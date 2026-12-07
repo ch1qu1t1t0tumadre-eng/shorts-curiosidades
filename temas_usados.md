@@ -58,3 +58,7 @@ Formato: fecha | id | categoría | tema
 - 2026-12-05 | v57 | FÍSICA / SONIDO (EN) | Formato HISTORIA: silbato de la tetera (vapor por dos agujeros → vibración = sonido) — 2026-12-06 17:00 88ggWt9zGD0
 - 2026-12-05 | v56 | FÍSICA / CASA (EN) | Formato HISTORIA: hueco bajo la puerta del baño (entra aire para que el extractor funcione) — 2026-12-06 20:00 FzzeFJF32DY
 - 2026-12-05 | v58 | INGENIERÍA (EN) | Formato HISTORIA: bandas sonoras del arcén (vibración + ruido despiertan al conductor) — 2026-12-06 23:00 QVINej0Nj4U
+- 2026-12-07 | v60 | DISEÑO / FÍSICA (EN) | Formato HISTORIA: remaches de cobre en los bolsillos de los vaqueros (refuerzan las esquinas, puntos de tensión) — 2026-12-07 14:00 SbrhDThLk1M
+- 2026-12-07 | v61 | INGENIERÍA (EN) | Formato HISTORIA: piedras (balasto) bajo las vías del tren (reparten el peso, drenan, sujetan traviesas) — 2026-12-07 17:00 uk5s6SzuV4I
+- 2026-12-07 | v62 | COCHES / FÍSICA (EN) | Formato HISTORIA: «pelos» de los neumáticos nuevos (respiraderos del molde para que salga el aire) — 2026-12-07 20:00 8DEFaD52GZs
+- 2026-12-07 | v63 | HERRAMIENTAS / DISEÑO (EN) | Formato HISTORIA: gancho flojo del metro (se mueve su propio grosor: medidas por dentro y por fuera) — 2026-12-07 23:00 M0Fm86IgnQ4
