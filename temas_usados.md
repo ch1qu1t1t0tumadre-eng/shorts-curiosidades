@@ -62,3 +62,6 @@ Formato: fecha | id | categoría | tema
 - 2026-12-07 | v61 | INGENIERÍA (EN) | Formato HISTORIA: piedras (balasto) bajo las vías del tren (reparten el peso, drenan, sujetan traviesas) — 2026-12-07 17:00 uk5s6SzuV4I
 - 2026-12-07 | v62 | COCHES / FÍSICA (EN) | Formato HISTORIA: «pelos» de los neumáticos nuevos (respiraderos del molde para que salga el aire) — 2026-12-07 20:00 8DEFaD52GZs
 - 2026-12-07 | v63 | HERRAMIENTAS / DISEÑO (EN) | Formato HISTORIA: gancho flojo del metro (se mueve su propio grosor: medidas por dentro y por fuera) — 2026-12-07 23:00 M0Fm86IgnQ4
+- 2026-12-08 | v64 | COCHES / FÍSICA (EN) | Formato HISTORIA: retrovisor del copiloto convexo («objects are closer than they appear»: más campo de visión, todo más pequeño) — 2026-12-08 17:00 IGrY5jBPNoA
+- 2026-12-08 | v65 | CASA / DISEÑO (EN) | Formato HISTORIA: agujeros de las clavijas del enchufe (los bultitos de los contactos encajan y sujetan la clavija) — 2026-12-08 20:00 11unqrND5KU
+- 2026-12-08 | v66 | CASA / DISEÑO (EN) | Formato HISTORIA: cuadradito de color del tubo de pasta de dientes (marca para el sensor de la selladora; el color NO indica ingredientes) — 2026-12-08 23:00 Qm-M8Bfafiw

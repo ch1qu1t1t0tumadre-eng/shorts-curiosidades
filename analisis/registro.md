@@ -49,3 +49,20 @@ Lo rellena `pipeline/analizar_retencion.py` (ver INSTRUCCIONES.md, «ANÁLISIS D
 | v34 barco (egghead) | ollZ8ns7Rxs | 84,2 | 23 | — | — | — | muestra demasiado pequeña |
 
 No se generaron analisis/vNN.md: las carpetas work/ (words.json) de esas sesiones ya no existen. v36 helicóptero (sPdiveVMHV8, 68,4 %, 24 vistas): sin curva.
+
+## Curvas 05–06/12 y totales 07/12 (sacadas el 08/12/2026 a las 15:30)
+
+| vídeo | ID | se quedaron | vistas (08/12) | curva s0 | caída s3→s10 | curva s30 | curva final |
+|---|---|---|---|---|---|---|---|
+| v56 puerta del baño | FzzeFJF32DY | 87,6 | 28,5 K | 172 | 24 | 95 | 73 |
+| v54 STOP | KquKsZ0xIzU | 82,8 | 27,5 K | 151 | 19 | 87 | 59 |
+| v52 teclado | 5mh0en6QB_k | 83,5 | 15,0 K | 155 | 23 | 85 | 65 |
+| v57 tetera | 88ggWt9zGD0 | 75,5 | 7,1 K | 158 | 26 | 78 | 63 |
+| v58 arcén | QVINej0Nj4U | 75,2 | 6,1 K | 151 | 35 | 74 | 56 |
+| v59 tapón | sImljHXbQ7M | 62,2 | 1,2 K | 136 | 30 | 64 | 42 |
+| v53 ventanilla avión | pKfIe17pjD4 | 35,5 | 1,2 K | 127 | 55 | 40 | 28 |
+| v55 candado | WEVMRHXtLwM | 64,0 | 1,1 K | 132 | 32 | 65 | 36 |
+| v62 pelos del neumático (07/12) | 8DEFaD52GZs | 78,9 | 4,8 K (1 día) | — | — | — | — |
+| v61 vías del tren (07/12) | uk5s6SzuV4I | 65,5 | 1,5 K (1 día) | — | — | — | — |
+| v60 vaqueros (07/12) | SbrhDThLk1M | 64,0 | 1,3 K (1 día) | — | — | — | — |
+| v63 metro de cinta (07/12) | M0Fm86IgnQ4 | 50,4 | 1,1 K (1 día) | — | — | — | — |
