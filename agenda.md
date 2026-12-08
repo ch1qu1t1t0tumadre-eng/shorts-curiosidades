@@ -146,3 +146,9 @@ Se suben igual que los del lote (privado + programado, con miniatura). No genera
 | 2026-12-08 (mar) | 17:00 | Why He Bent His Car Mirror On Purpose 🚗 #shorts | youtube.com/shorts/IGrY5jBPNoA (v64, FORMATO HISTORIA, con miniatura) |
 | 2026-12-08 (mar) | 20:00 | Why He Drilled Holes In His Plugs 🔌 #shorts | youtube.com/shorts/11unqrND5KU (v65, FORMATO HISTORIA, con miniatura) |
 | 2026-12-08 (mar) | 23:00 | Why He Painted A Square On Every Toothpaste Tube 🪥 #shorts | youtube.com/shorts/Qm-M8Bfafiw (v66, FORMATO HISTORIA, con miniatura) |
+| 2026-12-09 (mié) | 14:00 | Why He Cut Gaps Into His Ice Cube Tray 🧊 #shorts | youtube.com/shorts/DWgAcDr-h8I (v67, FORMATO HISTORIA, con miniatura; hecho el 08/12 por la tarea diaria) |
+| 2026-12-09 (mié) | 23:00 | Why He Drew A Tiny Arrow On His Gas Gauge ⛽ #shorts | youtube.com/shorts/uwqnW7TerVY (v69, FORMATO HISTORIA, con miniatura; hecho el 08/12) |
+| — | (privado, sin fecha) | Why He Painted A Square On Every Toothpaste Tube 🪥 #shorts | youtube.com/shorts/zgBhYKzCBRU (v68: MISMO TEMA que Qm-M8Bfafiw del 08/12 23:00; queda privado para que el dueño decida) |
+
+**08/12 15:40–16:25 (tarea diaria, arrancó tarde):** a la vez corría otra sesión (pedida por el dueño a las 15:20) que hizo v64–v66 para 17/20/23 h. La tarea diaria no lo vio (aún no había hecho commit) y subió 3 vídeos más a esas mismas horas. Arreglado: cubitera → **09/12 14:00**, flecha de la gasolina → **09/12 23:00**, la pasta de dientes repetida → privada sin fecha. **La tarea del 09/12 solo tiene que hacer 17:00 y 20:00.** Créditos ElevenLabs libres tras hacerlos: 48.789 (renuevan el 24/12).
+

@@ -23,6 +23,10 @@ Lo rellena `pipeline/analizar_retencion.py` (ver INSTRUCCIONES.md, «ANÁLISIS D
 | v57 tetera (06/12 17:00) | 88ggWt9zGD0 | 74,6 | 5,9 K (1 día) | — | — | — | — |
 | v56 puerta baño (06/12 20:00) | FzzeFJF32DY | 87,1 | 11,4 K (1 día) | — | — | — | récord de «se quedaron» |
 | v58 arcén (06/12 23:00) | QVINej0Nj4U | 72,0 | 4,3 K (1 día) | — | — | — | — |
+| v60 vaqueros (07/12 14:00) | SbrhDThLk1M | 64,0 | 1,3 K (1 día) | — | — | herramienta/prenda: respuesta adivinable (refuerzo) | — |
+| v61 vías del tren (07/12 17:00) | uk5s6SzuV4I | 65,6 | 1,5 K (1 día) | — | — | infraestructura que nadie mira | — |
+| v62 pelos neumático (07/12 20:00) | 8DEFaD52GZs | 79,0 | 5,1 K (1 día; 1.030 en la última hora) | — | — | — | detalle raro que todo el mundo ha visto y nadie sabe |
+| v63 metro (07/12 23:00) | M0Fm86IgnQ4 | 50,3 | 1,1 K (1 día) | — | — | gancho de 12 palabras, objeto diminuto, explicación abstracta (grosor) | — |
 
 ## Curvas de retención (sacadas el 07/12/2026 tarde; % de la curva de Studio, puede pasar de 100 por los bucles)
 
@@ -66,3 +70,13 @@ No se generaron analisis/vNN.md: las carpetas work/ (words.json) de esas sesione
 | v61 vías del tren (07/12) | uk5s6SzuV4I | 65,5 | 1,5 K (1 día) | — | — | — | — |
 | v60 vaqueros (07/12) | SbrhDThLk1M | 64,0 | 1,3 K (1 día) | — | — | — | — |
 | v63 metro de cinta (07/12) | M0Fm86IgnQ4 | 50,4 | 1,1 K (1 día) | — | — | — | — |
+
+### Curvas sacadas el 08/12/2026 (tarea diaria; s3/s10/s30 aproximados con la curva de 41 puntos)
+
+| vídeo | ID | se quedaron | vistas (08/12) | curva s3 | caída s3→s10 | curva s30 | curva final |
+|---|---|---|---|---|---|---|---|
+| v54 señal STOP | KquKsZ0xIzU | 82,8 | 27,5 K | 114 | 18 | 87 | 59 |
+| v52 teclado | 5mh0en6QB_k | 83,5 | 15,0 K | 118 | 24 | 85 | 63 |
+| v55 candado | WEVMRHXtLwM | 64,0 | 1,1 K | 111 | 31 | 66 | 35 |
+| v53 ventanilla avión | pKfIe17pjD4 | 35,5 | 1,2 K | 113 | 54 (se van entre s4 y s8) | 41 | 28 |
+

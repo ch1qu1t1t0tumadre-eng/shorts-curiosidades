@@ -65,3 +65,6 @@ Formato: fecha | id | categoría | tema
 - 2026-12-08 | v64 | COCHES / FÍSICA (EN) | Formato HISTORIA: retrovisor del copiloto convexo («objects are closer than they appear»: más campo de visión, todo más pequeño) — 2026-12-08 17:00 IGrY5jBPNoA
 - 2026-12-08 | v65 | CASA / DISEÑO (EN) | Formato HISTORIA: agujeros de las clavijas del enchufe (los bultitos de los contactos encajan y sujetan la clavija) — 2026-12-08 20:00 11unqrND5KU
 - 2026-12-08 | v66 | CASA / DISEÑO (EN) | Formato HISTORIA: cuadradito de color del tubo de pasta de dientes (marca para el sensor de la selladora; el color NO indica ingredientes) — 2026-12-08 23:00 Qm-M8Bfafiw
+- 2026-12-08 | v67 | CASA / FÍSICA (EN) | Formato HISTORIA: muescas en las paredes de la cubitera (vasos comunicantes: llenas un hueco y los demás se llenan solos) — 2026-12-09 14:00 DWgAcDr-h8I
+- 2026-12-08 | v68 | CASA / DISEÑO (EN) | (REPETIDO con v66) cuadradito del tubo de pasta de dientes — privado sin fecha zgBhYKzCBRU
+- 2026-12-08 | v69 | COCHES / DISEÑO (EN) | Formato HISTORIA: flechita junto al indicador de gasolina (apunta al lado de la tapa del depósito) — 2026-12-09 23:00 uwqnW7TerVY
