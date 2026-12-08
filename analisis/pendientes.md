@@ -14,3 +14,4 @@ Los vídeos sin carpeta work/ (lote, ciencia) se analizan igual con su escenas d
 | work/v66 | Qm-M8Bfafiw | 08/12 23:00 (historia, pasta de dientes) |
 | work/v67 | DWgAcDr-h8I | 09/12 14:00 (historia, cubitera) |
 | work/v69 | uwqnW7TerVY | 09/12 23:00 (historia, flecha gasolina) |
+| work/v67 | Sq3iD6eVWZs | (privado, sin fecha) (historia, puertas de baño público) |

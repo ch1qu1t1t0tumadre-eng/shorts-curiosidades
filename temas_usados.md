@@ -68,3 +68,4 @@ Formato: fecha | id | categoría | tema
 - 2026-12-08 | v67 | CASA / FÍSICA (EN) | Formato HISTORIA: muescas en las paredes de la cubitera (vasos comunicantes: llenas un hueco y los demás se llenan solos) — 2026-12-09 14:00 DWgAcDr-h8I
 - 2026-12-08 | v68 | CASA / DISEÑO (EN) | (REPETIDO con v66) cuadradito del tubo de pasta de dientes — privado sin fecha zgBhYKzCBRU
 - 2026-12-08 | v69 | COCHES / DISEÑO (EN) | Formato HISTORIA: flechita junto al indicador de gasolina (apunta al lado de la tapa del depósito) — 2026-12-09 23:00 uwqnW7TerVY
+- 2026-12-08 | v67 | CASA / DISEÑO (EN) | Formato HISTORIA: hueco bajo las puertas de los baños públicos (fregar de una pasada, aire, ver y ayudar a quien se desmaya) — privado Sq3iD6eVWZs
