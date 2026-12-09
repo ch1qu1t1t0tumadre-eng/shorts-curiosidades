@@ -152,5 +152,7 @@ Se suben igual que los del lote (privado + programado, con miniatura). No genera
 
 **08/12 15:40–16:25 (tarea diaria, arrancó tarde):** a la vez corría otra sesión (pedida por el dueño a las 15:20) que hizo v64–v66 para 17/20/23 h. La tarea diaria no lo vio (aún no había hecho commit) y subió 3 vídeos más a esas mismas horas. Arreglado: cubitera → **09/12 14:00**, flecha de la gasolina → **09/12 23:00**, la pasta de dientes repetida → privada sin fecha. **La tarea del 09/12 solo tiene que hacer 17:00 y 20:00.** Créditos ElevenLabs libres tras hacerlos: 48.789 (renuevan el 24/12).
 
-| 2026-12-09 (mié) | 17:00 | (EN PREPARACIÓN por la sesión del dueño desde las 11:05 — la tarea diaria NO debe hacer este hueco) | — |
-| 2026-12-09 (mié) | 20:00 | (EN PREPARACIÓN por la sesión del dueño desde las 11:05 — la tarea diaria NO debe hacer este hueco) | — |
+| 2026-12-09 (mié) | 17:00 | Why He Glued Yellow Bumps On His Sidewalk 🟨 #shorts | youtube.com/shorts/wcARlUAEHMM (v70, FORMATO HISTORIA, con miniatura; sesión del dueño) |
+| 2026-12-09 (mié) | 20:00 | Why He Bent The Pipe Under His Sink 🚰 #shorts | youtube.com/shorts/cXmI8QFY5Nw (v71, FORMATO HISTORIA, con miniatura; sesión del dueño) |
+
+**09/12 11:45 (sesión del dueño):** los 4 huecos del 09/12 están programados (cubitera 14:00, bultos amarillos 17:00, sifón 20:00, gasolina 23:00). **La tarea diaria del 09/12 NO debe hacer vídeos hoy**: solo la revisión (parte A).

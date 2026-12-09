@@ -69,3 +69,5 @@ Formato: fecha | id | categoría | tema
 - 2026-12-08 | v68 | CASA / DISEÑO (EN) | (REPETIDO con v66) cuadradito del tubo de pasta de dientes — privado sin fecha zgBhYKzCBRU
 - 2026-12-08 | v69 | COCHES / DISEÑO (EN) | Formato HISTORIA: flechita junto al indicador de gasolina (apunta al lado de la tapa del depósito) — 2026-12-09 23:00 uwqnW7TerVY
 - 2026-12-08 | v67 | CASA / DISEÑO (EN) | Formato HISTORIA: hueco bajo las puertas de los baños públicos (fregar de una pasada, aire, ver y ayudar a quien se desmaya) — privado Sq3iD6eVWZs
+- 2026-12-09 | v70 | CALLE / ACCESIBILIDAD (EN) | Formato HISTORIA: bultos amarillos de las rampas de los pasos de peatones (aviso táctil para personas ciegas) — 2026-12-09 17:00 wcARlUAEHMM
+- 2026-12-09 | v71 | CASA / FONTANERÍA (EN) | Formato HISTORIA: tubo en U bajo el fregadero (sifón: el agua bloquea el gas de la alcantarilla) — 2026-12-09 20:00 cXmI8QFY5Nw
