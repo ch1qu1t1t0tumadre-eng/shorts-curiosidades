@@ -156,3 +156,6 @@ Se suben igual que los del lote (privado + programado, con miniatura). No genera
 | 2026-12-09 (mié) | 20:00 | Why He Bent The Pipe Under His Sink 🚰 #shorts | youtube.com/shorts/cXmI8QFY5Nw (v71, FORMATO HISTORIA, con miniatura; sesión del dueño) |
 
 **09/12 11:45 (sesión del dueño):** los 4 huecos del 09/12 están programados (cubitera 14:00, bultos amarillos 17:00, sifón 20:00, gasolina 23:00). **La tarea diaria del 09/12 NO debe hacer vídeos hoy**: solo la revisión (parte A).
+
+**09/12 11:45 (tarea diaria):** los 4 huecos de hoy siguen «Programado» en Studio (cubitera 14:00, bultos amarillos 17:00, sifón 20:00, gasolina 23:00). No se hicieron vídeos ni se gastaron créditos. Solo parte A (lección del 09/12, 11:45). El vídeo del enchufe (11unqrND5KU) ya no aparece en la lista de Shorts de Studio; tampoco se ve el de las puertas de baño privado (Sq3iD6eVWZs) entre los recientes. ElevenLabs: 47.036 créditos libres (renuevan el 24/12) → ~54 vídeos.
+

@@ -80,3 +80,19 @@ No se generaron analisis/vNN.md: las carpetas work/ (words.json) de esas sesione
 | v55 candado | WEVMRHXtLwM | 64,0 | 1,1 K | 111 | 31 | 66 | 35 |
 | v53 ventanilla avión | pKfIe17pjD4 | 35,5 | 1,2 K | 113 | 54 (se van entre s4 y s8) | 41 | 28 |
 
+### Datos del 09/12/2026 (11:42, tarea diaria; sin curvas nuevas: ningún pendiente cumple aún 3 días)
+
+| vídeo | ID | se quedaron | vistas (09/12) | vistas última hora | me gusta |
+|---|---|---|---|---|---|
+| v66 pasta de dientes (08/12 23:00) | Qm-M8Bfafiw | 85,3 | 21,6 K (12 h) | 1.865 | 482 |
+| v64 retrovisor (08/12 17:00) | IGrY5jBPNoA | 56,1 | 2,0 K | 36 | 19 |
+| v65 enchufe (08/12 20:00) | 11unqrND5KU | — | ya no está en Studio | — | — |
+| v62 pelos del neumático (07/12) | 8DEFaD52GZs | 81,4 | 21,4 K | — | 501 |
+| v61 vías del tren (07/12) | uk5s6SzuV4I | 66,8 | 2,0 K | — | 40 |
+| v60 vaqueros (07/12) | SbrhDThLk1M | 63,4 | 1,5 K | — | 21 |
+| v63 metro de cinta (07/12) | M0Fm86IgnQ4 | 50,9 | 1,2 K | — | 17 |
+| v56 puerta del baño (06/12) | FzzeFJF32DY | 87,3 | 29,0 K | — | 285 |
+| v57 tetera (06/12) | 88ggWt9zGD0 | 75,5 | 7,2 K | — | 137 |
+| v58 arcén (06/12) | QVINej0Nj4U | 75,5 | 6,4 K | — | 203 |
+| v59 tapón (06/12) | sImljHXbQ7M | 62,2 | 1,2 K | — | 10 |
+

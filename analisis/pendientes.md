@@ -10,7 +10,6 @@ Los vídeos sin carpeta work/ (lote, ciencia) se analizan igual con su escenas d
 | work/v62 | 8DEFaD52GZs | 07/12 20:00 (historia, neumáticos) |
 | work/v63 | M0Fm86IgnQ4 | 07/12 23:00 (historia, metro) |
 | work/v64 | IGrY5jBPNoA | 08/12 17:00 (historia, retrovisor) |
-| work/v65 | 11unqrND5KU | 08/12 20:00 (historia, enchufe) |
 | work/v66 | Qm-M8Bfafiw | 08/12 23:00 (historia, pasta de dientes) |
 | work/v67 | DWgAcDr-h8I | 09/12 14:00 (historia, cubitera) |
 | work/v69 | uwqnW7TerVY | 09/12 23:00 (historia, flecha gasolina) |
