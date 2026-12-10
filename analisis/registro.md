@@ -96,3 +96,18 @@ No se generaron analisis/vNN.md: las carpetas work/ (words.json) de esas sesione
 | v58 arcén (06/12) | QVINej0Nj4U | 75,5 | 6,4 K | — | 203 |
 | v59 tapón (06/12) | sImljHXbQ7M | 62,2 | 1,2 K | — | 10 |
 
+
+### Datos del 10/12/2026 (11:45, tarea diaria) + curvas de los del 07/12 (sin words.json en la rama media: análisis por puntos de la curva de 41)
+
+| vídeo | ID | se quedaron | vistas (10/12) | vistas última hora | me gusta | curva s3 | caída s3→s10 | curva final |
+|---|---|---|---|---|---|---|---|---|
+| v70 bultos amarillos (09/12 17:00) | wcARlUAEHMM | 80,6 | 20,4 K | 415 (385 feed) | 334 | — | — | — |
+| v71 sifón (09/12 20:00) | cXmI8QFY5Nw | 66,1 | 1,7 K | 69 | 41 | — | — | — |
+| v67 cubitera (09/12 14:00) | DWgAcDr-h8I | 54,8 | 1,5 K | 23 | 25 | — | — | — |
+| v69 flecha gasolina (09/12 23:00) | uwqnW7TerVY | 57,9 | 1,0 K | 1 (0 feed) | 14 | — | — | — |
+| v66 pasta de dientes (08/12 23:00) | Qm-M8Bfafiw | 85,2 | 27,5 K | — | 562 | — | — | — |
+| v64 retrovisor (08/12 17:00) | IGrY5jBPNoA | 58,6 | 2,7 K | — | 23 | — | — | — |
+| v62 pelos del neumático (07/12 20:00) | 8DEFaD52GZs | 81,3 | 21,8 K | — | 500 | 119 | 29 | 66 |
+| v61 vías del tren (07/12 17:00) | uk5s6SzuV4I | 67,0 | 2,0 K | — | 43 | 115 | 30 | 43 |
+| v60 vaqueros (07/12 14:00) | SbrhDThLk1M | 63,8 | 1,5 K | — | 22 | 114 | 46 (s4–s6) | 42 |
+| v63 metro de cinta (07/12 23:00) | M0Fm86IgnQ4 | 51,3 | 1,2 K | — | 17 | 110 | 43 (s4–s6) | 38 |
