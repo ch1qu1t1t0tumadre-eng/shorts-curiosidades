@@ -163,3 +163,4 @@ Se suben igual que los del lote (privado + programado, con miniatura). No genera
 **10/12 11:40 (sesión del dueño, «preparame los videos de hoy»): huecos 14:00, 17:00, 20:00 y 23:00 del 10/12 RESERVADOS por esta sesión (v72–v75 en preparación). La tarea diaria del 10/12 NO debe hacer vídeos hoy: solo la revisión (parte A).**
 
 **10/12 11:50 (tarea diaria):** solo parte A (lección del 10/12). Los huecos de hoy están reservados por la sesión del dueño (v72–v75); a las 11:50 aún NO aparece ninguno en Studio (lo último es la gasolina del 09/12 23:00). No se hicieron vídeos ni se gastaron créditos. ElevenLabs: 45.390 créditos libres (renuevan el 24/12) → ~52 vídeos.
+| 2026-12-10 (jue) | 14:00 | Why He Carved Lines Around Every Coin 🪙 #shorts | youtube.com/shorts/G7kx8yYnfDg (v72, FORMATO HISTORIA, con miniatura) |
