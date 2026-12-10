@@ -159,3 +159,5 @@ Se suben igual que los del lote (privado + programado, con miniatura). No genera
 
 **09/12 11:45 (tarea diaria):** los 4 huecos de hoy siguen «Programado» en Studio (cubitera 14:00, bultos amarillos 17:00, sifón 20:00, gasolina 23:00). No se hicieron vídeos ni se gastaron créditos. Solo parte A (lección del 09/12, 11:45). El vídeo del enchufe (11unqrND5KU) ya no aparece en la lista de Shorts de Studio; tampoco se ve el de las puertas de baño privado (Sq3iD6eVWZs) entre los recientes. ElevenLabs: 47.036 créditos libres (renuevan el 24/12) → ~54 vídeos.
 
+
+**10/12 11:40 (sesión del dueño, «preparame los videos de hoy»): huecos 14:00, 17:00, 20:00 y 23:00 del 10/12 RESERVADOS por esta sesión (v72–v75 en preparación). La tarea diaria del 10/12 NO debe hacer vídeos hoy: solo la revisión (parte A).**
