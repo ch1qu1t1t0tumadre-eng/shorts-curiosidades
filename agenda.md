@@ -166,3 +166,6 @@ Se suben igual que los del lote (privado + programado, con miniatura). No genera
 | 2026-12-10 (jue) | 14:00 | Why He Carved Lines Around Every Coin 🪙 #shorts | youtube.com/shorts/G7kx8yYnfDg (v72, FORMATO HISTORIA, con miniatura) |
 | 2026-12-10 (jue) | 20:00 | Why He Poked A Tiny Hole In Every Pen 🖊️ #shorts | youtube.com/shorts/YbSPATfzy3M (v74, FORMATO HISTORIA, con miniatura) |
 | 2026-12-10 (jue) | 23:00 | Why He Made One Side Of His Foil Dull 🌯 #shorts | youtube.com/shorts/PtFrfQeKyLM (v75, FORMATO HISTORIA, con miniatura) |
+| 2026-12-10 (jue) | 17:00 | Why He Glued Brushes On His Escalator 🛍️ #shorts | youtube.com/shorts/rHbv3TR9uxg (v73, FORMATO HISTORIA, con miniatura) |
+
+**10/12 12:05 (sesión del dueño, «preparame los videos de hoy»):** los 4 de hoy hechos y «Programado» en Studio, todos con miniatura: monedas 14:00, escaleras mecánicas 17:00, boli 20:00, papel de aluminio 23:00 (rama `media`, 20261210_1..4). Aplicada la lección del 10/12 de la tarea diaria: se descartó el agujero extra de las zapatillas (voz ya generada, 417 créditos perdidos) por ser un «life hack» muy conocido; el fallo del rival pone a una persona en apuros (tropiezos, examen, operario sepultado). ElevenLabs: 44.953 créditos libres (renuevan el 24/12) → ~52 vídeos.

@@ -71,3 +71,8 @@ Formato: fecha | id | categoría | tema
 - 2026-12-08 | v67 | CASA / DISEÑO (EN) | Formato HISTORIA: hueco bajo las puertas de los baños públicos (fregar de una pasada, aire, ver y ayudar a quien se desmaya) — privado Sq3iD6eVWZs
 - 2026-12-09 | v70 | CALLE / ACCESIBILIDAD (EN) | Formato HISTORIA: bultos amarillos de las rampas de los pasos de peatones (aviso táctil para personas ciegas) — 2026-12-09 17:00 wcARlUAEHMM
 - 2026-12-09 | v71 | CASA / FONTANERÍA (EN) | Formato HISTORIA: tubo en U bajo el fregadero (sifón: el agua bloquea el gas de la alcantarilla) — 2026-12-09 20:00 cXmI8QFY5Nw
+- 2026-12-10 | v72 | DINERO / DISEÑO (EN) | Formato HISTORIA: rayitas del canto de las monedas (reeding: con plata y oro de verdad, el limado se notaba al instante; hoy tradición y tacto) — 2026-12-10 14:00 G7kx8yYnfDg
+- 2026-12-10 | v73 | CALLE / SEGURIDAD (EN) | Formato HISTORIA: cepillos de los laterales de las escaleras mecánicas (deflectores: apartan el pie de la rendija; NO son para limpiar zapatos) — 2026-12-10 17:00 rHbv3TR9uxg
+- 2026-12-10 | v74 | CASA / FÍSICA (EN) | Formato HISTORIA: agujerito lateral del boli (entra aire, iguala la presión y la tinta sigue saliendo) — 2026-12-10 20:00 YbSPATfzy3M
+- 2026-12-10 | v75 | COCINA / FABRICACIÓN (EN) | Formato HISTORIA: cara mate del papel de aluminio (se laminan dos hojas juntas; da igual qué cara usar) — 2026-12-10 23:00 PtFrfQeKyLM
+- 2026-12-10 | — | (DESCARTADO) agujero extra de las zapatillas de correr (heel lock): «life hack» demasiado conocido; voz generada pero no se usó
