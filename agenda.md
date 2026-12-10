@@ -165,3 +165,4 @@ Se suben igual que los del lote (privado + programado, con miniatura). No genera
 **10/12 11:50 (tarea diaria):** solo parte A (lección del 10/12). Los huecos de hoy están reservados por la sesión del dueño (v72–v75); a las 11:50 aún NO aparece ninguno en Studio (lo último es la gasolina del 09/12 23:00). No se hicieron vídeos ni se gastaron créditos. ElevenLabs: 45.390 créditos libres (renuevan el 24/12) → ~52 vídeos.
 | 2026-12-10 (jue) | 14:00 | Why He Carved Lines Around Every Coin 🪙 #shorts | youtube.com/shorts/G7kx8yYnfDg (v72, FORMATO HISTORIA, con miniatura) |
 | 2026-12-10 (jue) | 20:00 | Why He Poked A Tiny Hole In Every Pen 🖊️ #shorts | youtube.com/shorts/YbSPATfzy3M (v74, FORMATO HISTORIA, con miniatura) |
+| 2026-12-10 (jue) | 23:00 | Why He Made One Side Of His Foil Dull 🌯 #shorts | youtube.com/shorts/PtFrfQeKyLM (v75, FORMATO HISTORIA, con miniatura) |
