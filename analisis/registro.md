@@ -121,3 +121,12 @@ No se generaron analisis/vNN.md: las carpetas work/ (words.json) de esas sesione
 | v74 boli (10/12 20:00) | YbSPATfzy3M | 67,0 | 1,7 K | 32 | 28 |
 | v75 papel de aluminio (10/12 23:00) | PtFrfQeKyLM | 61,2 | 1,1 K | 7 | 26 |
 
+
+### Curvas de los del 08/12 (11/12, tarea diaria; sin work/ en este contenedor: análisis por puntos de la curva de 41, curvas en analisis/v64_curva.json y v66_curva.json)
+
+| vídeo | ID | se quedaron | vistas (11/12) | me gusta | curva s0 | curva s3 | caída s3→s10 | curva final |
+|---|---|---|---|---|---|---|---|---|
+| v66 pasta de dientes (08/12 23:00) | Qm-M8Bfafiw | 85,2 | 27,6 K | 562 | 166 | 118 | 24 | 69 |
+| v64 retrovisor (08/12 17:00) | IGrY5jBPNoA | 60,0 | 3,2 K | 28 | 140 | 108 | 34 (26 en s3–s6) | 43 |
+
+Del 09/12 a las 11:45 del 11/12: bultos amarillos 81,2 % / 26,1 K / 353 me gusta · sifón 74,5 % / 4,6 K / 70 · cubitera 60,3 % / 2,2 K / 32 · flecha gasolina 58,2 % / 1,1 K / 16.
