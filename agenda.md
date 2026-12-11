@@ -173,3 +173,4 @@ Se suben igual que los del lote (privado + programado, con miniatura). No genera
 **11/12 11:35 (sesión del dueño, «revisa los de ayer y hazme los nuevos»): huecos 14:00, 17:00, 20:00 y 23:00 del 11/12 RESERVADOS por esta sesión (v76–v79 en preparación). La tarea diaria del 11/12 NO debe hacer vídeos hoy: solo la revisión (parte A).**
 
 **11/12 11:50 (tarea diaria):** solo parte A (entrada «11/12 tarea diaria» en LECCIONES: curvas del 08/12 + fotogramas boli vs escaleras). Huecos de hoy reservados por la sesión del dueño (v76–v79); a las 11:48 aún NO aparece ninguno en Studio (lo último es el papel de aluminio del 10/12 23:00). No se hicieron vídeos ni se gastaron créditos en esta tarea. ElevenLabs: 43.238 créditos libres (renuevan el 24/12) → ~49 vídeos.
+| 2026-12-11 (vie) | 14:00 | Why He Put Yellow Stripes On His Traffic Lights 🚦 #shorts | youtube.com/shorts/ihIMDHVvJyk (v76, FORMATO HISTORIA, con miniatura) |
