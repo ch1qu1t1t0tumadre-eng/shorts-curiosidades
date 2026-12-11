@@ -111,3 +111,13 @@ No se generaron analisis/vNN.md: las carpetas work/ (words.json) de esas sesione
 | v61 vías del tren (07/12 17:00) | uk5s6SzuV4I | 67,0 | 2,0 K | — | 43 | 115 | 30 | 43 |
 | v60 vaqueros (07/12 14:00) | SbrhDThLk1M | 63,8 | 1,5 K | — | 22 | 114 | 46 (s4–s6) | 42 |
 | v63 metro de cinta (07/12 23:00) | M0Fm86IgnQ4 | 51,3 | 1,2 K | — | 17 | 110 | 43 (s4–s6) | 38 |
+
+### Datos del 11/12/2026 (11:40, sesión del dueño)
+
+| vídeo | ID | se quedaron | vistas (11/12) | vistas última hora | me gusta |
+|---|---|---|---|---|---|
+| v72 monedas (10/12 14:00) | G7kx8yYnfDg | 59,6 | 1,1 K | 1 | 17 |
+| v73 escaleras mecánicas (10/12 17:00) | rHbv3TR9uxg | 57,2 | 1,1 K | 1 | 21 |
+| v74 boli (10/12 20:00) | YbSPATfzy3M | 67,0 | 1,7 K | 32 | 28 |
+| v75 papel de aluminio (10/12 23:00) | PtFrfQeKyLM | 61,2 | 1,1 K | 7 | 26 |
+
