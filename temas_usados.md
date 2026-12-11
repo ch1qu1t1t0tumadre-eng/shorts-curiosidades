@@ -76,3 +76,8 @@ Formato: fecha | id | categoría | tema
 - 2026-12-10 | v74 | CASA / FÍSICA (EN) | Formato HISTORIA: agujerito lateral del boli (entra aire, iguala la presión y la tinta sigue saliendo) — 2026-12-10 20:00 YbSPATfzy3M
 - 2026-12-10 | v75 | COCINA / FABRICACIÓN (EN) | Formato HISTORIA: cara mate del papel de aluminio (se laminan dos hojas juntas; da igual qué cara usar) — 2026-12-10 23:00 PtFrfQeKyLM
 - 2026-12-10 | — | (DESCARTADO) agujero extra de las zapatillas de correr (heel lock): «life hack» demasiado conocido; voz generada pero no se usó
+- 2026-12-11 | v76 | CALLE / SEGURIDAD (EN) | Formato HISTORIA: borde amarillo reflectante de los semáforos (se ve aunque se vaya la luz; FHWA, −15 % accidentes) — 2026-12-11 14:00 ihIMDHVvJyk
+- 2026-12-11 | v77 | CALLE / ACCESIBILIDAD (EN) | Formato HISTORIA: tic-tic del botón del paso de peatones (tono localizador para ciegos; tic rápido = cruza) — 2026-12-11 17:00 Tf3YhrBC2Vk
+- 2026-12-11 | v78 | CALLE / INGENIERÍA (EN) | Formato HISTORIA: «dientes» metálicos de los puentes (juntas de dilatación de peine) — 2026-12-11 20:00 9xIxL6EZ-gE
+- 2026-12-11 | v79 | CALLE / SEGURIDAD (EN) | Formato HISTORIA: huecos de los badenes (speed cushions: al ancho de las ruedas de los bomberos) — 2026-12-11 23:00 CQD-2ZVEcrI
+- 2026-12-11 | — | (DESCARTADO) tuerca pentagonal de la boca de incendios: la historia lleva a un incendio (regla del 09/12)

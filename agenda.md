@@ -176,3 +176,6 @@ Se suben igual que los del lote (privado + programado, con miniatura). No genera
 | 2026-12-11 (vie) | 14:00 | Why He Put Yellow Stripes On His Traffic Lights 🚦 #shorts | youtube.com/shorts/ihIMDHVvJyk (v76, FORMATO HISTORIA, con miniatura) |
 | 2026-12-11 (vie) | 17:00 | Why He Hid A Ticking Speaker In His Crosswalk Button 🚦 #shorts | youtube.com/shorts/Tf3YhrBC2Vk (v77, FORMATO HISTORIA, con miniatura) |
 | 2026-12-11 (vie) | 20:00 | Why He Cut Giant Metal Teeth Into His Bridge 🌉 #shorts | youtube.com/shorts/9xIxL6EZ-gE (v78, FORMATO HISTORIA, con miniatura) |
+| 2026-12-11 (vie) | 23:00 | Why He Cut Gaps Into Every Speed Bump 🚒 #shorts | youtube.com/shorts/CQD-2ZVEcrI (v79, FORMATO HISTORIA, con miniatura) |
+
+**11/12 12:00 (sesión del dueño, «revisa los de ayer, que no han tenido mucho éxito… hazme los nuevos»):** los 4 del 10/12 fallaron (57–67 %, 1,1–1,7 K): temas de listas de curiosidades. Hoy, 4 temas de CALLE (como 6 de los 8 que pasan de 15 K), con una persona en apuros en el fallo del rival y sin fuego: semáforo con borde amarillo 14:00, tic del botón del paso de peatones 17:00, dientes de las juntas del puente 20:00, badenes con huecos 23:00. Todos «Programado» en Studio con miniatura (rama `media`, 20261211_1..4). Se descartó la boca de incendios pentagonal (su historia lleva a un incendio).
