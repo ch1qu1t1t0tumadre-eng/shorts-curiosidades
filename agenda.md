@@ -174,3 +174,4 @@ Se suben igual que los del lote (privado + programado, con miniatura). No genera
 
 **11/12 11:50 (tarea diaria):** solo parte A (entrada «11/12 tarea diaria» en LECCIONES: curvas del 08/12 + fotogramas boli vs escaleras). Huecos de hoy reservados por la sesión del dueño (v76–v79); a las 11:48 aún NO aparece ninguno en Studio (lo último es el papel de aluminio del 10/12 23:00). No se hicieron vídeos ni se gastaron créditos en esta tarea. ElevenLabs: 43.238 créditos libres (renuevan el 24/12) → ~49 vídeos.
 | 2026-12-11 (vie) | 14:00 | Why He Put Yellow Stripes On His Traffic Lights 🚦 #shorts | youtube.com/shorts/ihIMDHVvJyk (v76, FORMATO HISTORIA, con miniatura) |
+| 2026-12-11 (vie) | 17:00 | Why He Hid A Ticking Speaker In His Crosswalk Button 🚦 #shorts | youtube.com/shorts/Tf3YhrBC2Vk (v77, FORMATO HISTORIA, con miniatura) |
