@@ -130,3 +130,13 @@ No se generaron analisis/vNN.md: las carpetas work/ (words.json) de esas sesione
 | v64 retrovisor (08/12 17:00) | IGrY5jBPNoA | 60,0 | 3,2 K | 28 | 140 | 108 | 34 (26 en s3–s6) | 43 |
 
 Del 09/12 a las 11:45 del 11/12: bultos amarillos 81,2 % / 26,1 K / 353 me gusta · sifón 74,5 % / 4,6 K / 70 · cubitera 60,3 % / 2,2 K / 32 · flecha gasolina 58,2 % / 1,1 K / 16.
+
+### Datos del 12/12/2026 (11:58, sesión del dueño)
+
+| vídeo | ID | se quedaron | vistas (12/12) | vistas última hora | me gusta |
+|---|---|---|---|---|---|
+| v76 semáforo borde amarillo (11/12 14:00) | ihIMDHVvJyk | 65,3 | 1,9 K | 20 | 33 |
+| v77 tic del paso de peatones (11/12 17:00) | Tf3YhrBC2Vk | 54,6 | 2,6 K | 56 | 28 |
+| v78 dientes del puente (11/12 20:00) | 9xIxL6EZ-gE | 58,4 | 1,6 K | 17 | 14 |
+| v79 badenes con huecos (11/12 23:00) | CQD-2ZVEcrI | 53,9 | 1,1 K | 1 | 15 |
+
