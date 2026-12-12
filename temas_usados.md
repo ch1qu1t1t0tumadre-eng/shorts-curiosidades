@@ -81,3 +81,8 @@ Formato: fecha | id | categoría | tema
 - 2026-12-11 | v78 | CALLE / INGENIERÍA (EN) | Formato HISTORIA: «dientes» metálicos de los puentes (juntas de dilatación de peine) — 2026-12-11 20:00 9xIxL6EZ-gE
 - 2026-12-11 | v79 | CALLE / SEGURIDAD (EN) | Formato HISTORIA: huecos de los badenes (speed cushions: al ancho de las ruedas de los bomberos) — 2026-12-11 23:00 CQD-2ZVEcrI
 - 2026-12-11 | — | (DESCARTADO) tuerca pentagonal de la boca de incendios: la historia lleva a un incendio (regla del 09/12)
+- 2026-12-12 | v80 | CASA / BAÑO (EN) | Formato HISTORIA: boquillas de goma de la alcachofa de ducha (la cal se rompe al frotarlas) — 2026-12-12 14:00 O8p88H9A5a4
+- 2026-12-12 | v81 | CASA / BAÑO (EN) | Formato HISTORIA: cerdas azules del cepillo de dientes (indicador de desgaste, cambiar cada 3–4 meses) — 2026-12-12 17:00 pwoF2-KABco
+- 2026-12-12 | v82 | CASA / COCINA (EN) | Formato HISTORIA: rejilla del grifo (aireador: hilos + aire, no salpica, ~30 % menos agua) — 2026-12-12 20:00 7IUXgFewBlE
+- 2026-12-12 | v83 | COCHE / SEGURIDAD (EN) | Formato HISTORIA: cortes finos del neumático (laminillas que muerden hielo y nieve) — 2026-12-12 23:00 iEU7s4D1LHg
+- 2026-12-12 | — | (DESCARTADO) pizza saver y agujerito junto a la cámara del móvil: demasiados artículos virales «you didn't know»; puntos de color del neumático aplazado

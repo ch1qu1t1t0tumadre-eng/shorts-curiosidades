@@ -18,3 +18,7 @@ Los vídeos sin carpeta work/ (lote, ciencia) se analizan igual con su escenas d
 | work/v77 | Tf3YhrBC2Vk | 11/12 17:00 (historia, botón paso de peatones) |
 | work/v78 | 9xIxL6EZ-gE | 11/12 20:00 (historia, juntas del puente) |
 | work/v79 | CQD-2ZVEcrI | 11/12 23:00 (historia, badenes con huecos) |
+| work/v80 | O8p88H9A5a4 | 12/12 14:00 (historia, gomas de la ducha) |
+| work/v81 | pwoF2-KABco | 12/12 17:00 (historia, cerdas azules del cepillo) |
+| work/v82 | 7IUXgFewBlE | 12/12 20:00 (historia, rejilla del grifo) |
+| work/v83 | iEU7s4D1LHg | 12/12 23:00 (historia, laminillas del neumático) |
