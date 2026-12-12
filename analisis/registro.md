@@ -140,3 +140,12 @@ Del 09/12 a las 11:45 del 11/12: bultos amarillos 81,2 % / 26,1 K / 353 me gusta
 | v78 dientes del puente (11/12 20:00) | 9xIxL6EZ-gE | 58,4 | 1,6 K | 17 | 14 |
 | v79 badenes con huecos (11/12 23:00) | CQD-2ZVEcrI | 53,9 | 1,1 K | 1 | 15 |
 
+
+### Curvas de 3 días de los del 09/12 (12/12 12:40, tarea diaria; sin words.json en la rama media: análisis por puntos de la curva de 41)
+
+| vídeo | ID | se quedaron | vistas (12/12) | curva s0 | curva s3 | caída s3→s10 | caída s3→s6 | curva final |
+|---|---|---|---|---|---|---|---|---|
+| v70 bultos amarillos (09/12 17:00) | wcARlUAEHMM | 81,2 | 26,2 K | 155 | 118 | 22 | 18 | 63 |
+| v71 sifón (09/12 20:00) | cXmI8QFY5Nw | 74,4 | 4,8 K | 141 | 113 | 26 | 20 | 55 |
+| v67 cubitera (09/12 14:00) | DWgAcDr-h8I | 61,4 | 2,4 K | 145 | 111 | 28 | 22 | 47 |
+| v69 flecha gasolina (09/12 23:00) | uwqnW7TerVY | 58,4 | 1,1 K | 122 | 109 | 40 | 31 | 23 |
