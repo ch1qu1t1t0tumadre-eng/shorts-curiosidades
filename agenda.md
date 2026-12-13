@@ -1,6 +1,6 @@
 # Agenda de Shorts programados (canal "Wait, What.")
 
-Horario (desde el 04/12/2026): TODOS los días 14:00, 17:00, 20:00 y 23:00 (Madrid). NUNCA a la 01:00 (orden del dueño, 03/12). La tarea diaria (11:41) solo hace los huecos de HOY que sigan libres aquí.
+Horario (desde el 04/12/2026): TODOS los días 14:00, 17:00, 20:00 y 23:00 (Madrid). NUNCA a la 01:00 (orden del dueño, 03/12). La tarea diaria (12:00, reactivada el 13/12) solo hace los huecos de HOY que sigan libres aquí.
 Los vídeos preparados por adelantado se suben ya programados y se apuntan aquí en cuanto están en Studio.
 
 **Ritmo y horario (orden del dueño, 25/11/2026; desde el 27/11/2026): de lunes a viernes 3 Shorts a las 20:00, 23:00 y 01:00 (el de la 01:00 se programa con la fecha del día siguiente); sábado y domingo 2 Shorts a las 20:00 y 23:00 (hora de Madrid). El 26/11 se queda con el horario antiguo (17:00, 20:00, 23:00), ya programado. Plan Creator de ElevenLabs (121.125 créditos/mes, renovación el 24).**
@@ -189,3 +189,9 @@ Se suben igual que los del lote (privado + programado, con miniatura). No genera
 **12/12 13:30 (sesión del dueño, «hazme los vídeos de hoy»):** la calle tampoco funcionó el 11/12 (54–65 %). Hoy 4 objetos que se tocan o se ven de cerca a diario + acción del gancho que parece estropearlos: gomas de la alcachofa de ducha 14:00, cerdas azules del cepillo 17:00, rejilla del grifo (aireador) 20:00, cortes finos del neumático (laminillas) 23:00. Todos «Programado» en Studio con miniatura (rama `media`, 20261212_1..4). Descartados: pizza saver y agujerito junto a la cámara del móvil (demasiados artículos virales). ElevenLabs: 41.505 créditos libres (renuevan el 24/12).
 
 **12/12 12:40 (tarea diaria):** solo parte A (entrada «12/12 tarea diaria» en LECCIONES: curvas de 3 días del 09/12). Los 4 de hoy (ducha 14:00, cepillo 17:00, grifo 20:00, neumático 23:00) están «Programado» para el 12/12 en Studio. No se hicieron vídeos ni se gastaron créditos en esta tarea. ElevenLabs: 41.505 créditos libres (renuevan el 24/12) → ~47 vídeos.
+
+**13/12 13:15 (sesión del dueño, «hazme los vídeos de hoy… a las 12 hazlos sin que te lo diga»):** la tarea diaria estaba DESACTIVADA (pausada por «ordenador no conectado»); reactivada y pasada a las 12:00 (Madrid). Hoy 4 vídeos, todos «Programado» con miniatura (rama `media`, 20261213_1..4). ElevenLabs: 39.837 créditos libres (renuevan el 24/12).
+| 2026-12-13 (dom) | 14:00 | Why He Pressed A Bump Into Every Jar Lid 🫙 #shorts | youtube.com/shorts/Ypp7o94VPxs (v84, FORMATO HISTORIA, con miniatura) |
+| 2026-12-13 (dom) | 17:00 | Why He Drilled A Hole In Every Bathtub 🛁 #shorts | youtube.com/shorts/w2Xi0Mz-rio (v87, FORMATO HISTORIA, con miniatura) |
+| 2026-12-13 (dom) | 20:00 | Why He Made His Car Windows Shatter Into Cubes 🚗 #shorts | youtube.com/shorts/rpJ4x2TyOaw (v85, FORMATO HISTORIA, con miniatura) |
+| 2026-12-13 (dom) | 23:00 | Why He Put A Giant Box On Every Hair Dryer Plug 🔌 #shorts | youtube.com/shorts/GIGSPTUYZrM (v86, FORMATO HISTORIA, con miniatura) |

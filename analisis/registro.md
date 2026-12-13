@@ -149,3 +149,12 @@ Del 09/12 a las 11:45 del 11/12: bultos amarillos 81,2 % / 26,1 K / 353 me gusta
 | v71 sifón (09/12 20:00) | cXmI8QFY5Nw | 74,4 | 4,8 K | 141 | 113 | 26 | 20 | 55 |
 | v67 cubitera (09/12 14:00) | DWgAcDr-h8I | 61,4 | 2,4 K | 145 | 111 | 28 | 22 | 47 |
 | v69 flecha gasolina (09/12 23:00) | uwqnW7TerVY | 58,4 | 1,1 K | 122 | 109 | 40 | 31 | 23 |
+
+### Datos del 13/12/2026 (13:40, sesión del dueño)
+
+| vídeo | ID | se quedaron | vistas (13/12) |
+|---|---|---|---|
+| v81 cerdas azules del cepillo (12/12 17:00) | pwoF2-KABco | 86,8 | 29,4 K |
+| v80 gomas de la ducha (12/12 14:00) | O8p88H9A5a4 | 73,2 | 1,9 K |
+| v82 rejilla del grifo (12/12 20:00) | 7IUXgFewBlE | 63,5 | 1,4 K |
+| v83 laminillas del neumático (12/12 23:00) | iEU7s4D1LHg | 59,3 | 1,2 K |

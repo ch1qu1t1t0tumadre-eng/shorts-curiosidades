@@ -86,3 +86,7 @@ Formato: fecha | id | categoría | tema
 - 2026-12-12 | v82 | CASA / COCINA (EN) | Formato HISTORIA: rejilla del grifo (aireador: hilos + aire, no salpica, ~30 % menos agua) — 2026-12-12 20:00 7IUXgFewBlE
 - 2026-12-12 | v83 | COCHE / SEGURIDAD (EN) | Formato HISTORIA: cortes finos del neumático (laminillas que muerden hielo y nieve) — 2026-12-12 23:00 iEU7s4D1LHg
 - 2026-12-12 | — | (DESCARTADO) pizza saver y agujerito junto a la cámara del móvil: demasiados artículos virales «you didn't know»; puntos de color del neumático aplazado
+- 2026-12-13 | v84 | COCINA / FÍSICA (EN) | Formato HISTORIA: botón de la tapa del tarro (vacío: si entra aire o se estropea, salta) — 2026-12-13 14:00 Ypp7o94VPxs
+- 2026-12-13 | v87 | CASA / FONTANERÍA (EN) | Formato HISTORIA: agujero bajo el grifo de la bañera (rebosadero: el agua sobrante baja por un tubo oculto) — 2026-12-13 17:00 w2Xi0Mz-rio
+- 2026-12-13 | v85 | COCHES / FÍSICA (EN) | Formato HISTORIA: ventanillas del coche que se rompen en cubitos (vidrio templado) — 2026-12-13 20:00 rpJ4x2TyOaw
+- 2026-12-13 | v86 | CASA / ELECTRICIDAD (EN) | Formato HISTORIA: caja enorme en el enchufe del secador (ALCI: corta la corriente si hay fuga al agua) — 2026-12-13 23:00 GIGSPTUYZrM
