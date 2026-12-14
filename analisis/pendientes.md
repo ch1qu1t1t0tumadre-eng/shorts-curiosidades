@@ -6,14 +6,6 @@ Los vídeos sin carpeta work/ (lote, ciencia) se analizan igual con su escenas d
 | carpeta | ID | publicado |
 |---|---|---|
 | work/v67 | Sq3iD6eVWZs | (privado, sin fecha) (historia, puertas de baño público) |
-| work/v72 | G7kx8yYnfDg | 10/12 14:00 (historia, monedas) |
-| work/v73 | rHbv3TR9uxg | 10/12 17:00 (historia, escaleras mecánicas) |
-| work/v74 | YbSPATfzy3M | 10/12 20:00 (historia, boli) |
-| work/v75 | PtFrfQeKyLM | 10/12 23:00 (historia, papel de aluminio) |
-| work/v76 | ihIMDHVvJyk | 11/12 14:00 (historia, semáforo borde amarillo) |
-| work/v77 | Tf3YhrBC2Vk | 11/12 17:00 (historia, botón paso de peatones) |
-| work/v78 | 9xIxL6EZ-gE | 11/12 20:00 (historia, juntas del puente) |
-| work/v79 | CQD-2ZVEcrI | 11/12 23:00 (historia, badenes con huecos) |
 | work/v80 | O8p88H9A5a4 | 12/12 14:00 (historia, gomas de la ducha) |
 | work/v81 | pwoF2-KABco | 12/12 17:00 (historia, cerdas azules del cepillo) |
 | work/v82 | 7IUXgFewBlE | 12/12 20:00 (historia, rejilla del grifo) |
@@ -22,3 +14,7 @@ Los vídeos sin carpeta work/ (lote, ciencia) se analizan igual con su escenas d
 | work/v87 | w2Xi0Mz-rio | 13/12 17:00 (historia, rebosadero) |
 | work/v85 | rpJ4x2TyOaw | 13/12 20:00 (historia, ventanilla) |
 | work/v86 | GIGSPTUYZrM | 13/12 23:00 (historia, secador) |
+| work/v88 | WGQ2nNOE010 | 14/12 14:00 (historia, pies de la botella de refresco) |
+| work/v89 | LB4b92mdI6s | 14/12 17:00 (historia, azulejos pequeños de la ducha) |
+| work/v90 | PGK3iQJXGXQ | 14/12 20:00 (historia, pesos de la cortina de ducha) |
+| work/v91 | BvWc5KByBDA | 14/12 23:00 (historia, bote de pastillas naranja) |

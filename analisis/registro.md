@@ -158,3 +158,29 @@ Del 09/12 a las 11:45 del 11/12: bultos amarillos 81,2 % / 26,1 K / 353 me gusta
 | v80 gomas de la ducha (12/12 14:00) | O8p88H9A5a4 | 73,2 | 1,9 K |
 | v82 rejilla del grifo (12/12 20:00) | 7IUXgFewBlE | 63,5 | 1,4 K |
 | v83 laminillas del neumático (12/12 23:00) | iEU7s4D1LHg | 59,3 | 1,2 K |
+
+### Datos del 14/12/2026 (12:05, tarea diaria) — curvas de 3 días de los del 10–11/12 (sin words.json: análisis por puntos de la curva de 41; curvas en analisis/vNN_curva.json)
+
+| vídeo | ID | se quedaron | vistas (14/12) | curva s0 | curva s3 | caída s3→s10 | caída s3→s6 | curva final |
+|---|---|---|---|---|---|---|---|---|
+| v74 boli (10/12 20:00) | YbSPATfzy3M | 79,0 | 5,7 K | 146 | 110 | 23 | 17 | 56 |
+| v76 semáforo borde amarillo (11/12 14:00) | ihIMDHVvJyk | 66,6 | 2,2 K | 136 | 116 | 33 | 27 | 33 |
+| v75 papel de aluminio (10/12 23:00) | PtFrfQeKyLM | 62,7 | 1,2 K | 139 | 112 | 37 | 28 | 42 |
+| v72 monedas (10/12 14:00) | G7kx8yYnfDg | 60,8 | 1,2 K | 144 | 108 | 28 | 19 | 35 |
+| v78 dientes del puente (11/12 20:00) | 9xIxL6EZ-gE | 59,1 | 2,0 K | 135 | 115 | 44 | 36 | 38 |
+| v73 escaleras mecánicas (10/12 17:00) | rHbv3TR9uxg | 57,6 | 1,2 K | 143 | 125 | 33 | 24 | 44 |
+| v77 tic del paso de peatones (11/12 17:00) | Tf3YhrBC2Vk | 55,1 | 2,9 K | 126 | 106 | 44 | 31 | 25 |
+| v79 badenes con huecos (11/12 23:00) | CQD-2ZVEcrI | 54,4 | 1,2 K | 144 | 108 | 33 | 28 | 49 |
+
+### Datos del 14/12/2026 (12:05, tarea diaria) — del 12/12 (48 h) y 13/12 (24 h)
+
+| vídeo | ID | se quedaron | vistas (14/12) |
+|---|---|---|---|
+| v81 cerdas azules del cepillo (12/12 17:00) | pwoF2-KABco | 83,6 | 43,3 K |
+| v80 gomas de la ducha (12/12 14:00) | O8p88H9A5a4 | 81,5 | 7,6 K |
+| v82 rejilla del grifo (12/12 20:00) | 7IUXgFewBlE | 64,1 | 1,5 K |
+| v83 laminillas del neumático (12/12 23:00) | iEU7s4D1LHg | 60,4 | 1,3 K |
+| v84 botón de la tapa del tarro (13/12 14:00) | Ypp7o94VPxs | 68,8 | 2,5 K |
+| v87 rebosadero de la bañera (13/12 17:00) | w2Xi0Mz-rio | 57,9 | 1,4 K |
+| v85 ventanilla en cubitos (13/12 20:00) | rpJ4x2TyOaw | 55,4 | 1,5 K |
+| v86 caja del enchufe del secador (13/12 23:00) | GIGSPTUYZrM | 53,9 | 1,1 K |

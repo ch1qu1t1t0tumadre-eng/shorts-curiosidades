@@ -195,3 +195,9 @@ Se suben igual que los del lote (privado + programado, con miniatura). No genera
 | 2026-12-13 (dom) | 17:00 | Why He Drilled A Hole In Every Bathtub 🛁 #shorts | youtube.com/shorts/w2Xi0Mz-rio (v87, FORMATO HISTORIA, con miniatura) |
 | 2026-12-13 (dom) | 20:00 | Why He Made His Car Windows Shatter Into Cubes 🚗 #shorts | youtube.com/shorts/rpJ4x2TyOaw (v85, FORMATO HISTORIA, con miniatura) |
 | 2026-12-13 (dom) | 23:00 | Why He Put A Giant Box On Every Hair Dryer Plug 🔌 #shorts | youtube.com/shorts/GIGSPTUYZrM (v86, FORMATO HISTORIA, con miniatura) |
+
+**14/12 12:05 (tarea diaria):** parte A (lección del 14/12 en LECCIONES: los 4 del 13/12 fallaron, 54–69 %; el secador, el peor, rompía la regla de «nada de electricidad»; los ganadores se recuperan a las 48 h: ducha 81,5 % / 7,6 K, boli 79 % / 5,7 K) + los 4 de hoy, todos «Programado» con miniatura (rama `media`, 20261214_1..4). ElevenLabs: 38.170 créditos libres (renuevan el 24/12); hoy ~420 por voz (descuento del 50 % del conector).
+| 2026-12-14 (lun) | 14:00 | Why He Molded Feet Onto Every Soda Bottle 🥤 #shorts | youtube.com/shorts/WGQ2nNOE010 (v88, FORMATO HISTORIA, con miniatura) |
+| 2026-12-14 (lun) | 17:00 | Why He Cut His Shower Floor Into Tiny Tiles 🚿 #shorts | youtube.com/shorts/LB4b92mdI6s (v89, FORMATO HISTORIA, con miniatura) |
+| 2026-12-14 (lun) | 20:00 | Why He Sewed Weights Into Every Shower Curtain 🚿 #shorts | youtube.com/shorts/PGK3iQJXGXQ (v90, FORMATO HISTORIA, con miniatura) |
+| 2026-12-14 (lun) | 23:00 | Why He Dyed Every Pill Bottle Orange 💊 #shorts | youtube.com/shorts/BvWc5KByBDA (v91, FORMATO HISTORIA, con miniatura) |

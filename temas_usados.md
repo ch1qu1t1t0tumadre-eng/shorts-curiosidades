@@ -90,3 +90,8 @@ Formato: fecha | id | categoría | tema
 - 2026-12-13 | v87 | CASA / FONTANERÍA (EN) | Formato HISTORIA: agujero bajo el grifo de la bañera (rebosadero: el agua sobrante baja por un tubo oculto) — 2026-12-13 17:00 w2Xi0Mz-rio
 - 2026-12-13 | v85 | COCHES / FÍSICA (EN) | Formato HISTORIA: ventanillas del coche que se rompen en cubitos (vidrio templado) — 2026-12-13 20:00 rpJ4x2TyOaw
 - 2026-12-13 | v86 | CASA / ELECTRICIDAD (EN) | Formato HISTORIA: caja enorme en el enchufe del secador (ALCI: corta la corriente si hay fuga al agua) — 2026-12-13 23:00 GIGSPTUYZrM
+- 2026-12-14 | v88 | COCINA / FÍSICA (EN) | Formato HISTORIA: «pies» del fondo de las botellas de refresco (base petaloide: el gas abomba un fondo plano; lo redondo reparte la presión y los pies dan apoyo) — 2026-12-14 14:00 WGQ2nNOE010
+- 2026-12-14 | v89 | CASA / BAÑO (EN) | Formato HISTORIA: azulejos pequeños del suelo de la ducha (las juntas rompen la película de agua jabonosa y dan agarre) — 2026-12-14 17:00 LB4b92mdI6s
+- 2026-12-14 | v90 | CASA / BAÑO (EN) | Formato HISTORIA: pesos/imanes del bajo de la cortina de ducha (el chorro crea un remolino de baja presión que chupa la cortina ligera) — 2026-12-14 20:00 PGK3iQJXGXQ
+- 2026-12-14 | v91 | CASA / SALUD (EN) | Formato HISTORIA: botes de pastillas naranjas (el ámbar bloquea la luz UV que degrada algunos medicamentos) — 2026-12-14 23:00 BvWc5KByBDA
+- 2026-12-14 | — | (DESCARTADO) asiento de váter en U de baños públicos (demasiados artículos virales); indicador de humedad del pañal (la respuesta viene en el paquete)
