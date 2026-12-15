@@ -95,3 +95,7 @@ Formato: fecha | id | categoría | tema
 - 2026-12-14 | v90 | CASA / BAÑO (EN) | Formato HISTORIA: pesos/imanes del bajo de la cortina de ducha (el chorro crea un remolino de baja presión que chupa la cortina ligera) — 2026-12-14 20:00 PGK3iQJXGXQ
 - 2026-12-14 | v91 | CASA / SALUD (EN) | Formato HISTORIA: botes de pastillas naranjas (el ámbar bloquea la luz UV que degrada algunos medicamentos) — 2026-12-14 23:00 BvWc5KByBDA
 - 2026-12-14 | — | (DESCARTADO) asiento de váter en U de baños públicos (demasiados artículos virales); indicador de humedad del pañal (la respuesta viene en el paquete)
+- 2026-12-15 | v92 | CASA / BAÑO / ACCESIBILIDAD (EN) | Formato HISTORIA: rayitas táctiles en el lateral del bote de champú (distinguirlo del acondicionador sin ver) — 2026-12-15 14:00 UpfbYn8SI_Y
+- 2026-12-15 | v93 | CASA / BAÑO / SEGURIDAD (EN) | Formato HISTORIA: botón del mando termostático de la ducha que lo para a ~38 °C / 100 °F (anti-quemaduras) — 2026-12-15 17:00 M8_bShlMVH4
+- 2026-12-15 | v94 | CASA / BAÑO / SEGURIDAD (EN) | Formato HISTORIA: agujerito exterior de la manilla del baño (desbloqueo de emergencia con un clip) — 2026-12-15 20:00 I6mS8uL8e9Y
+- 2026-12-15 | v95 | BAÑO / HIGIENE (EN) | Formato HISTORIA: tira verde de la maquinilla de afeitar que se vuelve blanca (indicador de desgaste) — 2026-12-15 23:00 F0_SXn-qQpE

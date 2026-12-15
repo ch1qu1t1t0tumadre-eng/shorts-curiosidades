@@ -201,3 +201,9 @@ Se suben igual que los del lote (privado + programado, con miniatura). No genera
 | 2026-12-14 (lun) | 17:00 | Why He Cut His Shower Floor Into Tiny Tiles 🚿 #shorts | youtube.com/shorts/LB4b92mdI6s (v89, FORMATO HISTORIA, con miniatura) |
 | 2026-12-14 (lun) | 20:00 | Why He Sewed Weights Into Every Shower Curtain 🚿 #shorts | youtube.com/shorts/PGK3iQJXGXQ (v90, FORMATO HISTORIA, con miniatura) |
 | 2026-12-14 (lun) | 23:00 | Why He Dyed Every Pill Bottle Orange 💊 #shorts | youtube.com/shorts/BvWc5KByBDA (v91, FORMATO HISTORIA, con miniatura) |
+
+**15/12 12:40 (sesión del dueño, «no me los has hecho»):** la tarea diaria de las 12:00 se volvió a pausar sola (ordenador no conectado a esa hora) y no hizo los vídeos; hechos en esta conversación. Los 4 «Programado» con miniatura (rama `media`, 20261215_1..4). Datos del 14/12 a las 12:40 (24 h): botella 58,4 % / 1,2 K · azulejos 60,4 % / 2,0 K · cortina 62,2 % / 1,3 K · pastillas 67,5 % / 1,3 K.
+| 2026-12-15 (mar) | 14:00 | Why He Cut Lines Into Every Shampoo Bottle 🧴 #shorts | youtube.com/shorts/UpfbYn8SI_Y (v92, FORMATO HISTORIA, con miniatura) |
+| 2026-12-15 (mar) | 17:00 | Why He Put A Button On Every Shower Knob 🚿 #shorts | youtube.com/shorts/M8_bShlMVH4 (v93, FORMATO HISTORIA, con miniatura) |
+| 2026-12-15 (mar) | 20:00 | Why He Drilled A Hole In Every Bathroom Door Handle 🚪 #shorts | youtube.com/shorts/I6mS8uL8e9Y (v94, FORMATO HISTORIA, con miniatura) |
+| 2026-12-15 (mar) | 23:00 | Why He Painted A Green Stripe On Every Razor 🪒 #shorts | youtube.com/shorts/F0_SXn-qQpE (v95, FORMATO HISTORIA, con miniatura) |

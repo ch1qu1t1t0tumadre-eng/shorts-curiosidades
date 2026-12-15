@@ -184,3 +184,12 @@ Del 09/12 a las 11:45 del 11/12: bultos amarillos 81,2 % / 26,1 K / 353 me gusta
 | v87 rebosadero de la bañera (13/12 17:00) | w2Xi0Mz-rio | 57,9 | 1,4 K |
 | v85 ventanilla en cubitos (13/12 20:00) | rpJ4x2TyOaw | 55,4 | 1,5 K |
 | v86 caja del enchufe del secador (13/12 23:00) | GIGSPTUYZrM | 53,9 | 1,1 K |
+
+### Datos del 15/12/2026 (12:40, sesión del dueño; 24 h)
+
+| vídeo | ID | se quedaron | vistas (15/12) |
+|---|---|---|---|
+| v88 pies de la botella (14/12 14:00) | WGQ2nNOE010 | 58,4 | 1,2 K |
+| v89 azulejos de la ducha (14/12 17:00) | LB4b92mdI6s | 60,4 | 2,0 K |
+| v90 pesos de la cortina (14/12 20:00) | PGK3iQJXGXQ | 62,2 | 1,3 K |
+| v91 bote naranja de pastillas (14/12 23:00) | BvWc5KByBDA | 67,5 | 1,3 K |

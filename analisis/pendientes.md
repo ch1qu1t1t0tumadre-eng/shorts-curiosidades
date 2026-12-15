@@ -18,3 +18,7 @@ Los vídeos sin carpeta work/ (lote, ciencia) se analizan igual con su escenas d
 | work/v89 | LB4b92mdI6s | 14/12 17:00 (historia, azulejos pequeños de la ducha) |
 | work/v90 | PGK3iQJXGXQ | 14/12 20:00 (historia, pesos de la cortina de ducha) |
 | work/v91 | BvWc5KByBDA | 14/12 23:00 (historia, bote de pastillas naranja) |
+| work/v92 | UpfbYn8SI_Y | 15/12 14:00 (historia, champu) |
+| work/v93 | M8_bShlMVH4 | 15/12 17:00 (historia, termostato) |
+| work/v94 | I6mS8uL8e9Y | 15/12 20:00 (historia, pestillo) |
+| work/v95 | F0_SXn-qQpE | 15/12 23:00 (historia, maquinilla) |
