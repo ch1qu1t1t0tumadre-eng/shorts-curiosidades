@@ -6,10 +6,6 @@ Los vídeos sin carpeta work/ (lote, ciencia) se analizan igual con su escenas d
 | carpeta | ID | publicado |
 |---|---|---|
 | work/v67 | Sq3iD6eVWZs | (privado, sin fecha) (historia, puertas de baño público) |
-| work/v80 | O8p88H9A5a4 | 12/12 14:00 (historia, gomas de la ducha) |
-| work/v81 | pwoF2-KABco | 12/12 17:00 (historia, cerdas azules del cepillo) |
-| work/v82 | 7IUXgFewBlE | 12/12 20:00 (historia, rejilla del grifo) |
-| work/v83 | iEU7s4D1LHg | 12/12 23:00 (historia, laminillas del neumático) |
 | work/v84 | Ypp7o94VPxs | 13/12 14:00 (historia, tarro) |
 | work/v87 | w2Xi0Mz-rio | 13/12 17:00 (historia, rebosadero) |
 | work/v85 | rpJ4x2TyOaw | 13/12 20:00 (historia, ventanilla) |
@@ -22,3 +18,10 @@ Los vídeos sin carpeta work/ (lote, ciencia) se analizan igual con su escenas d
 | work/v93 | M8_bShlMVH4 | 15/12 17:00 (historia, termostato) |
 | work/v94 | I6mS8uL8e9Y | 15/12 20:00 (historia, pestillo) |
 | work/v95 | F0_SXn-qQpE | 15/12 23:00 (historia, maquinilla) |
+| work/v96 (ejemplos/escenas_v96_historia_lavavajillas_en.py) | EcJEFVSVIRU | 16/12 17:00 (historia, tapón del lavavajillas) |
+| work/v97 (ejemplos/escenas_v97_historia_tiritas_en.py) | MQbZmrciEGw | 16/12 20:00 (historia, agujeritos de las tiritas) |
+| work/v98 (ejemplos/escenas_v98_historia_papel_en.py) | hGKg9dpbm68 | 16/12 23:00 (historia, relieve del papel higiénico) |
+
+
+
+

@@ -99,3 +99,6 @@ Formato: fecha | id | categoría | tema
 - 2026-12-15 | v93 | CASA / BAÑO / SEGURIDAD (EN) | Formato HISTORIA: botón del mando termostático de la ducha que lo para a ~38 °C / 100 °F (anti-quemaduras) — 2026-12-15 17:00 M8_bShlMVH4
 - 2026-12-15 | v94 | CASA / BAÑO / SEGURIDAD (EN) | Formato HISTORIA: agujerito exterior de la manilla del baño (desbloqueo de emergencia con un clip) — 2026-12-15 20:00 I6mS8uL8e9Y
 - 2026-12-15 | v95 | BAÑO / HIGIENE (EN) | Formato HISTORIA: tira verde de la maquinilla de afeitar que se vuelve blanca (indicador de desgaste) — 2026-12-15 23:00 F0_SXn-qQpE
+- 2026-12-15 | v96 | COCINA / FONTANERÍA (EN) | Formato HISTORIA: tapón cromado junto al grifo (air gap del lavavajillas: el hueco de aire rompe el sifón y el agua sucia no vuelve al lavavajillas) — 2026-12-16 17:00 EcJEFVSVIRU
+- 2026-12-15 | v97 | CUERPO / BOTIQUÍN (EN) | Formato HISTORIA: agujeritos de las tiritas (dejan salir el vapor/sudor: sin ellos la piel se macera y el adhesivo se suelta) — 2026-12-16 20:00 MQbZmrciEGw
+- 2026-12-15 | v98 | CASA / BAÑO (EN) | Formato HISTORIA: relieve del papel higiénico (gofrado: une las capas sin pegamento, abulta y absorbe más) — 2026-12-16 23:00 hGKg9dpbm68

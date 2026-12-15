@@ -207,3 +207,9 @@ Se suben igual que los del lote (privado + programado, con miniatura). No genera
 | 2026-12-15 (mar) | 17:00 | Why He Put A Button On Every Shower Knob 🚿 #shorts | youtube.com/shorts/M8_bShlMVH4 (v93, FORMATO HISTORIA, con miniatura) |
 | 2026-12-15 (mar) | 20:00 | Why He Drilled A Hole In Every Bathroom Door Handle 🚪 #shorts | youtube.com/shorts/I6mS8uL8e9Y (v94, FORMATO HISTORIA, con miniatura) |
 | 2026-12-15 (mar) | 23:00 | Why He Painted A Green Stripe On Every Razor 🪒 #shorts | youtube.com/shorts/F0_SXn-qQpE (v95, FORMATO HISTORIA, con miniatura) |
+
+**15/12 13:20 (tarea diaria, arrancó a las 12:48):** al empezar solo estaba el champú en Studio (14:00); la tarea hizo 3 vídeos para 17:00, 20:00 y 23:00 y los subió, y entonces vio que la sesión del dueño ya había programado termostato 17:00, pestillo 20:00 y maquinilla 23:00. Para no publicar 2 por hueco, los 3 de la tarea se movieron al **16/12 (17:00, 20:00, 23:00)**. **La tarea del 16/12 solo tiene que hacer el hueco de las 14:00.** ElevenLabs: 34.529 créditos libres (renuevan el 24/12). La rama `media` quedó con 20261215_1 (champú) + _2.._4 (los de la tarea); los _2.._4 del dueño ya estaban en Studio.
+| 2026-12-16 (mié) | 14:00 | (libre: lo hace la tarea del 16/12) | — |
+| 2026-12-16 (mié) | 17:00 | Why He Put A Chrome Cap Next To Every Kitchen Faucet 🚰 #shorts | youtube.com/shorts/EcJEFVSVIRU (v96, FORMATO HISTORIA, con miniatura) |
+| 2026-12-16 (mié) | 20:00 | Why He Poked Tiny Holes In Every Bandage 🩹 #shorts | youtube.com/shorts/MQbZmrciEGw (v97, FORMATO HISTORIA, con miniatura) |
+| 2026-12-16 (mié) | 23:00 | Why He Pressed Bumps Into Every Roll Of Toilet Paper 🧻 #shorts | youtube.com/shorts/hGKg9dpbm68 (v98, FORMATO HISTORIA, con miniatura) |

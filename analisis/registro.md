@@ -193,3 +193,20 @@ Del 09/12 a las 11:45 del 11/12: bultos amarillos 81,2 % / 26,1 K / 353 me gusta
 | v89 azulejos de la ducha (14/12 17:00) | LB4b92mdI6s | 60,4 | 2,0 K |
 | v90 pesos de la cortina (14/12 20:00) | PGK3iQJXGXQ | 62,2 | 1,3 K |
 | v91 bote naranja de pastillas (14/12 23:00) | BvWc5KByBDA | 67,5 | 1,3 K |
+
+### Datos del 15/12/2026 (12:55, tarea diaria) — del 13/12 (48 h) y 14/12 (24 h); curvas de 3 días del 12–13/12
+
+| vídeo | ID | se quedaron | vistas (15/12) | s3→s6 (pierde) | final |
+|---|---|---|---|---|---|
+| v81 cerdas azules del cepillo (12/12 17:00) | pwoF2-KABco | 83,6 | 43,3 K | 113,5→100,3 (**13**) | 60,7 |
+| v80 gomas de la ducha (12/12 14:00) | O8p88H9A5a4 | 81,5 | 7,9 K | 113,5→95,9 (18) | 32,1 |
+| v84 botón de la tapa del tarro (13/12 14:00) | Ypp7o94VPxs | 73,5 | 4,5 K | 111,3→91,5 (20) | 60,7 |
+| v82 rejilla del grifo (12/12 20:00) | 7IUXgFewBlE | 64,6 | 1,5 K | 110,9→83,9 (27) | 17,3 |
+| v83 laminillas del neumático (12/12 23:00) | iEU7s4D1LHg | 60,3 | 1,3 K | 112,7→80,3 (**32**) | 35,3 |
+| v87 rebosadero de la bañera (13/12 17:00) | w2Xi0Mz-rio | 59,0 | 1,5 K | 113,2→87,2 (26) | 45,2 |
+| v85 ventanilla en cubitos (13/12 20:00) | rpJ4x2TyOaw | 57,2 | 1,7 K | 113,2→85,2 (28) | 41,2 |
+| v86 caja del enchufe del secador (13/12 23:00) | GIGSPTUYZrM | 55,7 | 1,3 K | 110,9→78,5 (**32**) | 33,5 |
+| v91 bote de pastillas naranja (14/12 23:00) | BvWc5KByBDA | 67,5 | 1,3 K | (sin curva aún) | |
+| v90 pesos de la cortina (14/12 20:00) | PGK3iQJXGXQ | 62,3 | 1,3 K | (sin curva aún) | |
+| v89 azulejos pequeños de la ducha (14/12 17:00) | LB4b92mdI6s | 60,4 | 2,0 K | (sin curva aún) | |
+| v88 pies de la botella de refresco (14/12 14:00) | WGQ2nNOE010 | 58,4 | 1,2 K | (sin curva aún) | |
