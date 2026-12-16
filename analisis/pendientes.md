@@ -6,10 +6,6 @@ Los vídeos sin carpeta work/ (lote, ciencia) se analizan igual con su escenas d
 | carpeta | ID | publicado |
 |---|---|---|
 | work/v67 | Sq3iD6eVWZs | (privado, sin fecha) (historia, puertas de baño público) |
-| work/v84 | Ypp7o94VPxs | 13/12 14:00 (historia, tarro) |
-| work/v87 | w2Xi0Mz-rio | 13/12 17:00 (historia, rebosadero) |
-| work/v85 | rpJ4x2TyOaw | 13/12 20:00 (historia, ventanilla) |
-| work/v86 | GIGSPTUYZrM | 13/12 23:00 (historia, secador) |
 | work/v88 | WGQ2nNOE010 | 14/12 14:00 (historia, pies de la botella de refresco) |
 | work/v89 | LB4b92mdI6s | 14/12 17:00 (historia, azulejos pequeños de la ducha) |
 | work/v90 | PGK3iQJXGXQ | 14/12 20:00 (historia, pesos de la cortina de ducha) |
@@ -25,3 +21,4 @@ Los vídeos sin carpeta work/ (lote, ciencia) se analizan igual con su escenas d
 
 
 
+| work/v99 (ejemplos/escenas_v99_historia_crema_en.py) | 2uWELZhWcJc | 17/12 14:00 (historia, tarrito 12M de la crema) |

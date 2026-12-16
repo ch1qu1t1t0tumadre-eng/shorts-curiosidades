@@ -210,3 +210,18 @@ Del 09/12 a las 11:45 del 11/12: bultos amarillos 81,2 % / 26,1 K / 353 me gusta
 | v90 pesos de la cortina (14/12 20:00) | PGK3iQJXGXQ | 62,3 | 1,3 K | (sin curva aún) | |
 | v89 azulejos pequeños de la ducha (14/12 17:00) | LB4b92mdI6s | 60,4 | 2,0 K | (sin curva aún) | |
 | v88 pies de la botella de refresco (14/12 14:00) | WGQ2nNOE010 | 58,4 | 1,2 K | (sin curva aún) | |
+
+### Datos del 16/12/2026 (14:30, tarea diaria) — del 15/12 (~24 h), 14/12 (48 h) y 13/12 (72 h)
+
+| vídeo | ID | se quedaron | vistas (16/12) | última hora / 48 h | me gusta |
+|---|---|---|---|---|---|
+| v93 botón del termostato de la ducha (15/12 17:00) | M8_bShlMVH4 | 76,6 | 6,9 K | 601 en 60 min (sube) | 55 |
+| v95 tira verde de la maquinilla (15/12 23:00) | F0_SXn-qQpE | 73,3 | 5,3 K | 496 en 60 min (sube) | 142 |
+| v92 rayitas del bote de champú (15/12 14:00) | UpfbYn8SI_Y | 66,2 | 1,4 K | 1.448 en 48 h | 20 |
+| v94 agujerito del pestillo del baño (15/12 20:00) | I6mS8uL8e9Y | 52,9 | 1,5 K | 38 en 60 min (parado) | 20 |
+| v91 bote de pastillas naranja (14/12 23:00) | BvWc5KByBDA | 67,7 | 1,3 K | 1.388 en 48 h | 32 |
+| v90 pesos de la cortina (14/12 20:00) | PGK3iQJXGXQ | 62,7 | 1,4 K | 1.408 en 48 h | 26 |
+| v89 azulejos de la ducha (14/12 17:00) | LB4b92mdI6s | 61,9 | 2,3 K | 2.369 en 48 h | 21 |
+| v88 pies de la botella (14/12 14:00) | WGQ2nNOE010 | 58,5 | 1,2 K | 1.221 en 48 h | 15 |
+| v84 botón de la tapa del tarro (13/12 14:00) | Ypp7o94VPxs | 73,6 | 4,5 K | — | 35 |
+| v81 cerdas azules del cepillo (12/12 17:00) | pwoF2-KABco | — | 43,4 K | — | 398 |
