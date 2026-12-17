@@ -24,4 +24,4 @@ Los vídeos sin carpeta work/ (lote, ciencia) se analizan igual con su escenas d
 | work/v99 (ejemplos/escenas_v99_historia_crema_en.py) | 2uWELZhWcJc | 17/12 14:00 (historia, tarrito 12M de la crema) |
 | ejemplos/3d/barco (3D) | uZKuV-hU0RY | 17/12 23:00 (3D, cobre en el casco; el 2D wnnO1ByPLXg quedó privado) |
 | ejemplos/3d/puente (3D) | w9dboulGRIk | 17/12 17:00 (3D, red del Golden Gate) |
-| ejemplos/3d/hielo (3D) | tPa1ZTV0d68 | 18/12 14:00 (3D, hielo en serrín; el 2D v5pPmcjjdDg quedó privado) |
+| ejemplos/3d/hielo (3D) | tPa1ZTV0d68 | 17/12 21:00 (3D, hielo en serrín; el 2D v5pPmcjjdDg quedó privado) |

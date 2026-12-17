@@ -105,4 +105,4 @@ Formato: fecha | id | categoría | tema
 - 2026-12-16 | v99 | BAÑO / PIEL (EN) | Formato HISTORIA: tarrito abierto «12M» de las cremas (símbolo PAO: meses de uso tras abrir; dedos meten microbios y los conservantes se agotan) — 2026-12-17 14:00 2uWELZhWcJc
 - 2026-12-17 | v100 | HISTORIA / FÍSICA (EN) | FORMATO RICKS CLIPS: soldados que rompen el paso al cruzar puentes (resonancia; Broughton 1831) — 2D anulado (privado); rehecho en 3D: Golden Gate red 17/12 17:00 w9dboulGRIk
 - 2026-12-17 | v101 | HISTORIA / QUÍMICA (EN) | FORMATO RICKS CLIPS: barcos de madera forrados de cobre (broma/teredo y percebes; Royal Navy 1778; «copper-bottomed») — 2D anulado (privado); rehecho en 3D 17/12 23:00 uZKuV-hU0RY
-- 2026-12-17 | v102 | HISTORIA / FÍSICA (EN) | FORMATO RICKS CLIPS: hielo enterrado en serrín en las casas de hielo (aire quieto = aislante; espuma de la nevera) — 2D anulado (privado); rehecho en 3D 18/12 14:00 tPa1ZTV0d68
+- 2026-12-17 | v102 | HISTORIA / FÍSICA (EN) | FORMATO RICKS CLIPS: hielo enterrado en serrín en las casas de hielo (aire quieto = aislante; espuma de la nevera) — 2D anulado (privado); rehecho en 3D 17/12 21:00 tPa1ZTV0d68
