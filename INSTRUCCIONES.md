@@ -11,6 +11,8 @@ Canal: curiosidades de todo tipo. **TODO EN INGLÉS AMERICANO** (guion, voz, tex
 - Por eso: todos los días 14:00 / 17:00 / 20:00 / 23:00 (Madrid). Nunca 01:00. Cuando Studio muestre las horas reales del canal, revisar este horario.
 
 ## FORMATO «RICKS CLIPS» (17/12/2026, orden del dueño: copiar todo lo de @RicksClips3000)
+
+> **17/12 noche, dueño:** ya NO se hacen en 2D: van en **3D con el kit del PC** (ver `ejemplos/3d/LEEME.md`). Cada acción con su sonido (martillazo, silbido, gotas…) y ambiente de fondo, PERO **los efectos se escuchan de fondo, por detrás del narrador** (la primera mezcla quedó demasiado alta). Usar `ejemplos/3d/mix.py` sin subir `fx_gain`; debe imprimir «voz/efectos dB» ≥ 14.
 Canal de referencia: youtube.com/@RicksClips3000 («Ricks Clips», 246 K suscriptores; bio «Hey I'm Rick! Just a regular guy who loves doing voiceovers»). Desde el 07/10/2026 pasó de clips cómicos sobre Minecraft (~200 K vistas) a historias de ciencia animadas: 5–36 M vistas por Short (The Ancient Jar That Warned an Empire 36 M, Why Perfect Railroads Don't Work 34 M, The Job Nobody Wants in Japan 19 M, Why Sailors Carried Storm Oil 18 M, This Shape Saved Roller Coasters 15 M, The Instinct That Makes You Crash 14 M, What the Grave Bell Really Meant 14 M). Datos leídos el 17/12 en su canal (ytInitialData) y en el desglose público «How to Make Videos Like Ricks Clips» (sozai.app).
 - **Duración 60–65 s** (los nuestros iban a 41 s). Guion de ~190–200 palabras; tras acelerar queda en 45–55 s.
 - **Tema**: una práctica rara del pasado (o de un oficio) que se puede enseñar en UNA imagen, con una razón para que la gente se ría y una ciencia simple detrás (soldados, marineros, ingenieros, médicos, granjeros…). Nada de copiar sus temas.

@@ -25,11 +25,13 @@ for e in cfg["sfx"]:      # [file, frame, gain]
     if i >= n: continue
     m = min(len(a), n - i); fx[i:i + m] += a[:m]
 for k, f in enumerate(cfg["cuts"][1:]):
-    w = 0.35 * sonido.whoosh(seed=k); i = max(0, int((f - 4) / FPS * SR)); m = min(len(w), n - i); fx[i:i + m] += w[:m]
+    w = 0.2 * sonido.whoosh(seed=k); i = max(0, int((f - 4) / FPS * SR)); m = min(len(w), n - i); fx[i:i + m] += w[:m]
 mus = sonido.musica(n / SR, seed=cfg.get("seed", 7)); mus = mus[:n] if len(mus) >= n else np.pad(mus, (0, n - len(mus)))
 # ducking under the voice
-envv = np.convolve(np.abs(v), np.ones(int(0.08 * SR)) / int(0.08 * SR), mode="same"); duck = 1 - 0.45 * np.clip(envv / 0.08, 0, 1)
-out = v * 1.0 + amb * cfg.get("amb_gain", 1.0) * duck + fx * cfg.get("fx_gain", 0.45) * (0.7 + 0.3 * duck) + mus * cfg.get("music_gain", 0.05) * duck
+envv = np.convolve(np.abs(v), np.ones(int(0.08 * SR)) / int(0.08 * SR), mode="same"); duck = 1 - 0.45 * np.clip(envv / 0.08, 0, 1); duckfx = 1 - 0.6 * np.clip(envv / 0.08, 0, 1)
+out = v * 1.0 + amb * cfg.get("amb_gain", 0.4) * duck + fx * cfg.get("fx_gain", 0.18) * duckfx + mus * cfg.get("music_gain", 0.05) * duck
+vr = rms(v[np.abs(v) > 0.01]); fr = rms((fx * cfg.get("fx_gain", 0.18) * duckfx)[np.abs(fx) > 0.01]) if np.any(np.abs(fx) > 0.01) else 0
+print("voz/efectos dB:", round(20 * np.log10(vr / (fr + 1e-9)), 1))
 out = out / max(1.0, np.abs(out).max() / 0.97)
 pcm = (out * 32767).astype(np.int16).tobytes()
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "s16le", "-ar", str(SR), "-ac", "1", "-i", "-", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-ar", "48000", "-b:a", "192k", sys.argv[2]], input=pcm, check=True)
