@@ -103,6 +103,6 @@ Formato: fecha | id | categoría | tema
 - 2026-12-15 | v97 | CUERPO / BOTIQUÍN (EN) | Formato HISTORIA: agujeritos de las tiritas (dejan salir el vapor/sudor: sin ellos la piel se macera y el adhesivo se suelta) — 2026-12-16 20:00 MQbZmrciEGw
 - 2026-12-15 | v98 | CASA / BAÑO (EN) | Formato HISTORIA: relieve del papel higiénico (gofrado: une las capas sin pegamento, abulta y absorbe más) — 2026-12-16 23:00 hGKg9dpbm68
 - 2026-12-16 | v99 | BAÑO / PIEL (EN) | Formato HISTORIA: tarrito abierto «12M» de las cremas (símbolo PAO: meses de uso tras abrir; dedos meten microbios y los conservantes se agotan) — 2026-12-17 14:00 2uWELZhWcJc
-- 2026-12-17 | v100 | HISTORIA / FÍSICA (EN) | FORMATO RICKS CLIPS: soldados que rompen el paso al cruzar puentes (resonancia; Broughton 1831) — 2026-12-17 23:00 iBgDdH44imQ
-- 2026-12-17 | v101 | HISTORIA / QUÍMICA (EN) | FORMATO RICKS CLIPS: barcos de madera forrados de cobre (broma/teredo y percebes; Royal Navy 1778; «copper-bottomed») — 2026-12-17 17:00 wnnO1ByPLXg
-- 2026-12-17 | v102 | HISTORIA / FÍSICA (EN) | FORMATO RICKS CLIPS: hielo enterrado en serrín en las casas de hielo (aire quieto = aislante; espuma de la nevera) — 2026-12-17 20:00 v5pPmcjjdDg
+- 2026-12-17 | v100 | HISTORIA / FÍSICA (EN) | FORMATO RICKS CLIPS: soldados que rompen el paso al cruzar puentes (resonancia; Broughton 1831) — 2D anulado (privado); rehecho en 3D: Golden Gate red 17/12 17:00 w9dboulGRIk
+- 2026-12-17 | v101 | HISTORIA / QUÍMICA (EN) | FORMATO RICKS CLIPS: barcos de madera forrados de cobre (broma/teredo y percebes; Royal Navy 1778; «copper-bottomed») — 2D anulado (privado); rehecho en 3D 17/12 23:00 uZKuV-hU0RY
+- 2026-12-17 | v102 | HISTORIA / FÍSICA (EN) | FORMATO RICKS CLIPS: hielo enterrado en serrín en las casas de hielo (aire quieto = aislante; espuma de la nevera) — 2D anulado (privado); rehecho en 3D 18/12 14:00 tPa1ZTV0d68

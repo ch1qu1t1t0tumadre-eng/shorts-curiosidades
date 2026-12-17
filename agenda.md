@@ -218,6 +218,9 @@ Se suben igual que los del lote (privado + programado, con miniatura). No genera
 | 2026-12-17 (jue) | 14:00 | Why He Drew A Tiny Jar On Every Lotion Bottle 🧴 #shorts | youtube.com/shorts/2uWELZhWcJc (v99, FORMATO HISTORIA, con miniatura) |
 
 **17/12 13:05 (tarea diaria + orden nueva del dueño: «mira el canal @RicksClips3000, todo lo que usa, y créame un vídeo, que los vamos a empezar a subir así»):** estudiado el canal (ver INSTRUCCIONES.md, «FORMATO «RICKS CLIPS»») y hechos los 3 huecos libres de hoy en ese formato (fondos 3D de Seedream + cabezas de huevo, ~46–54 s, una palabra en el centro, efectos de ElevenLabs, título sin emojis ni #shorts). Los 3 «Programado» con miniatura (rama `media`, 20261217_2..4). ElevenLabs: 27.828 créditos libres (renuevan el 24/12); quedan 24 imágenes con el 50 % de descuento del conector.
-| 2026-12-17 (jue) | 17:00 | Why Ships Wore Copper Underwater | youtube.com/shorts/wnnO1ByPLXg (v101, FORMATO RICKS CLIPS, con miniatura) |
-| 2026-12-17 (jue) | 20:00 | Why They Buried Ice In Sawdust | youtube.com/shorts/v5pPmcjjdDg (v102, FORMATO RICKS CLIPS, con miniatura) |
-| 2026-12-17 (jue) | 23:00 | Why Soldiers Break Step On Bridges | youtube.com/shorts/iBgDdH44imQ (v100, FORMATO RICKS CLIPS, con miniatura) |
+~~v101 wnnO1ByPLXg 17:00, v102 v5pPmcjjdDg 20:00, v100 iBgDdH44imQ 23:00~~ → **el dueño no quiso los 2D: los 3 pasaron a Privado SIN programar (no borrados).** Rehechos en 3D con el kit de la PC (three.js + Remotion, `C:\Users\Usuario\Documents\WaitWhat-3D`, doble clic en `render_*.bat`), con efectos sincronizados (martillo, risas, goteo, puerta…) y ambiente de fondo (puerto, mar, invierno, verano, playa) — mezclador `ejemplos/3d/mix.py`:
+| 2026-12-17 (jue) | 17:00 | Why They Hung A Net Under The Golden Gate | youtube.com/shorts/w9dboulGRIk (3D, puente; ya publicado) |
+| 2026-12-17 (jue) | 23:00 | Why Ships Wore Copper Underwater | youtube.com/shorts/uZKuV-hU0RY (3D barco, con miniatura; media 20261217_6) |
+| 2026-12-18 (vie) | 14:00 | Why They Buried Ice In Sawdust | youtube.com/shorts/tPa1ZTV0d68 (3D hielo, con miniatura; media 20261218_1; el hueco de las 20:00 del 17 ya había pasado) |
+
+**La tarea del 18/12 solo tiene que hacer 17:00, 20:00 y 23:00 (14:00 ya lo ocupa el hielo 3D).**
