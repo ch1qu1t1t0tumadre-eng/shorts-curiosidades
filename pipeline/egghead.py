@@ -64,6 +64,21 @@ def _hat(ctx, kind, col, hw):
         ctx.rectangle(-hw * 0.95, -hw * 0.78, hw * 1.9, hw * 0.12); fill(ctx, (0.95, 0.80, 0.25))
         ctx.move_to(-hw * 0.2, -hw * 0.66); ctx.curve_to(hw * 0.4, -hw * 0.62, hw * 1.15, -hw * 0.58, hw * 1.2, -hw * 0.5)
         ctx.line_to(-hw * 0.2, -hw * 0.5); ctx.close_path(); fill_keep(ctx, (0.12, 0.12, 0.14)); stroke(ctx, LINE, 5)
+    elif kind == "shako":     # chacó militar (s. XIX): cilindro alto con visera y penacho
+        ctx.move_to(-hw * 0.78, -hw * 0.55); ctx.line_to(-hw * 0.9, -hw * 1.75); ctx.line_to(hw * 0.9, -hw * 1.75)
+        ctx.line_to(hw * 0.78, -hw * 0.55); ctx.close_path(); fill_keep(ctx, col); stroke(ctx, LINE, 6)
+        ctx.rectangle(-hw * 0.86, -hw * 1.62, hw * 1.72, hw * 0.14); fill(ctx, (0.95, 0.80, 0.25))
+        circle(ctx, 0, -hw * 1.05, hw * 0.16); fill_keep(ctx, (0.95, 0.80, 0.25)); stroke(ctx, LINE, 4)
+        ctx.move_to(0, -hw * 1.75); ctx.line_to(0, -hw * 2.15); stroke(ctx, (0.95, 0.95, 0.95), hw * 0.16)
+        ctx.move_to(-hw * 0.2, -hw * 0.66); ctx.curve_to(hw * 0.4, -hw * 0.62, hw * 1.05, -hw * 0.58, hw * 1.1, -hw * 0.48)
+        ctx.line_to(-hw * 0.2, -hw * 0.5); ctx.close_path(); fill_keep(ctx, (0.12, 0.12, 0.14)); stroke(ctx, LINE, 5)
+    elif kind == "bicorne":   # sombrero de general
+        ctx.move_to(-hw * 1.35, -hw * 0.6); ctx.curve_to(-hw * 0.8, -hw * 1.9, hw * 0.8, -hw * 1.9, hw * 1.35, -hw * 0.6)
+        ctx.curve_to(hw * 0.5, -hw * 0.85, -hw * 0.5, -hw * 0.85, -hw * 1.35, -hw * 0.6)
+        ctx.close_path(); fill_keep(ctx, col); stroke(ctx, LINE, 6)
+        ctx.move_to(-hw * 1.2, -hw * 0.75); ctx.curve_to(-hw * 0.5, -hw * 0.98, hw * 0.5, -hw * 0.98, hw * 1.2, -hw * 0.75)
+        stroke(ctx, (0.95, 0.80, 0.25), 8)
+        circle(ctx, hw * 0.35, -hw * 1.2, hw * 0.17); fill_keep(ctx, (0.85, 0.15, 0.15)); stroke(ctx, LINE, 4)
     elif kind == "beanie":    # gorro de marinero
         ctx.move_to(-hw * 0.95, -hw * 0.6); ctx.curve_to(-hw * 0.9, -hw * 1.5, hw * 0.9, -hw * 1.5, hw * 0.95, -hw * 0.6)
         ctx.close_path(); fill_keep(ctx, col); stroke(ctx, LINE, 6)
@@ -71,17 +86,28 @@ def _hat(ctx, kind, col, hw):
 
 
 def egg(ctx, x, y, s, T, coat=(0.25, 0.50, 0.85), hat="helmet", hatcol=(1.0, 0.80, 0.20), mood="normal",
-        mustache=False, look=0.0, arm=0.0, arm2=0.0, k=0, tie=None, talk=False, scale_head=1.0):
+        mustache=False, look=0.0, arm=0.0, arm2=0.0, k=0, tie=None, talk=False, scale_head=1.0, step=None,
+        rifle=False, rot=0.0):
     """Personaje egghead. (x, y) = punto entre los pies. Altura total ≈ 560*s.
     mood: normal | happy | angry | shock | sad | smug. arm/arm2: 0 = colgando, 1 = arriba. look: -1..1 (mirada)."""
     bob = math.sin(T * 3 + k) * 4
     ctx.save(); ctx.translate(x, y + bob * 0.2); ctx.scale(s, s)
+    if rot:
+        ctx.translate(0, -280); ctx.rotate(rot); ctx.translate(0, 280)
     ctx.set_line_cap(cairo.LINE_CAP_ROUND); ctx.set_line_join(cairo.LINE_JOIN_ROUND)
     ctx.save(); ctx.scale(1, 0.22); circle(ctx, 0, 0, 95); fill(ctx, (0, 0, 0), 0.25); ctx.restore()   # sombra
-    # piernas
+    # piernas (step = fase de la zancada en radianes: piernas que andan; None = quietas)
     for sx in (-1, 1):
-        ctx.move_to(sx * 28, -150); ctx.line_to(sx * 34, -10); stroke(ctx, LINE, 9)
-        ctx.save(); ctx.translate(sx * 40, -4); ctx.scale(1.0, 0.55); circle(ctx, sx * 6, 0, 22); fill(ctx, LINE); ctx.restore()
+        if step is None:
+            fx, fy = sx * 34, -10
+        else:
+            ph = step + (0 if sx < 0 else math.pi)
+            fx, fy = sx * 26 + 46 * math.sin(ph), -10 - 34 * max(0.0, math.cos(ph))
+        ctx.move_to(sx * 28, -150); ctx.line_to(fx, fy); stroke(ctx, LINE, 9)
+        ctx.save(); ctx.translate(fx + sx * 6, fy + 6); ctx.scale(1.0, 0.55); circle(ctx, sx * 6, 0, 22); fill(ctx, LINE); ctx.restore()
+    if rifle:
+        ctx.move_to(-96, -150); ctx.line_to(-60, -470); stroke(ctx, (0.40, 0.25, 0.12), 13)
+        ctx.move_to(-62, -455); ctx.line_to(-55, -520); stroke(ctx, (0.55, 0.57, 0.62), 6)
     # cuerpo (chaqueta)
     ctx.move_to(-70, -300 + bob); ctx.curve_to(-92, -230, -88, -170, -78, -140)
     ctx.line_to(78, -140); ctx.curve_to(88, -170, 92, -230, 70, -300 + bob); ctx.close_path()

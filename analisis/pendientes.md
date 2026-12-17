@@ -22,3 +22,6 @@ Los vídeos sin carpeta work/ (lote, ciencia) se analizan igual con su escenas d
 
 
 | work/v99 (ejemplos/escenas_v99_historia_crema_en.py) | 2uWELZhWcJc | 17/12 14:00 (historia, tarrito 12M de la crema) |
+| work/v101 (ejemplos/escenas_v101_ricks_cobre_en.py) | wnnO1ByPLXg | 17/12 17:00 (RICKS CLIPS, cobre en el casco) |
+| work/v102 (ejemplos/escenas_v102_ricks_hielo_en.py) | v5pPmcjjdDg | 17/12 20:00 (RICKS CLIPS, hielo en serrín) |
+| work/v100 (ejemplos/escenas_v100_ricks_puente_en.py) | iBgDdH44imQ | 17/12 23:00 (RICKS CLIPS, soldados y puente) |

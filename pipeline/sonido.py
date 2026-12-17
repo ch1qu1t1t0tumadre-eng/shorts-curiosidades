@@ -154,12 +154,24 @@ def musica(d, seed=0, bpm=70):
     return 0.6 * out / (np.abs(out).max() + 1e-9)
 
 
+def cargar(path, gain=1.0):
+    """Lee un mp3/wav a mono 44,1 kHz (normalizado a pico 0,9)."""
+    import subprocess
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-i", path, "-f", "s16le", "-ac", "1", "-ar", str(SR), "-"],
+                         capture_output=True, check=True).stdout
+    a = np.frombuffer(raw, dtype=np.int16).astype(np.float64) / 32768
+    return gain * 0.9 * a / (np.abs(a).max() + 1e-9)
+
+
 def mezcla(d, eventos, path, seed=0, fx_gain=0.14, mus_gain=0.22):
     """Pista de efectos + música (sin voz). eventos = [(t, nombre), ...]."""
     n = int(SR * d)
     fx = np.zeros(n)
     for k, (t, name) in enumerate(eventos):
-        s = SFX[name]() if name != "whoosh" else 0.4 * whoosh(seed=k)
+        if name not in SFX:   # archivo de sonido (p. ej. efectos de ElevenLabs): "sfx/risas.mp3" relativo a la carpeta del vídeo
+            s = cargar(name)
+        else:
+            s = SFX[name]() if name != "whoosh" else 0.4 * whoosh(seed=k)
         i = int(t * SR)
         if i >= n:
             continue

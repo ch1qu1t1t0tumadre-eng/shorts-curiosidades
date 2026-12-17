@@ -795,11 +795,12 @@ def render(workdir):
     # sonido: whoosh en cada cambio de escena + efectos que pida escenas.py (SFX = [(t, "pop"|"ding"|"tick"|"rise"|"whoosh"), ...])
     sys.path.insert(0, HERE)
     import sonido
-    eventos = [(e[0] - 0.12, "whoosh") for e in escenas[1:]] + [x for x in getattr(mod, "SFX", []) if x[1] in sonido.SFX]
+    eventos = [(e[0] - 0.12, "whoosh") for e in escenas[1:]] + [(x[0], x[1] if x[1] in sonido.SFX else os.path.join(workdir, x[1])) for x in getattr(mod, "SFX", [])
+                if x[1] in sonido.SFX or os.path.exists(os.path.join(workdir, x[1]))]
     if getattr(mod, "CORTES", None):
         eventos = [(_new_t(mod, t), n) for t, n in eventos if _new_t(mod, t) is not None]
     if not getattr(mod, "WHOOSH", True):
-        sfx_new = [(_new_t(mod, t), n) for t, n in getattr(mod, "SFX", [])]
+        sfx_new = [(_new_t(mod, t), n if n in sonido.SFX else os.path.join(workdir, n)) for t, n in getattr(mod, "SFX", [])]
         eventos = [x for x in eventos if x[1] != "whoosh" or x in sfx_new]
     fx_path = os.path.join(workdir, "fx.wav")
     sonido.mezcla(dur, eventos, fx_path, seed=abs(hash(os.path.basename(os.path.abspath(workdir)))) % 1000,

@@ -225,3 +225,10 @@ Del 09/12 a las 11:45 del 11/12: bultos amarillos 81,2 % / 26,1 K / 353 me gusta
 | v88 pies de la botella (14/12 14:00) | WGQ2nNOE010 | 58,5 | 1,2 K | 1.221 en 48 h | 15 |
 | v84 botón de la tapa del tarro (13/12 14:00) | Ypp7o94VPxs | 73,6 | 4,5 K | — | 35 |
 | v81 cerdas azules del cepillo (12/12 17:00) | pwoF2-KABco | — | 43,4 K | — | 398 |
+| v96 tapón cromado del lavavajillas (16/12 17:00) | EcJEFVSVIRU | 43,1 | 991 (≈20 h) | — | — |
+| v97 agujeritos de las tiritas (16/12 20:00) | MQbZmrciEGw | 73,6 | 1,4 K (≈17 h) | — | — |
+| v98 relieve del papel higiénico (16/12 23:00) | hGKg9dpbm68 | 73,5 | 3,9 K (≈14 h) | — | — |
+| v92 rayitas del champú (15/12 14:00) | UpfbYn8SI_Y | 67,1 | 1,5 K (48 h) | — | — |
+| v93 botón del termostato (15/12 17:00) | M8_bShlMVH4 | 79,2 | 20,6 K (44 h) | — | — |
+| v94 agujerito del pestillo (15/12 20:00) | I6mS8uL8e9Y | 55,8 | 2,2 K (41 h) | — | — |
+| v95 tira verde de la maquinilla (15/12 23:00) | F0_SXn-qQpE | 79,6 | 19,6 K (38 h) | — | — |
