@@ -227,3 +227,6 @@ Se suben igual que los del lote (privado + programado, con miniatura). No genera
 
 **18/12 (dueño en vivo):** pidió dos vídeos 3D hoy a las 17:00 y 19:00 con el formato del viral del Golden Gate (21 K) y estudiando el short de 18 M de Haze's Clips (ver INSTRUCCIONES, análisis del 18/12).
 | 2026-12-18 (vie) | 17:00 | Why Tightrope Walkers Carry Poles | youtube.com/shorts/pb-9r0ayUL4 (v103 3D cuerda floja v2: pasos reales, música de fondo, gafas/mofletes; con miniatura; media 20261218_2) |
+| 2026-12-18 (vie) | 19:00 | Why He Filled The Tallest Tower With Holes | youtube.com/shorts/aG5Zc8Aduhs (v105 3D Torre Eiffel, línea Golden Gate; aprobado por el dueño antes de subir; con miniatura «WHY IS IT FULL OF HOLES?»; media 20261218_3) |
+
+v104 presa curva: renderizada (kit\out\presa_v1.mp4) pero NO subida; sustituida por la torre. Tiene un fallo de círculos blancos arriba desde ~F1080 si se reutiliza.
