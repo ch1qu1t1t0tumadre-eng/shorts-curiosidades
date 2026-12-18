@@ -224,3 +224,6 @@ Se suben igual que los del lote (privado + programado, con miniatura). No genera
 | 2026-12-17 (jue) | 21:00 | Why They Buried Ice In Sawdust | youtube.com/shorts/tPa1ZTV0d68 (3D hielo, con miniatura; media 20261218_1; hora pedida por el dueño) |
 
 **18/12: el dueño hará los vídeos de mañana con Claude a las 12:00, cuando encienda el PC (render 3D en su PC).**
+
+**18/12 (dueño en vivo):** pidió dos vídeos 3D hoy a las 17:00 y 19:00 con el formato del viral del Golden Gate (21 K) y estudiando el short de 18 M de Haze's Clips (ver INSTRUCCIONES, análisis del 18/12).
+| 2026-12-18 (vie) | 17:00 | Why Tightrope Walkers Carry Poles | youtube.com/shorts/pb-9r0ayUL4 (v103 3D cuerda floja v2: pasos reales, música de fondo, gafas/mofletes; con miniatura; media 20261218_2) |

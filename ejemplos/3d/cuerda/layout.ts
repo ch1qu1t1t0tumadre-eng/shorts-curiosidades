@@ -55,7 +55,7 @@ export const SHOTS: Def[] = [
 export const CUTS = SHOTS.map((s) => s.f);
 export const shotAt = (F: number) => { let i = 0; for (let k = 0; k < SHOTS.length; k++) if (F >= SHOTS[k].f) i = k; return i; };
 const lerp3 = (a: number[], b: number[], t: number) => [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t, a[2] + (b[2] - a[2]) * t] as V;
-const ease = (t: number) => { const k = Math.min(1, Math.max(0, t)); return k * k * (3 - 2 * k) * 0.35 + k * 0.65; };
+const ease = (t: number) => { const k = Math.min(1, Math.max(0, t)); return k * k * k * (k * (6 * k - 15) + 10) * 0.6 + k * 0.4; };
 const push = (F: number, f: number) => F < f - 4 || F > f + 14 ? 0 : F < f ? (F - (f - 4)) / 4 : F < f + 7 ? 1 : 1 - (F - (f + 7)) / 7;
 /** the hat that the gust blows across the gorge */
 export const hatPos = (F: number): V => { const u = lin(F, 1050, 1092); return [-7.6 + 9 * u, 1.9 + 1.2 * Math.sin(u * 3) + 0.4 * u, 1.6 - 1.8 * u]; };

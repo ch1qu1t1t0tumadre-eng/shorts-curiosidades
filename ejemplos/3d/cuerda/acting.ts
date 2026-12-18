@@ -1,6 +1,6 @@
 // Cuerda · THE ACTING: who is in each shot, their pose, and the extras the renderer applies (rope height, tipping roll, the pole).
 import { local, type Pose3, type V3, type Face } from "../../kit/character/skeleton";
-import { talk, blinkAt, mix3 } from "../../kit/character/motion";
+import { talk, blinkAt, mix3, stepWalk, swingFoot, smooth, type StepPlan } from "../../kit/character/motion";
 import { stance } from "../../examples/pirate_ship/acting";
 import type { Style3 } from "../../kit/character/build";
 import { KID, CHAMP, W2, C1, C2, C3, C4, C5, F_LAUGH, F_GRIN, F_SMUG, F_PROUD, F_SHOCK, F_SCARED, F_MOCK, F_FOCUS } from "./cast";
@@ -38,12 +38,33 @@ const onRope = (F: number, x: number, z: number, roll: number, face: Face, o: { 
   if (o.pole) { hR = local(hips, t, 0.32, 0.62, 0.42); hL = local(hips, t, -0.32, 0.62, 0.42); }
   else if (o.flail) { const w = F * 0.55; hR = local(hips, t, 0.9 + 0.3 * Math.cos(w), 1.2 + 0.8 * Math.sin(w), 0.2); hL = local(hips, t, -0.9 - 0.3 * Math.cos(w + 1.7), 1.2 + 0.8 * Math.sin(w + 1.7), 0.2); }
   else { const a = o.arms ?? 1; hR = local(hips, t, 1.1 * a, 1.35 + 0.08 * Math.sin(F * 0.3), 0.05); hL = local(hips, t, -1.1 * a, 1.35 - 0.08 * Math.sin(F * 0.3), 0.05); }
-  const p = stance({ at: [hips[0], hips[2]], turn: t, weight: step as 1 | -1, open: -0.3, lean: [0, -0.4 * roll], head: { tilt: 0.05, turn: 0.25 }, handR: [0, 0, 0], handL: [0, 0, 0], handRAt: hR, handLAt: hL, face });
-  p.hips = [p.hips[0], p.hips[1] + 0.025 * Math.abs(Math.sin(F * 0.22)), p.hips[2]];
+  // a real tightrope gait: feet land one in front of the other ON the rope, toes turned out; distance-driven so the feet never slide
+  const L = o.pole ? 0.62 : 0.86, s = hips[0], u = s / L, k = Math.floor(u), q = u - k, zc = hips[2], sp = 0.55;
+  const at = (j: number, side: number): [number, number] => [j * L, zc + side * 0.05];
+  const swingSide = (k + 1) % 2 === 0 ? 1 : -1;      // the foot that lands on k+1
+  const moving = swingFoot(q, at(k - 1, swingSide), at(k + 1, swingSide), t - swingSide * sp, t - swingSide * sp, 0.24);
+  const planted = { p: [k * L, 0.034, zc + -swingSide * 0.05] as V3, heading: t + swingSide * sp, toe: 0 };
+  const fR = swingSide > 0 ? moving : planted, fL = swingSide > 0 ? planted : moving;
+  const bob = 0.05 * Math.cos(Math.PI * q) ** 2;
+  const p: Pose3 = { hips: [s, 1.1 - bob + 0.02 * Math.sin(F * 0.13 + (o.seed ?? 0)), zc], turn: t, lean: [0.03, -0.4 * roll], head: { tilt: 0.06, turn: 0.22 + 0.06 * Math.sin(F * 0.05) },
+    footR: fR, footL: fL, handR: hR, handL: hL, kneePoleR: local([0, 0, 0], t, 0.55, 0, 0.8), kneePoleL: local([0, 0, 0], t, -0.55, 0, 0.8), face };
+  void step; void stance; void smooth;
   const extra: Omit<Actor, "id" | "style" | "pose"> = { pivot: [m2D(x), 0, m2D(z)], roll, dy };
   if (o.pole) { const c: V3 = [(hR[0] + hL[0]) / 2, (hR[1] + hL[1]) / 2, (hR[2] + hL[2]) / 2], dx = hR[0] - hL[0], dz = hR[2] - hL[2], L = Math.hypot(dx, dz) || 1;
     extra.pole = { a: [c[0] - (dx / L) * POLE, c[1], c[2] - (dz / L) * POLE], b: [c[0] + (dx / L) * POLE, c[1], c[2] + (dz / L) * POLE], sag: 0.6 }; }
   return Object.assign(p, { _extra: extra });
+};
+
+
+/** a real walk on the ground with planted feet (kit stepWalk): from a to b (m), n steps starting at f0 */
+const walkPose = (F: number, a: XZ, b: XZ, f0: number, n: number, face: Face, hands?: (hips: V3, head: number, sw: number) => [V3, V3]) => {
+  const A = D2(a), B = D2(b), head = towards(A, B), L = (Math.hypot(B[0] - A[0], B[1] - A[1]) - 0.07) / (n - 1);
+  const plan: StepPlan = { f0, origin: A, heading: head, L, width: 0.2, steps: n, height: 1.21, drop: 0.1 };
+  const w = stepWalk(plan, F), hips = w.hips, sw = 0.3 * w.forwardR;
+  const [hR, hL] = hands ? hands(hips, head, sw) : [local(hips, head, 0.5, 0.32, 0.1 - sw), local(hips, head, -0.5, 0.32, 0.1 + sw)];
+  const pose: Pose3 = { hips, turn: head, lean: [0, 0], footR: w.footR, footL: w.footL, handR: hR, handL: hL, head: { tilt: 0.02 },
+    kneePoleR: local([0, 0, 0], head, 0.2, 0, 1), kneePoleL: local([0, 0, 0], head, -0.2, 0, 1), face };
+  return { pose, hips, head };
 };
 
 export function scene(F: number): { actors: Actor[] } {
@@ -62,10 +83,9 @@ export function scene(F: number): { actors: Actor[] } {
       add("champ", CHAMP, stand({ at: [-11.2, -0.5], turn: faceCam([-11.2, -0.5], F, 0.2), face: F_SMUG, hR: [0.3, 0.75, 0.35], hL: [-0.3, 0.75, 0.35], head: { tilt: -0.12 } }));
       add("w2", W2, stand({ at: [-11.7, 0.7], turn: faceCam([-11.7, 0.7], F, 0.1), face: { ...F_PROUD, blink: blinkAt(F, [390]) }, hR: [0.5, 0.33, 0.1] }));
       add("kid", KID, stand({ at: kt, turn: faceCam(kt, F, -0.15), face: { ...F_GRIN, blink: blinkAt(F, [380]) }, hR: [0.4, 0.4, 0.3], hL: [-0.4, 0.4, 0.3], head: { tilt: -0.1 } })); break; }
-    case 5: { const k = lin(F, 414, 530), at: XZ = [-11.6 + 1.9 * k, 3.4 - 1.5 * k], turn = towards(at, [-9.4, 1.6]), hips: V3 = [m2D(at[0]), 1.21, m2D(at[1])];
-      const hR = local(hips, turn, 0.3, 0.35, -0.35), hL = local(hips, turn, -0.1, 0.3, -0.4);
-      const back = local([hips[0], 0.08, hips[2]], turn, -0.3, 0, -2 * POLE + 0.6);
-      add("kid", KID, stand({ at, turn, face: F_FOCUS, hRAt: hR, hLAt: hL, lean: [0, 0.18], weight: Math.floor(F / 9) % 2 ? 1 : -1, dy: bounce(F) }), { pole: { a: hR, b: back, sag: 0 } });
+    case 5: { const w = walkPose(F, [-11.8, 3.6], [-9.6, 1.7], 418, 10, { ...F_FOCUS, blink: blinkAt(F, [470]) }, (h, hd, sw) => [local(h, hd, 0.32, 0.3, -0.3 - 0.05 * sw), local(h, hd, -0.05, 0.26, -0.38)]);
+      w.pose.lean = [0, 0.12]; const back = local([w.hips[0], 0.08, w.hips[2]], w.head, -0.3, 0, -2 * POLE + 0.6);
+      add("kid", KID, w.pose, { pole: { a: w.pose.handR, b: back, sag: 0 } }); const at: XZ = [w.hips[0] / 2, w.hips[2] / 2];
       [[-12.6, -1.6, C1], [-11.3, -2.3, C3], [-13.3, -0.4, C4], [-10.2, -2.0, C5]].forEach(([x, z, st], i) => add("c" + i, st as Style3, watcher([x as number, z as number], towards([x as number, z as number], at), F, i, i % 2 ? F_SHOCK : F_SMUG))); break; }
     case 6: [[-12.6, -2.6, C1, 0.2], [-13.3, -2.0, C2, -0.1], [-12.0, -3.4, C4, 0.3], [-13.0, -3.6, C5, 0]].forEach(([x, z, st, off], i) => add("c" + i, st as Style3, laugher([x as number, z as number], faceCam([x as number, z as number], F, off as number), F, i, F >= 559 ? 1.6 : 0.9))); break;
     case 7: { const at: XZ = [-9.4, -1.0], p = Math.min(1, lin(F, 590, 600) + lin(F, 612, 620));
@@ -86,6 +106,10 @@ export function scene(F: number): { actors: Actor[] } {
     case 19: { const at: XZ = [POST + 0.9, KZ]; add("kid", KID, cheer(at, faceCam(at, F, -0.2), F, 0, F_LAUGH));
       add("c1", C1, cheer([POST + 2.4, KZ - 1.6], faceCam([POST + 2.4, KZ - 1.6], F, 0.3), F, 1, F_GRIN)); break; }
   }
+  // looks: the kid's pink cheeks, the champion's sunglasses (until the wind), the crowd's cheeks
+  A.forEach((x) => { if (x.style === KID) x.pose.face = { ...x.pose.face, blush: 0.75 };
+    else if (x.style === CHAMP) x.pose.face = { ...x.pose.face, shades: F < 1122 && x.pose.face.eyes !== "O" ? true : undefined, blush: 0.35 };
+    else x.pose.face = { ...x.pose.face, blush: 0.45 }; });
   void kidOnRope;
   return { actors: A };
 }
