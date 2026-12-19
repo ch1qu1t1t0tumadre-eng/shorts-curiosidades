@@ -1,0 +1,32 @@
+// Brook · THE CAST: the street "expert" (invented), Barnum (ringmaster red coat), the bridge company director, the crowds.
+import type { Style3 } from "../../kit/character/build";
+import type { Face } from "../../kit/character/skeleton";
+const SKIN = "#FFF1E2";
+const BASE = { stripeA: "#2F62C9", stripeB: "#F7F0E8", bandana: "#F5B72A", dots: "#FFF6E2", skin: SKIN, skinShade: [0.82, 0.78, 0.95] as [number, number, number] };
+const COAT = (c: string, btn = "#E8B63A") => [{ t: "plain" as const, color: c }, { t: "open" as const, s0: 0.0, s1: 1.3, a0: 0.1, a1: 0.28, inner: "#F4F0E6" }, { t: "buttons" as const, ang: 0.3, s0: 0.3, s1: 0.85, n: 4, r: 0.04, color: btn }];
+export const EXPERT: Style3 = { ...BASE, width: 1.14, size: 1.0, clothes: [...COAT("#b8892a"), { t: "band", s0: 1.12, s1: 1.26, color: "#c9302c" }], hat: { t: "hard", color: "#5a3a24", ridge: "#3a2414" }, mark: { t: "mustache" } };
+export const BARNUM: Style3 = { ...BASE, width: 1.28, size: 1.06, clothes: COAT("#c9302c", "#ffd23a"), hat: { t: "hard", color: "#1e1a1c", ridge: "#100c0e" }, hair: { color: "#d8d4cc", theta: 0.5, spikes: 3, amp: 0.04 } };
+export const DIRECTOR: Style3 = { ...BASE, width: 1.08, size: 1.0, clothes: COAT("#4a5260"), hat: { t: "hard", color: "#2a2a30", ridge: "#1a1a20" }, mark: { t: "mustache" } };
+export const CROWD: Style3[] = [
+  { ...BASE, width: 1.0, clothes: [{ t: "plain", color: "#3a6ab0" }, { t: "band", s0: 1.1, s1: 1.25, color: "#c9302c" }], hat: { t: "cap", color: "#1e1e2a" } },
+  { ...BASE, width: 1.1, clothes: [{ t: "plain", color: "#e8dcc4" }, { t: "band", s0: 1.1, s1: 1.25, color: "#2f8a86" }], hat: { t: "straw", color: "#e2c27a", band: "#2a3a5a" }, mark: { t: "mustache" } },
+  { ...BASE, width: 0.95, clothes: [{ t: "plain", color: "#6a8a3a" }], hat: { t: "cap", color: "#3a2a20" }, hair: { color: "#7a4a24", theta: 0.55, spikes: 4, amp: 0.05 } },
+  { ...BASE, width: 1.05, clothes: [{ t: "stripes", a: "#2f4fa0", b: "#F3E6CF" }], hat: { t: "straw", color: "#d8b870", band: "#c9302c" } },
+  { ...BASE, width: 1.12, clothes: COAT("#5a3a5a"), hat: { t: "hard", color: "#2a2228" }, mark: { t: "mustache" } },
+  { ...BASE, width: 0.98, clothes: [{ t: "plain", color: "#c86a3a" }, { t: "band", s0: 0.0, s1: 0.2, color: "#5a4636" }], hat: { t: "cap", color: "#2a4a3a", peak: "#1a3a2a" } },
+  { ...BASE, width: 1.02, clothes: [{ t: "stripes", a: "#c9302c", b: "#F7F0E8" }], hat: null, hair: { color: "#3a2418", theta: 0.5, spikes: 3, amp: 0.04 } },
+  { ...BASE, width: 1.08, clothes: COAT("#2f5a4a"), hat: { t: "straw", color: "#ecd08a", band: "#1e1e2a" } },
+];
+
+export const F_LAUGH: Face = { eyes: "arc", mouth: "laugh", mouthOpen: 1, brows: { ang: 0.2, height: 0.06 }, eyesY: 0.01 };
+export const F_GRIN: Face = { eyes: "arc", mouth: "smile", brows: { ang: 0.12, height: 0.04 }, eyesY: 0.02 };
+export const F_SMUG: Face = { eyes: "moon", lid: 0.45, mouth: "smirk", mouthTilt: 0.18, brows: { ang: 0.14, height: 0.05 }, eyesY: 0.02 };
+export const F_PROUD: Face = { eyes: "O", mouth: "smile", brows: { ang: 0.1, height: 0.03 }, eyesY: 0.02 };
+export const F_SHOCK: Face = { eyes: "O", mouth: "o", mouthOpen: 0.9, brows: { ang: 0.3, height: 0.12 }, eyesY: 0.0 };
+export const F_MOCK: Face = { eyes: "moon", lid: 0.55, mouth: "teeth", mouthOpen: 0.6, brows: { ang: -0.2, height: 0.0 }, eyesY: 0.03 };
+export const F_ANGRY: Face = { eyes: "moon", lid: 0.62, mouth: "teeth", mouthOpen: 0.7, brows: { ang: -0.38, height: -0.04 }, eyesY: 0.04 };
+export const F_FOCUS: Face = { eyes: "moon", lid: 0.3, mouth: "line", mouthTilt: 0.05, brows: { ang: -0.18, height: 0.0 }, eyesY: 0.03 };
+export const F_CONTENT: Face = { eyes: "arc", mouth: "smile", mouthTilt: 0.05, brows: { ang: 0.05, height: 0.02 }, eyesY: 0.03 };
+export const F_SHEEP: Face = { eyes: "line", mouth: "wavy", mouthTilt: 0.1, brows: { ang: 0.3, height: 0.06 }, eyesY: 0.03 };
+export const F_SAD: Face = { eyes: "line", mouth: "wavy", mouthTilt: -0.1, brows: { ang: 0.3, height: 0.06 }, eyesY: 0.03 };
+export const F_CHEW: Face = { eyes: "arc", mouth: "wavy", mouthTilt: 0.12, brows: { ang: 0.08, height: 0.03 }, eyesY: 0.03 };

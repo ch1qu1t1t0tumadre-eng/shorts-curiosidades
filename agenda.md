@@ -230,3 +230,7 @@ Se suben igual que los del lote (privado + programado, con miniatura). No genera
 | 2026-12-18 (vie) | 19:00 | Why He Filled The Tallest Tower With Holes | youtube.com/shorts/aG5Zc8Aduhs (v105 3D Torre Eiffel, línea Golden Gate; aprobado por el dueño antes de subir; con miniatura «WHY IS IT FULL OF HOLES?»; media 20261218_3) |
 
 v104 presa curva: renderizada (kit\out\presa_v1.mp4) pero NO subida; sustituida por la torre. Tiene un fallo de círculos blancos arriba desde ~F1080 si se reutiliza.
+
+**19/12 (dueño en vivo):** pidió vídeos hasta el martes y luego «haz solo los de hoy». Dos vídeos 3D en la línea del Golden Gate, programados directamente (sin revisión previa, a petición suya).
+| 2026-12-19 (sáb) | 17:00 | Why 21 Elephants Walked Across The Brooklyn Bridge | youtube.com/shorts/0MbkT_iXjzU (v106 3D Puente de Brooklyn: pánico de 1883 y los elefantes de Barnum; con miniatura; media 20261219_1) |
+| 2026-12-19 (sáb) | 19:00 | Why Big Ben Runs On Pennies | youtube.com/shorts/5KlmOmsIqQk (v107 3D Big Ben: peniques en el péndulo, estorninos de 1949, moneda de 5 £ en 2009; con miniatura; media 20261219_2) |

@@ -109,3 +109,5 @@ Formato: fecha | id | categoría | tema
 - 2026-12-17 | v103 | FÍSICA (EN) | 3D estilo historia (ref. Ricks Clips «railroads»): cuerda floja con pértiga de 40 lb (momento de inercia: se inclina despacio; Wallenda 2013) — 18/12 17:00 pb-9r0ayUL4
 - 2026-12-18 | v104 | INGENIERÍA / FÍSICA (EN) | 3D historia (ref. Haze's Clips pipeline): presa curva vs presa recta (arco → compresión → paredes del cañón) — NO PUBLICADO (sustituido por v105)
 - 2026-12-18 | v105 | INGENIERÍA / HISTORIA (EN) | 3D línea Golden Gate: Torre Eiffel llena de huecos por el viento (300 artistas «useless and monstrous», 18.000 piezas, 2,5 M remaches, pocos cm en tormenta, se inclina lejos del sol; anécdota del crítico que comía dentro) — 18/12 19:00 aG5Zc8Aduhs
+- 2026-12-19 | v106 | HISTORIA / INGENIERÍA (EN) | 3D línea Golden Gate: Puente de Brooklyn — estampida de 1883 (12 muertos), Barnum cruza 21 elefantes y 17 camellos (17/05/1884), Jumbo el último — 19/12 17:00 0MbkT_iXjzU
+- 2026-12-19 | v107 | CURIOSIDAD / FÍSICA (EN) | 3D: Big Ben se regula con peniques en el péndulo (+0,4 s/día), estorninos 1949 (−4,5 min), moneda de 5 £ en 2009 — 19/12 19:00 5KlmOmsIqQk
