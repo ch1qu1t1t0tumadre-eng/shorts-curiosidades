@@ -234,3 +234,7 @@ v104 presa curva: renderizada (kit\out\presa_v1.mp4) pero NO subida; sustituida 
 **19/12 (dueño en vivo):** pidió vídeos hasta el martes y luego «haz solo los de hoy». Dos vídeos 3D en la línea del Golden Gate, programados directamente (sin revisión previa, a petición suya).
 | 2026-12-19 (sáb) | 17:00 | Why 21 Elephants Walked Across The Brooklyn Bridge | youtube.com/shorts/0MbkT_iXjzU (v106 3D Puente de Brooklyn: pánico de 1883 y los elefantes de Barnum; con miniatura; media 20261219_1) |
 | 2026-12-19 (sáb) | 19:00 | Why Big Ben Runs On Pennies | youtube.com/shorts/5KlmOmsIqQk (v107 3D Big Ben: peniques en el péndulo, estorninos de 1949, moneda de 5 £ en 2009; con miniatura; media 20261219_2) |
+
+**19/12 (dueño en vivo):** «hazme los dos de mañana… como este canal (7xS87iActkU)… esfuérzate más». Formato Ricks Clips calcado (guion con sus frases-bisagra, final cortado que empalma con el gancho).
+| 2026-12-20 (dom) | 17:00 | Why Sidewalks Have Lines In Them | youtube.com/shorts/_tZp-z7a1p0 (v108 3D aceras con juntas de control; con miniatura; media 20261220_1) |
+| 2026-12-20 (dom) | 19:00 | Why Snowy Towns Have Steep Roofs | youtube.com/shorts/udlaqk6X3CQ (v109 3D tejado empinado vs tejado plano con nieve; con miniatura; media 20261220_2) |
