@@ -10,6 +10,12 @@ Canal: curiosidades de todo tipo. **TODO EN INGLÉS AMERICANO** (guion, voz, tex
 - Estudios (Buffer, 1,8 M vídeos; SocialPilot, 301 K): los Shorts rinden más de 18:00 a 23:00 hora local; mejor día el viernes (16:00–19:00), luego sábado y jueves; peor lunes/martes; el domingo por la noche baja. Los Shorts siguen recibiendo vistas días después: la constancia importa más que la hora exacta.
 - Por eso: todos los días 14:00 / 17:00 / 20:00 / 23:00 (Madrid). Nunca 01:00. Cuando Studio muestre las horas reales del canal, revisar este horario.
 
+## FORMATO NUEVO «CADENA ABSURDA + IT'S CALLED…» (21/12/2026, orden del dueño: copiar aD73kaL_PtY de RicksClips3000)
+- Historia: «If you [acción simple], [consecuencia absurda]» → cadena de escaladas cada vez más ridículas (personaje con nombre, sheriff, helicóptero, niño que se forra…) → «So how does this keep happening? Well, it's called [fenómeno real].» → 3–4 frases de explicación → la última frase empalma con el gancho (bucle). ~195–205 palabras, voz ×1,12 ≈ 56 s.
+- Imagen: escenario casi realista (kit `shorts/real`: cielo HDRI kloppenheim, hierba de foto + 230k briznas que se mueven, árboles de cartas de hoja, asfalto con grietas, vallas, postes, campos) con los mismos personajes de cabeza redonda. Cortes cada ~1,5–2 s, planos aéreos + primeros planos por la ventanilla, POV.
+- Sonido: ambientes y SFX específicos generados en ElevenLabs (sfx v3, ~8 créditos cada uno; guardados en /home/claude/sfx: road, jam, heli, screech, horn, cashreg, squirrel, spray). Ambiente ≈18 dB bajo la voz.
+- Render en el PC: ~2 min; sale ~230 MB → recodificar a 12 Mbps (≈80 MB) antes de subir.
+
 ## FORMATO «RICKS CLIPS» (17/12/2026, orden del dueño: copiar todo lo de @RicksClips3000)
 
 > **19/12, segundo estudio a fondo del vídeo de referencia (7xS87iActkU, «Why Perfect Railroads Don't Work», 34 M; transcripción leída de sus subtítulos y 18 fotogramas):** el dueño quiere los vídeos IGUAL que este.

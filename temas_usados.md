@@ -113,3 +113,6 @@ Formato: fecha | id | categoría | tema
 - 2026-12-19 | v107 | CURIOSIDAD / FÍSICA (EN) | 3D: Big Ben se regula con peniques en el péndulo (+0,4 s/día), estorninos 1949 (−4,5 min), moneda de 5 £ en 2009 — 19/12 19:00 5KlmOmsIqQk
 - 2026-12-19 | v108 | INGENIERÍA (EN) | 3D formato Ricks Clips: juntas de control en las aceras (el hormigón encoge y se agrieta dentro de la ranura; la acera lisa se raja en zigzag) — 20/12 17:00 _tZp-z7a1p0
 - 2026-12-19 | v109 | INGENIERÍA / FÍSICA (EN) | 3D formato Ricks Clips: tejado empinado suelta la nieve, el plano la acumula; nieve mojada pesa ~3× — 20/12 19:00 udlaqk6X3CQ
+- 2026-12-21 | v110 | INGENIERÍA (EN) | 3D formato Ricks (antiguo): depósito elevado vs depósito en el suelo (presión por altura) — BORRADOR privado, NO programado
+- 2026-12-21 | v116 | FÍSICA / TRÁFICO (EN) | 3D formato nuevo «cadena absurda + it's called…» (ref. aD73kaL_PtY): atasco fantasma / onda de frenado — 21/12 19:00 WoJZPRKCGF4
+- (pendiente) v117 | desire path (camino del deseo en el césped) — guion y voz hechos (flow 8ZRBMdkFsZBGyAI8AfHr), sin montar

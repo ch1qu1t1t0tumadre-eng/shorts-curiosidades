@@ -238,3 +238,7 @@ v104 presa curva: renderizada (kit\out\presa_v1.mp4) pero NO subida; sustituida 
 **19/12 (dueño en vivo):** «hazme los dos de mañana… como este canal (7xS87iActkU)… esfuérzate más». Formato Ricks Clips calcado (guion con sus frases-bisagra, final cortado que empalma con el gancho).
 | 2026-12-20 (dom) | 17:00 | Why Sidewalks Have Lines In Them | youtube.com/shorts/_tZp-z7a1p0 (v108 3D aceras con juntas de control; con miniatura; media 20261220_1) |
 | 2026-12-20 (dom) | 19:00 | Why Snowy Towns Have Steep Roofs | youtube.com/shorts/udlaqk6X3CQ (v109 3D tejado empinado vs tejado plano con nieve; con miniatura; media 20261220_2) |
+
+**21/12 (dueño en vivo):** «súbeme los vídeos de hoy, hazlos como este canal (aD73kaL_PtY)… mismos gráficos, renderizado, cambios de escena, sonidos, ambiente… historia random sin sentido pero que atraiga». Eligió subir **solo uno hoy**. Nuevo formato «cadena absurda + it's called…» con escenario casi realista (shorts/real: cielo HDRI, hierba instanciada, árboles de hojas, carretera, coches).
+| 2026-12-21 (lun) | 19:00 | Why Traffic Jams Appear Out Of Nowhere | youtube.com/shorts/WoJZPRKCGF4 (v116 3D atasco fantasma; con miniatura; SFX nuevos de ElevenLabs; media 20261221_2) |
+- 21/12: «Why Water Towers Are So Tall» (v110, estilo anterior) quedó como BORRADOR privado en Studio (sin programar). v111–v115 (pararrayos, carretera, viga, zigzag, aliviadero): voces generadas pero NO hechos; el dueño cambió de formato.
