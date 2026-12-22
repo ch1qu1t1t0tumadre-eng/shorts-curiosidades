@@ -25,3 +25,5 @@ Los vídeos sin carpeta work/ (lote, ciencia) se analizan igual con su escenas d
 | ejemplos/3d/barco (3D) | uZKuV-hU0RY | 17/12 23:00 (3D, cobre en el casco; el 2D wnnO1ByPLXg quedó privado) |
 | ejemplos/3d/puente (3D) | w9dboulGRIk | 17/12 17:00 (3D, red del Golden Gate) |
 | ejemplos/3d/hielo (3D) | tPa1ZTV0d68 | 17/12 21:00 (3D, hielo en serrín; el 2D v5pPmcjjdDg quedó privado) |
+| ejemplos/3d/ascensor (3D) | NSrpopnFz8M | 22/12 17:00 (3D «Why He», estrella del ascensor; primer vídeo con voces de personajes y posproceso) |
+| ejemplos/3d/autobus (3D) | f1fgX56Ji7A | 22/12 19:00 (3D «Why He», rayas del autobús escolar) |

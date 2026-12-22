@@ -323,3 +323,11 @@ Si `agenda.md` marca un hueco de hoy como **PREPARADO**, el vídeo ya está hech
   - Si caben 4 → 4. Si caben 3 → 17:00, 20:00 y 23:00. Si solo caben 2 → 20:00 y 23:00. Si cabe 1 → 1 (23:00). Si no cabe ninguno → no generes; sube solo lo PREPARADO y avisa al dueño de que los créditos se renuevan el día X.
 - Los vídeos PREPARADOS de `agenda.md` no gastan créditos: súbelos siempre.
 - Cuando bajes el ritmo, apúntalo en `agenda.md` (línea "Ritmo actual: N/día desde FECHA, motivo") para que el dueño lo vea.
+
+## 3D «WHY HE», CON POSPROCESO Y VOCES DE PERSONAJES (22/12/2026, lo último que ha pedido el dueño)
+- **Tema:** el patrón de los más vistos (analisis/registro.md, 22/12). Antes de elegir, `grep` en temas_usados.md: ya se repitieron aceras y depósitos de agua por no hacerlo.
+- **Voces:** narrador Dean (eleven_v4) + frases sueltas de los personajes con su propia voz: jefe s2wvuS7SwITYg8dqsJdn, rival/hombre cYFZSlrM2dt21SlCIokN, chico loY1uopAz31XyhAEhNSa, abuela vFLqXa8bgbofGarf6fZh. `ejemplos/3d/voz_multi.py work/vNN` las une (plan.json, w.json) y saca voz.mp3 + wf.json (palabras con `who`; los subtítulos cambian de color según quién habla).
+- **Motor:** `ejemplos/3d/real/Stage.tsx` (cámara, personajes, oclusión GTAO + bloom + ACES, subtítulos, `Tag`, `makeCam`); `actor.ts` (posar, andar, reír); `hotel.ts` (interiores), `bus.ts` (autobús que se abolla de verdad por shader), `nature.ts`, `vehicles.ts`. Los sprites blandos (polvo, destellos) y las alas llevan `userData.noAO = true` o salen recuadros grises.
+- **Encuadre vertical:** el ancho visible es solo ~0,5 × la distancia (fov 50). Antes de dar por bueno un plano, comprobar que se ven las CARAS (un personaje que mira al objeto da la espalda a la cámara: ponerlo al otro lado del objeto) y que nadie queda cortado.
+- **Pruebas:** en exteriores cada fotograma tarda ~50 s en la nube; en el PC del dueño el vídeo ENTERO tarda ~3,5 min. Mejor renderizar allí una primera versión y corregir sobre ella. Al lanzarlo se abre una ventana negra delante: avisar.
+- Mezcla: `amb_gain` 0,27 → voz/ambiente ≈18 dB, música ≈14, efectos ≈17.

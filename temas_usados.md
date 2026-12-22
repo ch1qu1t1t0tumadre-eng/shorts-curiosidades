@@ -116,3 +116,5 @@ Formato: fecha | id | categoría | tema
 - 2026-12-21 | v110 | INGENIERÍA (EN) | 3D formato Ricks (antiguo): depósito elevado vs depósito en el suelo (presión por altura) — BORRADOR privado, NO programado
 - 2026-12-21 | v116 | FÍSICA / TRÁFICO (EN) | 3D formato nuevo «cadena absurda + it's called…» (ref. aD73kaL_PtY): atasco fantasma / onda de frenado — 21/12 19:00 WoJZPRKCGF4
 - (pendiente) v117 | desire path (camino del deseo en el césped) — guion y voz hechos (flow 8ZRBMdkFsZBGyAI8AfHr), sin montar
+- 2026-12-22 | v118 | OBJETO COTIDIANO (EN) | 3D «Why He»: la estrella junto a un botón del ascensor = planta de salida a la calle (en relieve + braille; Access Board/ADA) — 22/12 17:00 NSrpopnFz8M
+- 2026-12-22 | v119 | OBJETO COTIDIANO (EN) | 3D «Why He»: las rayas negras del autobús escolar son «rub rails» de acero (suelo, asientos, ventanillas) que reparten un golpe lateral — 22/12 19:00 f1fgX56Ji7A

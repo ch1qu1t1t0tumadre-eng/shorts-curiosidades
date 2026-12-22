@@ -232,3 +232,16 @@ Del 09/12 a las 11:45 del 11/12: bultos amarillos 81,2 % / 26,1 K / 353 me gusta
 | v93 botón del termostato (15/12 17:00) | M8_bShlMVH4 | 79,2 | 20,6 K (44 h) | — | — |
 | v94 agujerito del pestillo (15/12 20:00) | I6mS8uL8e9Y | 55,8 | 2,2 K (41 h) | — | — |
 | v95 tira verde de la maquinilla (15/12 23:00) | F0_SXn-qQpE | 79,6 | 19,6 K (38 h) | — | — |
+
+### Studio, 22/12 (vídeos 3D; «Se quedaron viendo» / visitas)
+| vídeo | % | visitas |
+|---|---|---|
+| Golden Gate, la red (17/12) | 78,1 | 25,7 K |
+| tejados empinados (20/12) | 75,4 | 3,7 K |
+| líneas de la acera (20/12) | 67,0 | 1,1 K |
+| atasco fantasma (21/12) | 66,6 | 1,0 K |
+| Big Ben / elefantes de Brooklyn (19/12) | — | 1,06 K / 993 |
+
+**Los más vistos del canal:** cepillo (cerdas azules) 43,4 K · líneas de la acera 2D 29,1 K · puertas de baño 29,1 K · cuadrado de la pasta de dientes 27,6 K · esquinas del STOP 27,5 K · tapas de alcantarilla 26,9 K · bultos amarillos 26,2 K · Golden Gate 25,7 K · pelos del neumático 21,9 K · botón de la ducha 21 K · tira de la maquinilla 20,2 K.
+**Patrón:** todos lo ven a diario + marca rara a la vista + casi nadie sabe para qué + si falta pasa algo serio o asqueroso. Con ≥72–78 % despega (20 K+); con ≤67 % se queda en ~1,1 K.
+**Error nuestro:** v108 (aceras) y v110 (depósito de agua) REPETÍAN temas ya hechos en 2D (27/11 y 3/12). Buscar SIEMPRE en temas_usados.md antes de elegir.

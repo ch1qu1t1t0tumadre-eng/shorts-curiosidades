@@ -242,3 +242,8 @@ v104 presa curva: renderizada (kit\out\presa_v1.mp4) pero NO subida; sustituida 
 **21/12 (dueño en vivo):** «súbeme los vídeos de hoy, hazlos como este canal (aD73kaL_PtY)… mismos gráficos, renderizado, cambios de escena, sonidos, ambiente… historia random sin sentido pero que atraiga». Eligió subir **solo uno hoy**. Nuevo formato «cadena absurda + it's called…» con escenario casi realista (shorts/real: cielo HDRI, hierba instanciada, árboles de hojas, carretera, coches).
 | 2026-12-21 (lun) | 19:00 | Why Traffic Jams Appear Out Of Nowhere | youtube.com/shorts/WoJZPRKCGF4 (v116 3D atasco fantasma; con miniatura; SFX nuevos de ElevenLabs; media 20261221_2) |
 - 21/12: «Why Water Towers Are So Tall» (v110, estilo anterior) quedó como BORRADOR privado en Studio (sin programar). v111–v115 (pararrayos, carretera, viga, zigzag, aliviadero): voces generadas pero NO hechos; el dueño cambió de formato.
+
+**22/12 (dueño en vivo):** «haz los videos de hoy, fíjate en los que más visitas han tenido, sigue la línea y hazlos aún más precisos: gráficos, acciones, diálogos». Vuelta al patrón ganador («Why He … On …»: objeto que todos ven + marca rara + nadie sabe por qué), en 3D con posproceso y personajes con voz propia. Programados directamente (elección suya del 18–19/12).
+| 2026-12-22 (mar) | 17:00 | Why He Put A Star On One Elevator Button | youtube.com/shorts/NSrpopnFz8M (v118 3D ascensor; con miniatura; media 20261222_1) |
+| 2026-12-22 (mar) | 19:00 | Why He Bolted Black Stripes On Every School Bus | youtube.com/shorts/f1fgX56Ji7A (v119 3D autobús escolar; con miniatura; media 20261222_2) |
+- ElevenLabs tras los de hoy: ~15.800 créditos libres (renuevan el 24/12).
