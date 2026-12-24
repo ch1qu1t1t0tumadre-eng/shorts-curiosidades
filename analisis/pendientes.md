@@ -30,6 +30,8 @@ Los vídeos sin carpeta work/ (lote, ciencia) se analizan igual con su escenas d
 | work/v120 (ejemplos/3d, 3D) | Wos2ZNJzpww | 22/12 18:00 (Why Highway Barrels Get Heavier) |
 | work/v121 (ejemplos/3d, 3D) | vozc2PjMIjc | 22/12 20:00 (Why Big Road Signs Have Holes) |
 | work/v122 (ejemplos/3d, 3D) | AYWMqkvKjz0 | 22/12 21:00 (Why Highway Walls Are Slanted) |
-| work/v124 (ejemplos/3d, 3D) | sTwDrtOLxWU | 24/12 17:00 (Why Trucks Have A Bar In The Back) |
-| work/v123 (ejemplos/3d, 3D) | FcZ7e4aMUxk | 24/12 18:00 (Why Farmers Paint Trees White) |
-| work/v125 (ejemplos/3d, 3D) | qa7V7ahooRI | 24/12 19:00 (The Road That Goes Nowhere) |
+| work/v124 (ejemplos/3d, 3D) | sTwDrtOLxWU | 24/12 16:00 (Why Trucks Have A Bar In The Back) |
+| work/v123 (ejemplos/3d, 3D) | FcZ7e4aMUxk | 25/12 16:00 (Why Farmers Paint Trees White) |
+| work/v125 (ejemplos/3d, 3D) | qa7V7ahooRI | 25/12 19:00 (The Road That Goes Nowhere) |
+| work/v126 (ejemplos/3d, 3D) | NissVctDviA | 24/12 21:00 (Why There's A Blue Dot In The Road) |
+| work/v127 (ejemplos/3d, 3D) | pI8MCzItrcY | 25/12 21:00 (Why Highways Have Lines Cut In Them) |

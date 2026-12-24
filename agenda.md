@@ -255,7 +255,9 @@ v104 presa curva: renderizada (kit\out\presa_v1.mp4) pero NO subida; sustituida 
 
 **22/12 (noche):** el dueño pidió borrar de su PC los renders de vídeos ya subidos: borrados (sólo quedan los de la tanda en curso). Hacerlo SIEMPRE con lista de nombres y su sí.
 
-**24/12 (dueño en vivo):** «haz los vídeos de hoy y ponlos a la hora que te dije» → los 5 preparados, 17–21 h, uno por hora. (El 23/12 aparece en el canal «Why He Gave A Canary Its Own Oxygen Tank», hecho en otra sesión.)
-| 2026-12-24 (jue) | 17:00 | Why Trucks Have A Bar In The Back | youtube.com/shorts/sTwDrtOLxWU (v124 3D; con miniatura; media 20261224_1) |
-| 2026-12-24 (jue) | 18:00 | Why Farmers Paint Trees White | youtube.com/shorts/FcZ7e4aMUxk (v123 3D; con miniatura; media 20261224_2) |
-| 2026-12-24 (jue) | 19:00 | The Road That Goes Nowhere | youtube.com/shorts/qa7V7ahooRI (v125 3D; con miniatura; media 20261224_3) |
+**24/12 (dueño en vivo):** hay 5 vídeos preparados, pero corrigió: «prográmalos a las 16 y a las 21 solamente, los demás para mañana». Hoy 2 (16:00 y 21:00) y mañana los otros 3 (16, 19 y 21 h; el reparto de mañana lo elegí yo). Los 5 ya están subidos y programados: NO hacer más para el 25/12 salvo que lo pida. (El 23/12 aparece en el canal «Why He Gave A Canary Its Own Oxygen Tank», hecho en otra sesión.)
+| 2026-12-24 (jue) | 16:00 | Why Trucks Have A Bar In The Back | youtube.com/shorts/sTwDrtOLxWU (v124 3D; con miniatura; media 20261224_1) |
+| 2026-12-24 (jue) | 21:00 | Why There's A Blue Dot In The Road | youtube.com/shorts/NissVctDviA (v126 3D; con miniatura; media 20261224_4) |
+| 2026-12-25 (vie) | 16:00 | Why Farmers Paint Trees White | youtube.com/shorts/FcZ7e4aMUxk (v123 3D; con miniatura; media 20261224_2) |
+| 2026-12-25 (vie) | 19:00 | The Road That Goes Nowhere | youtube.com/shorts/qa7V7ahooRI (v125 3D; con miniatura; media 20261224_3) |
+| 2026-12-25 (vie) | 21:00 | Why Highways Have Lines Cut In Them | youtube.com/shorts/pI8MCzItrcY (v127 3D; con miniatura; media 20261224_5) |

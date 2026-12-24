@@ -336,3 +336,5 @@ Si `agenda.md` marca un hueco de hoy como **PREPARADO**, el vídeo ya está hech
 - **Cuadros negros:** un brillo del sol en cristal/agua desborda el half-float; ya se recorta en Stage.tsx. Si vuelve, buscar un NaN (potencia de número negativo en la luz de noche).
 - **Render en el PC con un solo clic:** `render_auto.bat` (en WaitWhat-3D) vigila `trabajos/*.txt` (una línea `carpeta;Componente`), renderiza y renombra a `.hecho`; se cierra solo tras ~4 h sin trabajo. Subir primero los archivos del vídeo y DESPUÉS el .txt.
 - **Subida guiada por JS en Studio:** título = nombre del archivo; hora y fecha por foco + escribir; antes de pulsar «Programar» comprobar fecha y hora por JS.
+- **Cambiar la hora de un vídeo ya programado:** studio.youtube.com/video/ID/edit → Visibilidad → fecha/hora → «Hecho» → «Guardar» (esperar «Se han guardado los cambios»).
+- **Cuántos y a qué hora:** antes de programar, repetir al dueño el número de vídeos y las horas; tener vídeos preparados no significa publicarlos todos el mismo día (24/12: quería 2, no 5).

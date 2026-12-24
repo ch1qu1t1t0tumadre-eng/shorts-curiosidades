@@ -121,6 +121,8 @@ Formato: fecha | id | categoría | tema
 - 2026-12-22 | v120 | OBJETO COTIDIANO (EN) | 3D: barriles de arena de la autopista: 200→1.400 lb, los ligeros delante, frenan poco a poco (azdot.gov) — 22/12 18:00 Wos2ZNJzpww
 - 2026-12-22 | v121 | OBJETO COTIDIANO (EN) | 3D: agujeros en el poste de madera de la señal: se parte al chocar (FHWA) — 22/12 20:00 vozc2PjMIjc
 - 2026-12-22 | v122 | OBJETO COTIDIANO (EN) | 3D: muro New Jersey: la rueda sube por la pendiente y el coche vuelve a su carril — 22/12 21:00 AYWMqkvKjz0
-- 2026-12-24 | v124 | OBJETO COTIDIANO (EN) | 3D: barra trasera del camión (underride guard): el suelo del remolque está más alto que el capó (IIHS) — 24/12 17:00 sTwDrtOLxWU
-- 2026-12-24 | v123 | OBJETO COTIDIANO (EN) | 3D: troncos blancos: reflejan el sol de invierno y la corteza no se raja al helar (Utah State Univ. Extension) — 24/12 18:00 FcZ7e4aMUxk
-- 2026-12-24 | v125 | OBJETO COTIDIANO (EN) | 3D: rampa de frenado de emergencia: grava profunda cuesta arriba (azdot.gov) — 24/12 19:00 qa7V7ahooRI
+- 2026-12-24 | v124 | OBJETO COTIDIANO (EN) | 3D: barra trasera del camión (underride guard): el suelo del remolque está más alto que el capó (IIHS) — 24/12 16:00 sTwDrtOLxWU
+- 2026-12-25 | v123 | OBJETO COTIDIANO (EN) | 3D: troncos blancos: reflejan el sol de invierno y la corteza no se raja al helar (Utah State Univ. Extension) — 25/12 16:00 FcZ7e4aMUxk
+- 2026-12-25 | v125 | OBJETO COTIDIANO (EN) | 3D: rampa de frenado de emergencia: grava profunda cuesta arriba (azdot.gov) — 25/12 19:00 qa7V7ahooRI
+- 2026-12-24 | v126 | OBJETO COTIDIANO (EN) | 3D: punto azul en la calzada: marca la boca de incendios de al lado (slashgear) — 24/12 21:00 NissVctDviA
+- 2026-12-25 | v127 | OBJETO COTIDIANO (EN) | 3D: ranuras en la autopista: el agua de lluvia se va por ellas y la rueda no flota (NASA Spinoff) — 25/12 21:00 pI8MCzItrcY
