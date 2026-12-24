@@ -118,3 +118,9 @@ Formato: fecha | id | categoría | tema
 - (pendiente) v117 | desire path (camino del deseo en el césped) — guion y voz hechos (flow 8ZRBMdkFsZBGyAI8AfHr), sin montar
 - 2026-12-22 | v118 | OBJETO COTIDIANO (EN) | 3D «Why He»: la estrella junto a un botón del ascensor = planta de salida a la calle (en relieve + braille; Access Board/ADA) — 22/12 17:00 NSrpopnFz8M
 - 2026-12-22 | v119 | OBJETO COTIDIANO (EN) | 3D «Why He»: las rayas negras del autobús escolar son «rub rails» de acero (suelo, asientos, ventanillas) que reparten un golpe lateral — 22/12 19:00 f1fgX56Ji7A
+- 2026-12-22 | v120 | OBJETO COTIDIANO (EN) | 3D: barriles de arena de la autopista: 200→1.400 lb, los ligeros delante, frenan poco a poco (azdot.gov) — 22/12 18:00 Wos2ZNJzpww
+- 2026-12-22 | v121 | OBJETO COTIDIANO (EN) | 3D: agujeros en el poste de madera de la señal: se parte al chocar (FHWA) — 22/12 20:00 vozc2PjMIjc
+- 2026-12-22 | v122 | OBJETO COTIDIANO (EN) | 3D: muro New Jersey: la rueda sube por la pendiente y el coche vuelve a su carril — 22/12 21:00 AYWMqkvKjz0
+- 2026-12-24 | v124 | OBJETO COTIDIANO (EN) | 3D: barra trasera del camión (underride guard): el suelo del remolque está más alto que el capó (IIHS) — 24/12 17:00 sTwDrtOLxWU
+- 2026-12-24 | v123 | OBJETO COTIDIANO (EN) | 3D: troncos blancos: reflejan el sol de invierno y la corteza no se raja al helar (Utah State Univ. Extension) — 24/12 18:00 FcZ7e4aMUxk
+- 2026-12-24 | v125 | OBJETO COTIDIANO (EN) | 3D: rampa de frenado de emergencia: grava profunda cuesta arriba (azdot.gov) — 24/12 19:00 qa7V7ahooRI

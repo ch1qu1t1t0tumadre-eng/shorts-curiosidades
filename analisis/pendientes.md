@@ -27,3 +27,9 @@ Los vídeos sin carpeta work/ (lote, ciencia) se analizan igual con su escenas d
 | ejemplos/3d/hielo (3D) | tPa1ZTV0d68 | 17/12 21:00 (3D, hielo en serrín; el 2D v5pPmcjjdDg quedó privado) |
 | ejemplos/3d/ascensor (3D) | NSrpopnFz8M | 22/12 17:00 (3D «Why He», estrella del ascensor; primer vídeo con voces de personajes y posproceso) |
 | ejemplos/3d/autobus (3D) | f1fgX56Ji7A | 22/12 19:00 (3D «Why He», rayas del autobús escolar) |
+| work/v120 (ejemplos/3d, 3D) | Wos2ZNJzpww | 22/12 18:00 (Why Highway Barrels Get Heavier) |
+| work/v121 (ejemplos/3d, 3D) | vozc2PjMIjc | 22/12 20:00 (Why Big Road Signs Have Holes) |
+| work/v122 (ejemplos/3d, 3D) | AYWMqkvKjz0 | 22/12 21:00 (Why Highway Walls Are Slanted) |
+| work/v124 (ejemplos/3d, 3D) | sTwDrtOLxWU | 24/12 17:00 (Why Trucks Have A Bar In The Back) |
+| work/v123 (ejemplos/3d, 3D) | FcZ7e4aMUxk | 24/12 18:00 (Why Farmers Paint Trees White) |
+| work/v125 (ejemplos/3d, 3D) | qa7V7ahooRI | 24/12 19:00 (The Road That Goes Nowhere) |

@@ -1,0 +1,1 @@
+{"tempo": 1.2, "max_gap": 0.17, "dlg_tempo": 1.08, "inserts": [{"after": "purpose.", "n": 1, "file": "d0.mp3", "who": "boss", "words": [["Kid!", 0.08, 0.72], ["You", 0.8, 0.88], ["missed", 0.96, 1.12], ["the", 1.2, 1.36], ["LINE!", 1.44, 2.04]]}, {"after": "hydrant.", "n": 1, "file": "d1.mp3", "who": "rival", "words": [["Getting", 0.08, 0.4], ["warmer!", 0.48, 1.08]]}]}

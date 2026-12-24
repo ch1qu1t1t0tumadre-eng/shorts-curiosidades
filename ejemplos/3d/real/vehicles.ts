@@ -49,7 +49,7 @@ export function buildCar(kind: Kind, color: string): Car {
     add(roundedBox(2.2, 0.95, W, 0.15), cabGlass(), L / 2 - 1.1, 2.3, 0).castShadow = false;
     add(roundedBox(2.2, 0.12, W, 0.04), P, L / 2 - 1.1, 2.82, 0);
     add(roundedBox(L - 2.4, 3.0, W + 0.05, 0.08), pm("#f0f0ec", 0.5), -1.2, 2.1, 0);
-    const tt = textTex("FRESH FARMS", "#f0f0ec", "#2a7a3a", 1024, 256, 150); for (const s of [-1, 1]) { const m = new THREE.Mesh(new THREE.PlaneGeometry(4.5, 1.1), new THREE.MeshStandardMaterial({ map: tt, roughness: 0.5 })); m.position.set(-1.2, 2.2, s * (W / 2 + 0.04)); m.rotation.y = s > 0 ? 0 : Math.PI; body.add(m); }
+    const tt = textTex("FRESH FARMS", "#f0f0ec", "#2a7a3a", 1024, 256, 112); for (const s of [-1, 1]) { const m = new THREE.Mesh(new THREE.PlaneGeometry(4.5, 1.1), new THREE.MeshStandardMaterial({ map: tt, roughness: 0.5 })); m.position.set(-1.2, 2.2, s * (W / 2 + 0.04)); m.rotation.y = s > 0 ? 0 : Math.PI; body.add(m); }
     seat = [L / 2 - 1.0, 0.95, -0.55];
   }
   // lights, bumpers, wheels

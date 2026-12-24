@@ -247,3 +247,15 @@ v104 presa curva: renderizada (kit\out\presa_v1.mp4) pero NO subida; sustituida 
 | 2026-12-22 (mar) | 17:00 | Why He Put A Star On One Elevator Button | youtube.com/shorts/NSrpopnFz8M (v118 3D ascensor; con miniatura; media 20261222_1) |
 | 2026-12-22 (mar) | 19:00 | Why He Bolted Black Stripes On Every School Bus | youtube.com/shorts/f1fgX56Ji7A (v119 3D autobús escolar; con miniatura; media 20261222_2) |
 - ElevenLabs tras los de hoy: ~15.800 créditos libres (renuevan el 24/12).
+
+**22/12 (tarde, dueño en vivo):** «quiero que hoy publiques 5 vídeos y prepares otros 5 para mañana», inspirado en @RicksClips3000. Hoy 17–21 h, uno por hora. A media tarde pidió parar; los otros 5 quedaron a medias.
+| 2026-12-22 (mar) | 18:00 | Why Highway Barrels Get Heavier | youtube.com/shorts/Wos2ZNJzpww (v120 3D; con miniatura; media 20261222_3) |
+| 2026-12-22 (mar) | 20:00 | Why Big Road Signs Have Holes | youtube.com/shorts/vozc2PjMIjc (v121 3D; con miniatura; media 20261222_4) |
+| 2026-12-22 (mar) | 21:00 | Why Highway Walls Are Slanted | youtube.com/shorts/AYWMqkvKjz0 (v122 3D; con miniatura; media 20261222_5) |
+
+**22/12 (noche):** el dueño pidió borrar de su PC los renders de vídeos ya subidos: borrados (sólo quedan los de la tanda en curso). Hacerlo SIEMPRE con lista de nombres y su sí.
+
+**24/12 (dueño en vivo):** «haz los vídeos de hoy y ponlos a la hora que te dije» → los 5 preparados, 17–21 h, uno por hora. (El 23/12 aparece en el canal «Why He Gave A Canary Its Own Oxygen Tank», hecho en otra sesión.)
+| 2026-12-24 (jue) | 17:00 | Why Trucks Have A Bar In The Back | youtube.com/shorts/sTwDrtOLxWU (v124 3D; con miniatura; media 20261224_1) |
+| 2026-12-24 (jue) | 18:00 | Why Farmers Paint Trees White | youtube.com/shorts/FcZ7e4aMUxk (v123 3D; con miniatura; media 20261224_2) |
+| 2026-12-24 (jue) | 19:00 | The Road That Goes Nowhere | youtube.com/shorts/qa7V7ahooRI (v125 3D; con miniatura; media 20261224_3) |

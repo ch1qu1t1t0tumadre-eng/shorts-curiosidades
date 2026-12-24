@@ -9,6 +9,7 @@ import { RenderPass } from "three/examples/jsm/postprocessing/RenderPass.js";
 import { GTAOPass } from "three/examples/jsm/postprocessing/GTAOPass.js";
 import { UnrealBloomPass } from "three/examples/jsm/postprocessing/UnrealBloomPass.js";
 import { OutputPass } from "three/examples/jsm/postprocessing/OutputPass.js";
+import { ShaderPass } from "three/examples/jsm/postprocessing/ShaderPass.js";
 import { buildCharacter, disposeCharacter, type Env } from "../../kit/character/build";
 import type { SiteLight } from "../../kit/character/paint";
 import { applySiteLight } from "../../kit/character/paint";
@@ -29,7 +30,9 @@ const Inner: React.FC<StageProps> = ({ mount, scene: sceneAt, cam }) => {
     // soft sprites and glass (userData.noAO) must not draw their quads into the occlusion pass
     const aoAny = ao as unknown as { overrideVisibility: () => void }, base = aoAny.overrideVisibility.bind(ao); aoAny.overrideVisibility = () => { base(); scene.traverse((o) => { if (o.userData.noAO) o.visible = false; }); };
     const bl = new UnrealBloomPass(new THREE.Vector2(w / 2, h / 2), 0.35, 0.5, 0.92);
-    comp.addPass(new RenderPass(scene, camera)); comp.addPass(ao); comp.addPass(bl); comp.addPass(new OutputPass()); return { comp, bl, ao }; }, [gl, scene, camera, size.width, size.height]);
+    // a sun glint on very smooth glass or water overflows half float and the bloom turns it into a black square: clamp first
+    const cl = new ShaderPass({ uniforms: { tDiffuse: { value: null } }, vertexShader: "varying vec2 vUv; void main() { vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }", fragmentShader: "uniform sampler2D tDiffuse; varying vec2 vUv; void main() { vec4 c = texture2D(tDiffuse, vUv); bvec3 bad = isnan(c.rgb); if (bad.r || bad.g || bad.b) c.rgb = vec3(0.6); gl_FragColor = vec4(clamp(c.rgb, 0.0, 24.0), 1.0); }" });
+    comp.addPass(new RenderPass(scene, camera)); comp.addPass(cl); comp.addPass(ao); comp.addPass(bl); comp.addPass(new OutputPass()); return { comp, bl, ao }; }, [gl, scene, camera, size.width, size.height]);
   useFrame(() => { post.comp.render(); }, 1);
   const [handle] = useState(() => delayRender("sky and textures", { timeoutInMilliseconds: 110000 }));
   useEffect(() => { (async () => { try { await S.load(scene, gl); } catch (e) { console.error(e); } advance(performance.now()); requestAnimationFrame(() => { advance(performance.now()); continueRender(handle); }); })(); }, [S, handle, advance, scene, gl]);
@@ -74,14 +77,14 @@ export const Film: React.FC<StageProps & { words: W[]; audio: string; captions?:
 };
 
 /** camera from a list of shots: eased move + punch-ins + whip pans + tiny handheld drift */
-export type Def = { f: number; p0: [number, number, number]; p1: [number, number, number]; t0: [number, number, number]; t1: [number, number, number]; fov: number; roll?: number; punch?: number[]; whip?: number; shake?: [number, number, number][] };
+export type Def = { f: number; p0: [number, number, number]; p1: [number, number, number]; t0: [number, number, number]; t1: [number, number, number]; fov: number; roll?: number; punch?: number[]; whip?: number; shake?: [number, number, number][]; /** constant speed instead of the eased move */ lin?: boolean; /** follow something: position / target as functions of the frame */ eye?: (F: number) => [number, number, number]; aim?: (F: number) => [number, number, number] };
 export const makeCam = (SHOTS: Def[], FRAMES: number) => {
   const shotAt = (F: number) => { let i = 0; for (let k = 0; k < SHOTS.length; k++) if (F >= SHOTS[k].f) i = k; return i; };
   const L = (a: number[], b: number[], t: number) => [0, 1, 2].map((k) => a[k] + (b[k] - a[k]) * t) as [number, number, number];
   const ease = (t: number) => { const k = Math.min(1, Math.max(0, t)); return (1 - (1 - k) ** 3) * 0.55 + k * 0.45; };   // arrives fast, keeps drifting
   const push = (F: number, f: number) => F < f - 3 || F > f + 16 ? 0 : F < f ? (F - (f - 3)) / 3 : F < f + 9 ? 1 : 1 - (F - (f + 9)) / 7, WL = 6;
-  const cam = (F: number): Shot => { const i = shotAt(F), d = SHOTS[i], end = i + 1 < SHOTS.length ? SHOTS[i + 1].f : FRAMES, k = ease((F - d.f) / Math.max(1, end - d.f));
-    let pos = L(d.p0, d.p1, k), target = L(d.t0, d.t1, k); const p = (d.punch ?? []).reduce((a, f) => Math.max(a, push(F, f)), 0); if (p > 0) pos = L(pos, target, 0.14 * p);
+  const cam = (F: number): Shot => { const i = shotAt(F), d = SHOTS[i], end = i + 1 < SHOTS.length ? SHOTS[i + 1].f : FRAMES, k0 = (F - d.f) / Math.max(1, end - d.f), k = d.lin ? k0 : ease(k0);
+    let pos = L(d.p0, d.p1, k), target = d.aim ? d.aim(F) : L(d.t0, d.t1, k); if (d.eye) pos = d.eye(F); const p = (d.punch ?? []).reduce((a, f) => Math.max(a, push(F, f)), 0); if (p > 0) pos = L(pos, target, 0.14 * p);
     const D = Math.hypot(pos[0] - target[0], pos[1] - target[1], pos[2] - target[2]), dr = Math.min(0.2, 0.005 * D); pos = [pos[0] + dr * Math.sin(F * 0.07), pos[1] + dr * 0.6 * Math.sin(F * 0.11 + 1), pos[2] + dr * Math.cos(F * 0.05)];
     for (const [a, b, amp] of d.shake ?? []) if (F >= a && F < b) { const s = amp * (1 - (F - a) / (b - a)); pos = [pos[0] + s * Math.sin(F * 2.3), pos[1] + s * Math.cos(F * 1.9), pos[2] + s * 0.5 * Math.sin(F * 2.9)]; }
     let w = 0; const n = SHOTS[i + 1]; if (n?.whip && F > n.f - WL) w = n.whip * ((F - (n.f - WL)) / WL) ** 2; if (d.whip && F < d.f + WL) w = -d.whip * (1 - (F - d.f) / WL) ** 2;
